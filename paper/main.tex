@@ -1,0 +1,1659 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{xcolor}
+\usepackage{tikz,booktabs}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{16476B}
+\usepackage[colorlinks,allcolors=ink]{hyperref}
+
+\newcommand{\PaperTitle}{Tensor Rank along the Invariant Flag of Two-Row Specht Modules}
+\newcommand{\VersionDate}{29 December 2026}
+\hypersetup{pdftitle={\PaperTitle},pdfauthor={YURI ODAGIRI},pdfsubject={Preprint}}
+\title{\bfseries Tensor Rank along the Invariant Flag\\of Two-Row Specht Modules}
+\author{\href{https://orcid.org/0009-0001-2250-1784}{YURI ODAGIRI}}
+\date{Preprint \enspace$\cdot$\enspace \VersionDate}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\allowdisplaybreaks[1]
+\linespread{1.035}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\arank}{\widetilde R}
+\newcommand{\srank}{R_{\mathrm{sym}}}
+\newcommand{\MM}{\mathrm{MM}}
+\newcommand{\spm}{\phi_{\mathrm{M}}}
+\newcommand{\spt}{\phi_{\triangle}}
+\newcommand{\Lcal}{\mathcal L}
+\newcommand{\bs}{\boxtimes}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\bn}[2]{\tbinom{#1}{#2}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\low}[2]{#1^{\underline{#2}}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\begin{document}
+\maketitle
+\vspace{-1em}
+\begin{abstract}
+Every nonzero invariant trilinear form on the complex Specht module
+$[N-t,t]$ has all three flattening ranks equal to the dimension $d$.
+We determine when the ratio of tensor rank to $d$ stays bounded and
+when it tends to infinity. For $1\le t\le N/3$, let $J$ be the last
+nonzero index in an invariant basis defined by set intersections.
+With $L=J\log_2(N/t)$, we bound the logarithm of the ratio between
+$5L/72-O(1)$ and $L+1$, uniformly in the coefficients.
+The same bounds hold for asymptotic and symmetric rank.
+The lower bound holds simultaneously for all such forms at any
+spectral point assigning at least $2^{9/4}$ to two-by-two matrix
+multiplication. Opposite harmonic corrections preserve a full
+partition tensor at the endpoint $N=3t$. A separate balanced partition
+estimate gives the sharp exponent there for even $t$ and $J=t/2$.
+We also give a uniform comparison up to $t/N=17/50$, after eliminating
+dependent coordinates.
+\end{abstract}
+
+\section{A rank question invisible to flattenings}\label{sec:intro}
+
+On an irreducible representation of the symmetric group, contraction
+of a nonzero invariant trilinear form in any one argument is injective.
+Each one-leg flattening therefore has rank equal to the dimension of
+the representation. Even with the shape fixed at each size, the tensor
+ranks can differ by an exponential factor. Which sequences of forms
+escape every constant multiple of the flattening bound?
+
+Let $M_{N,t}$ be the complex vector space of functions on the $t$-subsets
+of $[N]=\{1,\ldots,N\}$. We use the harmonic model
+\[
+ H_{N,t}=\ker D_t,\qquad (D_t x)_S=\sum_{i\notin S}x_{S\cup\{i\}}
+ \quad (|S|=t-1),\qquad H_{N,0}=\C .
+\]
+For $2t\le N$ this is the Specht module $[N-t,t]$, of dimension
+$d(N,t)=\binom Nt-\binom N{t-1}$, with out-of-range binomials zero.
+For $0\le j\le\fl{t/2}$ define
+\begin{equation}\label{eq:F}
+ F_j^{N,t}(x,y,z)=
+ \sum_{\substack{|Z|=t-2j,\ |A|=|B|=|C|=j\\
+                 Z,A,B,C\ \mathrm{pairwise\ disjoint}}}
+ x_{Z\cup A\cup B}\,y_{Z\cup B\cup C}\,z_{Z\cup C\cup A}.
+\end{equation}
+The inputs lie in $H_{N,t}$. Exactly $j$ points occur in each specified
+pair of sets alone. Another $t-2j$ occur in all three. We often omit the
+superscript. For $3t\le N$ the initial spans of the $F_j$ form a complete
+flag in the space of trilinear forms invariant under the simultaneous
+action of $S_N$ (Proposition~\ref{prop:flag}). In particular,
+every nonzero invariant has a unique expansion
+\begin{equation}\label{eq:T}
+ T=\sum_{j=0}^J c_j F_j,\qquad c_j\in\C,\qquad
+ c_J\ne0,\qquad 0\le J\le\fl{t/2}.
+\end{equation}
+All logarithms are binary except for $\ln$. Write $R$ for tensor rank,
+the minimum length of a sum of products of three linear forms, and
+$\srank$ for the minimum length when each product must be a cube.
+Write $\bs$ for tensor product with corresponding legs grouped together,
+and $\arank(T)=\inf_{k\ge1}R(T^{\bs k})^{1/k}$ for asymptotic rank.
+Equivalently one may take the limit, by submultiplicativity.
+
+\begin{theorem}\label{thm:main}
+There is an absolute constant $C$ such that for every normalized spectral
+point $\spm$ over $\C$ with $\spm(\MM_2)\ge2^{9/4}$, every $1\le t\le N/3$
+and every $T$ in \eqref{eq:T}, writing $d=d(N,t)$ and $L=J\log(N/t)$,
+\begin{equation}\label{eq:main}
+ \frac{5L}{72}-C
+ \ \le\ \log\frac{\spm(T)}d
+ \ \le\ \log\frac{\arank(T)}d
+ \ \le\ \log\frac{R(T)}d
+ \ \le\ \log\frac{\srank(T)}d
+ \ \le\ L+1.
+\end{equation}
+Each one-leg flattening has rank $d$.
+\end{theorem}
+
+Here $\MM_q$ denotes matrix multiplication of order $q$.
+Section~\ref{sec:prices} explains spectral points and the
+matrix multiplication lower bound used to ensure existence of
+such a point. Along any sequence in the theorem, each of the three
+rank ratios is bounded exactly when $L$ is bounded, and tends to
+infinity exactly when $L$ does. The same point may be used for all
+sizes, which also gives a bound for products of different forms
+(Corollary~\ref{cor:mixed}).
+
+For a separate effective estimate, Appendix~\ref{sec:effective} gives
+$\log(\spm(T)/d)\ge L/17-1000$ for the same point.
+The coefficients can vary freely with the sizes. At density close to
+$1/3$, an error of order $\log N$ in the lower bound would already
+obscure what happens at $J=\fl{\log\log N}$. A bound only on the
+limiting exponential rate in $N$ would miss every $J=o(N)$ at positive
+density. We will keep the cost of the common part to within a bounded
+additive error in the logarithm.
+
+The two ends of the flag are particularly simple. Write $h$ for binary
+entropy. At $N=6J$, $t=2J$ the first coordinate $F_0$ has logarithmic
+rank $Nh(1/3)+O(\log N)$. Every combination with $c_J\ne0$ has
+logarithmic rank $N-O(\sqrt{N\log N})$, using an additional estimate
+for balanced partitions (Theorem~\ref{thm:sharp}). This sharper
+estimate also enters the extension to $t/N\le17/50$ in
+Theorem~\ref{thm:extended}, where we first shorten the flag.
+We make no claim that $J$ determines the rank exponent in general.
+
+\paragraph{Context.}
+Kaski and Micha{\l}ek~\cite[Definition~36 and Corollary~38]{KM}
+characterize a worst-case exponent by maximizing ordinary rank over
+invariant Specht tensors with a fixed bound on the number of rows.
+We fix three equal two-row shapes at each size and compare each form
+with its own flattening rank. The dimension of the invariant space
+follows from the two-row Kronecker coefficient formula of
+Rosas~\cite[Corollary~5]{Rosas}.
+
+For $t=2$ the inputs are symmetric zero-diagonal matrices with zero
+row sums. The cyclic sum $\operatorname{tr}(XYZ)$ gives $F_1$, and
+$\sum_{\alpha\ne\beta}X_{\alpha\beta}Y_{\alpha\beta}Z_{\alpha\beta}$
+gives $2F_0$. Both contractions occur in the replicon interaction of
+Pimentel, Temesv\'ari and De~Dominicis~\cite[Eqs.~(26) and~(38)]{PTD}.
+Chiantini et al.~\cite[Theorem~1.1]{CHI} relate trace cubics on
+several matrix spaces to the matrix multiplication exponent. Here a lower bound must hold on the subspace
+with zero row sums and survive arbitrary changes in the lower
+coefficients of \eqref{eq:T}.
+
+The author's earlier drafts study the sparse regime and give a uniform
+comparison up to $t/N=7/32$. A separate fixed-density analysis allows
+an $o(N)$ error in the logarithm. Such an error can absorb the entire
+gain when $J=o(N)$. We use a block selection idea from the author's
+notes on uniform rank excess. Our aim here is a bounded additive error
+throughout the stable range at one common spectral point. The coefficient
+$5/72$ is a sufficient constant for this purpose.
+
+\paragraph{Outline.}
+We isolate the last coefficient on part of the ground set and keep a
+constant fraction of the diagonal on the rest. On the first part, a
+sender distributes points to two receivers. Harmonic corrections move
+sender points to the right and receiver points to the left. Equality of
+the counts on every prefix rules out all these moves. The choice of
+which blocks to occupy contributes to the rank, even when some blocks
+are vacant. We compare the two parts before taking limits.
+The sharp endpoint estimate has a separate proof, based on two
+operators whose exact expressive power we determine.
+
+\section{The flag and its upper bound}\label{sec:flag}
+
+Put $U_j=D_{j+1}^{\mathsf T}$ and omit degree indices when convenient.
+All these operators have real matrices in the subset bases.
+
+\begin{lemma}\label{lem:commute}
+On $M_{n,k}$ one has $DU-UD=(n-2k)I$, interpreting $UD=0$
+at $k=0$. For $k<n/2$ the map $U_k$ is injective.
+\end{lemma}
+\begin{proof}
+The diagonal multiplicities in $DU$ and $UD$ are $n-k$ and $k$.
+Off the diagonal both count the same exchange of two points.
+Taking the Hermitian inner product with the input gives
+$\|Ux\|^2=\|Dx\|^2+(n-2k)\|x\|^2$.
+\end{proof}
+
+It follows that $D_t$ is onto for $1\le t\le n/2$, giving $d(n,t)$.
+In the multiplicity-free decomposition of $M_{n,t}$ the constituents
+are $[n-i,i]$ for $0\le i\le t$ (Young's rule, see
+\cite[\S9.1]{FM}). The equivariant surjection removes exactly the
+constituents with $i<t$. This proves the identification used above.
+Products of harmonic functions on disjoint sets define harmonic functions
+at the sum of their degrees by extension by zero outside the prescribed
+sizes. Every completion sum is zero or reduces to one local completion sum.
+
+We give an elementary proof of the part of irreducibility needed for
+the rank estimates. It requires only the completion equations.
+
+\begin{lemma}\label{lem:orbit}
+The orbit of any nonzero $x\in H_{N,t}$ spans $H_{N,t}$.
+\end{lemma}
+\begin{proof}
+Fix a $t$-set $A$. Among harmonic vectors fixed by the stabilizer
+of $A$, the coordinate at $A$ determines the entire vector.
+Indeed, suppose that coordinate is zero and argue by induction on
+$|S\setminus A|$ for another $t$-set $S$. Delete $i\in S\setminus A$
+and take the completion sum. Completions inside $A$ vanish by induction.
+All other completions have the value at $S$ by transpositions outside
+$A$, and at least one such completion exists. Hence this value is zero.
+
+If the orbit span were proper, its annihilator would contain a
+nonzero vector $y\in H_{N,t}$ for the bilinear dot product. This
+pairing is nondegenerate since complex conjugation preserves the
+completion equations. Every translate of $y$ annihilates every
+translate of $x$. Choose $A$ with $x_A\ne0$ and translate $y$ to
+make $y_A\ne0$. Sum each vector over the stabilizer of $A$, obtaining
+$X,Y$ with $X_A,Y_A\ne0$ and $X\cdot Y=0$. Now $\overline{Y}$ is
+fixed as well and thus a multiple of $X$. This contradicts
+$\overline{Y}\cdot Y>0$.
+\end{proof}
+
+\begin{proposition}\label{prop:flag}
+When $3t\le N$, the forms $F_j$ in \eqref{eq:F} form a basis of all
+invariant trilinear forms. Their span through $J$ equals the span of
+$G_t,\ldots,G_{t+J}$, where
+\[
+ G_s=\sum_{|S|=s}\ell_S^{\otimes3},\qquad
+ \ell_S(x)=\sum_{\substack{A\subseteq S\\|A|=t}}x_A .
+\]
+Each nonzero invariant form has all flattening ranks $d(N,t)$.
+\end{proposition}
+\begin{proof}
+For $t=0$ the assertions are immediate. To see independence for $t>0$,
+take the largest index $J$ in a putative relation with a nonzero coefficient.
+For each of the three pairs reserve $J$ disjoint two-point sets. On each
+one put the vector $(1,-1)$ in the two indicated legs. Reserve a further
+$t-2J$ disjoint triples and put $(1,1,-2)$ in all legs on each triple.
+These use $3t$ points. Take products. On each two-point set a surviving
+term must use the same point twice, and on each triple it must use the
+same point three times. Thus only $F_J$ contributes and its value is
+$2^{3J}(-6)^{t-2J}$. By \cite[Corollary~5]{Rosas} with all three
+second parts equal to $t$ and $3t\le N$, the endpoints
+in the multiplicity formula are $x=0$ and $y=\lceil(t+1)/2\rceil$.
+Thus the invariant dimension is $\fl{t/2}+1$. This proves the basis assertion. The kernel of contraction
+in each leg is invariant and proper, hence zero by Lemma~\ref{lem:orbit}.
+
+For $x\in H_{N,t}$ set $P_x(X)=\sum_A x_A\prod_{i\in A}X_i$.
+Since $\sum_i\partial_iP_x=0$, translating all variables by the same
+scalar leaves $P_x$ fixed. Evaluate the three polynomials on the same
+independent Bernoulli coordinates of mean $p$ and center the coordinates.
+The first three centered moments are $0$, $p(1-p)$ and
+$p(1-p)(1-2p)$. Substituting $p=u/(1+u)$ and clearing denominators gives
+\begin{equation}\label{eq:Bernoulli}
+ \sum_s G_s u^s =
+ u^t(1+u)^{N-3t}\sum_j u^j(1-u)^{t-2j}F_j .
+\end{equation}
+In degrees $t$ through $t+J$ the change of basis is unit triangular.
+\end{proof}
+
+\begin{lemma}\label{lem:upper}
+Every $T$ as in Theorem~\ref{thm:main} satisfies
+$d\le\arank(T)\le R(T)\le\srank(T)\le 2d(N/t)^J$.
+\end{lemma}
+\begin{proof}
+Flattening the first leg at basis vectors gives $d$ independent rows.
+Their $k$-fold products are independent on tuples of pure inputs,
+by applying independence one slot at a time. A decomposition of
+$T^{\bs k}$ into $n$ summands puts these rows in the span of $n$
+functions on the last two legs. Thus $d^k\le n$.
+The intermediate comparisons follow from the rank definitions.
+Proposition~\ref{prop:flag} gives $\srank(T)\le S_J=\sum_{i=0}^J\binom N{t+i}$
+since scalars have cube roots. The next summand is at most
+$(N/t-1)\binom N{t+J}$, so $S_{J+1}\le (N/t)S_J$. Finally
+$S_0=\binom Nt\le 2d$ since $t/(N-t+1)\le1/2$.
+\end{proof}
+
+\section{Spectral inputs and shared labels}\label{sec:prices}
+
+Write $X\preceq Y$ if $X$ is obtained from $Y$ by a linear map on each
+leg. A spectral point $\phi$ is nonnegative, normalized to one on the
+unit tensor, monotone for $\preceq$, additive on direct sums and
+multiplicative for $\bs$. In particular it takes the value $q$ on the
+diagonal of length $q$. It is subadditive on ordinary sums by restriction
+from a direct sum. Strassen's duality gives
+$\arank(X)=\max_\phi\phi(X)$
+\cite[Theorem~1.1 and Proposition~1.6]{CVZ}.
+
+We will also use monotonicity for degeneration by polynomial maps.
+If a tensor-valued polynomial of degree at most $D$ has constant term
+$X$ and is a restriction of $Y$ for every nonzero parameter, polynomial
+interpolation after taking the $k$th power gives
+$\phi(X)^k\le(kD+1)\phi(Y)^k$. Taking roots proves the claim.
+Laurent monomials in the maps are allowed when the resulting tensor
+is polynomial.
+
+\paragraph{Matrix multiplication input.}
+Let $\MM_q$ denote the trace product $\operatorname{tr}(XYZ)$ on
+$q$-by-$q$ matrices. We use $\arank(\MM_2)\ge 2^{9/4}$ over $\C$,
+the lower direction of \cite[Corollary~1.2]{MM}. Duality supplies
+a point with $\spm(\MM_2)\ge2^{9/4}$. Fix any such point and put
+$\omega_{\spm}=\log\spm(\MM_2)$. Since $\MM_u\bs\MM_v=\MM_{uv}$
+up to reindexing and smaller matrices embed in larger ones, sandwiching
+$q^k$ between consecutive powers of two and taking $k$th roots gives
+\begin{equation}\label{eq:pairs}
+ \spm(\MM_q)=q^{\omega_{\spm}}\ge q^{9/4}.
+\end{equation}
+Equivalently, $\MM_q$ is a product of three identity pairings of
+length $q$, one on each pair of legs. Write $E_{BC}(q)$ for the
+pairing on $B,C$ with a scalar leg at $A$.
+
+\paragraph{Additional input for the sharp endpoint and the extension.}
+Let $B_m$ be the sum over all ordered partitions of $[3m]$ into
+three $m$-sets, with coefficient $+1$ on each partition.
+We use a second point $\spt$ with
+\begin{equation}\label{eq:liu}
+ \log\spt(B_m)\ge 3m-6\log(m+1)\qquad(m\ge1).
+\end{equation}
+To see the common quantifier, fix the planar price system of
+Liu~\cite[\S2 and opening of \S3]{Liu} over $\C$ and the three sites $e$ of a regular
+triangle on the unit circle. Their half-perimeter is $w=3\sin(\pi/3)$.
+For this fixed set of sites, $H(X;e)/w$ in Liu's notation is the
+logarithm of a single normalized spectral point. Use the price
+inequality in \cite[Theorem~3.2 and end of its proof]{Liu} with $r=3$, $b=m$ and the
+unsigned choice $c_+=0$. Division by $w$ gives
+$3(m-\log\binom{m+2}{2})$ as a lower bound, proving \eqref{eq:liu}
+for this same point at every $m$. The numerical bound on asymptotic
+rank alone would allow the point to vary. We do not identify $\spt$
+with $\spm$.
+
+We recall the finite separation lemma of
+OpenAI~\cite[Proposition~3.1]{Finite}. We give its Fourier proof to
+track which labels each leg can use in the three simultaneous
+applications in Section~\ref{subsec:assignments}.
+
+\begin{lemma}[A label on two legs]\label{lem:labels}
+Let $M\ge1$ and $Y=\sum_{i=0}^{M-1}Y_i$, where
+$Y_i\in A\otimes B_i\otimes C_i$ and the last two spaces are
+$B=\bigoplus_i B_i$ and $C=\bigoplus_i C_i$.
+Then a direct sum of $5M$ copies
+of $Y$ degenerates to
+$\bigoplus_{i=0}^{M-1} (Y_i\bs E_{BC}(M))$.
+\end{lemma}
+\begin{proof}
+Take $5M$ copies in direct sum, indexed by $u\bmod 5M$, and let $\zeta$
+be a primitive $5M$th root of unity. Retain $i$ on $B,C$ and add
+indices $x,y,g\in\{0,\ldots,M-1\}$ on $B,C,A$, respectively.
+Sum out the copy
+index with local coefficients
+\[
+ \zeta^{u(x-i)}v^{ix-i^2},\qquad
+ \zeta^{u(-y-i)}v^{-iy},\qquad
+ \zeta^{2ug}v^{g^2}.
+\]
+The third map is independent of $i$. Orthogonality forces
+$x-y+2(g-i)=0$, since the absolute value is less than $5M$.
+The exponent of $v$ is now $(g-i)^2$. Thus the constant term is $5M$
+times the direct sum of $Y_i\bs E_{BC}(M)$, with $g=i$ and $x=y$.
+Divide one map by $5M$ to remove the scalar. In particular,
+$A$ now has a local copy $g$ of the shared label.
+\end{proof}
+
+\section{A restriction that isolates the last coordinate}\label{sec:blocks}
+
+We first build an active part of degree $2J$ in each leg. The aim is
+to preserve only configurations with $J$ points per pair. We will
+measure the number of independent indices that survive per ground point.
+Write $h(a)=-a\log a-(1-a)\log(1-a)$ with $0\log0=0$.
+
+For the block construction take $0<\gamma\le1/3$, an integer $b\ge3$
+and an occupied fraction $\kappa$. We use $\kappa=1$, except that
+$b=3$ uses $\kappa=49/50$. Require
+\begin{equation}\label{eq:tilt}
+ C_b(X)=(1+X)^b-1,\qquad
+ 1<3\gamma b/2,\qquad \mu=\frac{3\gamma b}{2\kappa},\qquad x C_b'(x)/C_b(x)=\mu .
+\end{equation}
+The last expression is the mean of the distribution on $1,\ldots,b$
+with probabilities $\binom bi x^i/C_b(x)$. Its derivative in $\ln x$
+is the positive variance. The mean starts at $1$ in the limit and
+exceeds $b/2$ at $x=1$. For $b=3$ it reaches $12/7$ there, whereas
+$\mu\le75/49$. Thus a unique $0<x<1$ exists in all cases.
+Set
+\begin{equation}\label{eq:rate}
+ \Lcal_b(\gamma)=\frac{h(\kappa)+3h(\kappa/2)
+      +3\kappa(\log C_b(x)-\mu\log x)}{4b},\qquad
+ \Lcal_0(\gamma)=\frac34 h(3\gamma/2).
+\end{equation}
+
+\begin{proposition}\label{prop:active}
+Fix $b,\gamma$ as in \eqref{eq:tilt}, or $b=0$ and $0<\gamma<1/9$.
+As $J\to\infty$ there are $n_1=2J/\gamma+o(J)$ points and a triple
+of linear maps into $H_{n_1,2J}$, one per leg, giving the following
+restriction simultaneously for $0\le i\le J$.
+\begin{equation}\label{eq:active}
+ F_i^{n_1,2J}\mapsto0\ (i<J),\quad F_J^{n_1,2J}\mapsto Y,\qquad
+ \log\spm(Y)\ge(2J/\gamma)\Lcal_b(\gamma)-o(J).
+\end{equation}
+The error is independent of $\spm$. At $\gamma=1/3$ one may take
+$n_1=6J$ exactly.
+\end{proposition}
+
+For $b=0$ use three disjoint sets of $u=\fl{2J/(3\gamma)}$ points,
+one per pair. In each use degree $J$ in the two indicated legs.
+Surviving points must be paired, leaving the product of three dot
+products on $H_{u,J}$. This pairing is nondegenerate by the real
+model. By \eqref{eq:pairs} the value is $d(u,J)^{\omega_{\spm}}$, and
+$\log d(u,J)=u h(J/u)+o(u)$ by Stirling's formula. This gives
+\eqref{eq:active}. To obtain the other rates we will also exploit
+the freedom to choose the blocks used by each pair.
+
+\subsection{Opposite harmonic corrections}
+
+For $4r\le n$ define the trilinear form on unrestricted subset arrays
+\[
+ Q^A_{n,r}(x,y,z)=
+ \sum_{\substack{|B|=|C|=r\\B\cap C=\varnothing}}x_{B\cup C}\,y_B\,z_C.
+\]
+The first leg, called the sender, holds the union. Complementing it
+gives the partition tensor with parts $(n-2r,r,r)$. Define $Q^B,Q^C$
+by cycling the roles of the legs and put
+$\mathcal Q_{n,r}=Q^A_{n,r}\bs Q^B_{n,r}\bs Q^C_{n,r}$.
+
+\begin{proposition}\label{prop:bidir}
+For $r,K\ge1$ and $4r\le n$, put
+\begin{equation}\label{eq:bidir}
+ N_*=3Kn+24r,\qquad J_*=2r(K+2),\qquad t_*=2J_* .
+\end{equation}
+One triple of local maps sends $F_{J_*}^{N_*,t_*}$ to
+$\mathcal Q_{n,r}^{\bs K}$ and every $F_i^{N_*,t_*}$ with $i<J_*$
+to zero. In particular $N_*-6J_*=3K(n-4r)$.
+\end{proposition}
+
+We give the maps first. Let $y$ be harmonic of degree $v$ on $m$ points.
+Write $p=m-2v$ and let $f$ be a homogeneous subset array on a disjoint
+set with $D^{s+1}f=0$, $s\le p$. Then
+\begin{equation}\label{eq:correction}
+ C_s(f,y)=\sum_{j=0}^s\frac{(-1)^j}{j!\,\low p j}D^jf\otimes U^jy,
+ \qquad \low p j=\prod_{i=0}^{j-1}(p-i)
+\end{equation}
+is harmonic. Indeed $DU^j y=j(p-j+1)U^{j-1}y$ by
+Lemma~\ref{lem:commute}, so successive terms cancel under $D$.
+A positive $j$ moves $j$ points from the region of $f$ to that of $y$.
+
+Set $H=2r$. In the region with sender $A$ put $H$ triples at the head,
+followed by $K$ layers of $n$ points and a tail of $H$ points.
+On each head triple take $w=(1,1,-2)$ at both receivers and $Uw$
+at the sender. Since $DUw=w$ and $Dw=0$, each sender
+input on a head triple is killed by $D^2$.
+For the sender, start with the empty-set vector on the tail and attach
+the layers in reverse order, taking an arbitrary degree-$2r$ array for
+$f$ and using \eqref{eq:correction} with $s=2r$ each time.
+After $q$ layers the available $p$ is $H+q(n-4r)\ge H$,
+so attach the head triples one by one in reverse order with $s=1$.
+Each attachment reduces $p$ by one.
+For each receiver, start with the head and attach the layers in
+forward order with arbitrary degree-$r$ arrays. Now
+$p=H+q(n-2r)\ge r$ suffices for $s=r$. Neither receiver uses the tail.
+These prescriptions on products extend linearly to the full local spaces.
+
+\begin{figure}[htb]
+\centering
+\begin{tikzpicture}[font=\small,>=Stealth]
+ \foreach \x/\name in {0/Head,2.7/Layer 1,5.4/Layer 2,8.1/Layer 3,10.8/Tail}{
+   \draw[ink,rounded corners=2pt] (\x,0) rectangle +(2.1,.74);
+   \node at (\x+1.05,.37) {\name};
+ }
+ \draw[ink,->,thick] (1.05,1.03) -- node[above] {Sender corrections} (11.85,1.03);
+ \draw[->,thick] (9.15,-.27) -- node[below] {Receiver corrections} (1.05,-.27);
+ \draw[dashed] (5.1,-.27) -- (5.1,1.03);
+\end{tikzpicture}
+\caption{A cut after layer 1. Any correction crossing it decreases
+the sender count on the left or increases the total receiver count
+there. A contributing term requires equality at every cut.}
+\label{fig:sender}
+\end{figure}
+
+\begin{lemma}\label{lem:last}
+In a contributing term every correction index is zero.
+\end{lemma}
+\begin{proof}
+In this entire region the sender degree $2H+2Kr$ equals the sum of
+the receiver degrees. Each sender point must occur on a receiver by
+\eqref{eq:F}. Thus the receiver sets are disjoint and their union is
+the sender set. Thus the counts agree on every prefix, counting the
+head triples separately. They agree before correction too. As in
+Figure~\ref{fig:sender}, each cut can only lose sender points and gain
+receiver points on its left. Every positive correction crosses a cut
+and breaks equality there.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:bidir}]
+Each head triple contributes
+$\sum_{i\ne j}(w_i+w_j)w_i w_j=-2\sum_i w_i^3=12$.
+By Lemma~\ref{lem:last} each middle layer contributes exactly $Q^A_{n,r}$.
+Use three disjoint regions with cyclically chosen senders and multiply
+the inputs within each leg. No point occurs in all three sets and
+each pair uses $2H+2Kr=J_*$ points. Dividing by $12^{3H}$ on one leg
+proves the simultaneous assertion.
+\end{proof}
+
+\subsection{Choosing the occupied blocks}\label{subsec:assignments}
+
+Divide a layer into $p$ blocks of size $b$, so $n=pb$, and put
+$\ell=\kappa p/2$, always an integer here. The two receivers use $\ell$
+blocks each and the sender uses $2\ell$. Recording the blocks met by
+each set leaves labels
+\[
+ I=V\sqcup W,\qquad |V|=|W|=\ell,\qquad
+ v_A=\binom p{2\ell},\qquad v_B=v_C=\binom p\ell .
+\]
+The numbers $v_A,v_B,v_C$ count labels available at the three legs.
+When $2\ell=p$ all receiver labels are paired by complementation.
+Allowing vacant blocks gives more choices at the sender. To exploit
+these we keep many pairs of labels per sender, while making every
+receiver label determine its entire triple. A related spectral use of
+the laser method is given in \cite[\S\S4--5, Lemma~5.1]{Singh}.
+
+\begin{lemma}\label{lem:vacant}
+For $2\ell\le p\le3\ell$ one can retain an induced family of triples
+with $P$ sender labels, $Q$ triples per retained sender, and just one
+triple per retained receiver label, where
+\begin{equation}\label{eq:vacant}
+ \log P\ge\log v_A-o(p),\qquad
+ \log Q\ge\log(v_B/v_A)-o(p).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $d_0=\binom{p-\ell}\ell$, $D_0=\binom{2\ell}\ell$. There are
+$v_B d_0=v_A D_0$ edges, with $d_0\le D_0$.
+Choose $S\subset\{0,\ldots,d_0-1\}$ with no nonconstant three-term
+arithmetic progression and $|S|/d_0=2^{-o(p)}$. For completeness, when
+$d_0$ grows, take $k=\fl{\sqrt{\log d_0}}$ and
+$a=\fl{d_0^{1/k}/2}$. Among $k$-digit strings in base $2a$ with digits
+less than $a$, keep the largest class of constant sum of squares.
+There are at least $a^k/(1+ka^2)$ such strings. A midpoint relation
+has no carries, and strict convexity forces equality. This gives the
+claimed size since $\log d_0\le p$. Bounded $d_0$ needs just a singleton.
+
+Work modulo $q=12d_0$. Choose independent uniform $u,v,w_1,\ldots,w_p$.
+With $w(X)=\sum_{i\in X}w_i$, retain vertices for which
+\[
+ u+w(I)\in S,\qquad v-w(V)\in S,\qquad u+v+w(W)\in2S
+\]
+on the respective legs, where $2S=\{2s:s\in S\}$. On an edge the first
+two residues sum to the third. There is no wraparound on $S+S$, so
+survival is equivalent to equality of the first two residues in $S$.
+This has probability $|S|/q^2$, leaving $w$ uniform even conditionally.
+For a second edge sharing any one label, survival forces equality of
+the $w$-sums of two distinct sets on another leg. Indeed the shared
+label determines the common residue. Conditioning on all but one
+coordinate of the symmetric difference bounds this probability by $1/q$.
+
+For a surviving edge let $n_A,n_B,n_C$ count other surviving edges
+at its vertices. The conditional expectation of
+$D_0(n_B+n_C)+d_0 n_A$ is at most $3d_0 D_0/q=D_0/4$.
+Keep the edges with this quantity at most $D_0/2$. For some choice
+of residues at least $H_0=v_B |S|/(288d_0)$ edges remain. Their receiver
+degrees were already one before this last deletion. Consequently every
+further subset of these edges is induced on its incident vertices.
+The sender degrees are at most $1+D_0/(2d_0)\le2D_0/d_0$.
+
+If the actual number retained is $H'\ge H_0$, discard senders of degree
+less than $Q=\fl{H'/(2v_A)}+1$. At least $H'/2$ edges remain. Trim
+each surviving sender to $Q$ edges. Then $P\ge v_A|S|/(1152d_0)$
+and $Q\ge v_B|S|/(576d_0v_A)$, as required.
+\end{proof}
+
+\begin{lemma}\label{lem:dimension}
+Take $r=\fl{\mu\ell}$ and put $D=[X^r]C_b(X)^\ell$. Then
+\begin{equation}\label{eq:dimension}
+ \log D=\ell(\log C_b(x)-\mu\log x)+o(\ell).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The coefficients $d_j=[X^j]C_b(X)^\ell$ are log-concave with interval
+support. Indeed this holds for a single factor. The Toeplitz matrix
+$(d_{j-i})$ of such a sequence has nonnegative minors of order two by
+comparison of adjacent ratios. Cauchy--Binet preserves this under
+matrix products, which correspond to convolution. The sums are finite.
+
+For large $\ell$ we have $\ell<r<b\ell$. For
+$d_{r-1}/d_r\le z\le d_r/d_{r+1}$ the term $d_r z^r$ is maximal. Thus
+\[
+ \frac1{b\ell+1}\inf_{v>0} C_b(v)^\ell v^{-r}
+ \le D\le\inf_{v>0} C_b(v)^\ell v^{-r}.
+\]
+The minimizer has tilted mean $r/\ell$ and therefore tends to $x$.
+Taking logarithms gives \eqref{eq:dimension}.
+\end{proof}
+
+For the $K$ layers in one sender region take the product of the
+selected label families. All legs know the sender label, with $P^K$
+choices, so it gives a direct sum. For each choice the two receivers
+share a finer label with $M=Q^K$ values, one per assignment of blocks.
+The sender cannot yet condition its map on this finer label.
+Lemma~\ref{lem:labels} supplies a local copy. Only then do we split
+each union into the two sets specified by that assignment. The split
+is unique, and each receiver has $D^K$ possible sets, since it must
+meet each of its $\ell$ blocks in every layer.
+
+Use the Fourier degeneration independently in the three cyclic
+regions, taking $(5M)^3$ copies in direct sum. The three exponents
+after Fourier summation are squares, so each must vanish in the
+constant term. This gives $(P^K M)^3$ direct summands, each with
+a pairing of length $M D^{2K}$ per unordered pair. The factor $M$ is
+the new receiver pairing, and the other two factors come from the
+two directions of the pair. Thus with $Y_*=\mathcal Q_{n,r}^{\bs K}$,
+\begin{equation}\label{eq:blockbound}
+ \spm(Y_*)\ge\frac{(P^K M)^3}{(5M)^3}\spm(\MM_{MD^{2K}})
+ \ge\frac{P^{3K}(Q^KD^{2K})^{9/4}}{125}.
+\end{equation}
+The loss is independent of $K$.
+
+\begin{lemma}\label{lem:round}
+Proposition~\ref{prop:active} holds also for $b\ge3$.
+\end{lemma}
+\begin{proof}
+Take $p=100s$, $\ell=\kappa p/2$, $K=2s-2$ for integers $s\ge2$.
+Then $r=\fl{75\gamma bs}$ satisfies $4r\le n=pb$. By
+\eqref{eq:vacant}, \eqref{eq:dimension} and \eqref{eq:blockbound},
+dividing the logarithm of the last lower bound by $N_*$ gives a
+limit inferior at least
+\[
+ \frac{3h(\kappa)+(9/4)(h(\kappa/2)-h(\kappa)
+       +\kappa(\log C_b(x)-\mu\log x))}{3b}=\Lcal_b(\gamma).
+\]
+Here $\log v_A=p h(\kappa)+o(p)$ and $\log v_B=p h(\kappa/2)+o(p)$.
+Choose the largest $s$ with $J_*=4sr\le J$. Since $J_*/s^2\to300\gamma b$
+and successive values differ by $O(s)$, we have $J-J_*=o(J)$.
+For each missing unit add a disjoint two-point set per pair,
+using $(1,-1)$ at both ends and halving one end to normalize the
+pairing. This preserves the simultaneous vanishing and gives
+$n_1=N_*+6(J-J_*)=2J/\gamma+o(J)$. At $\gamma=1/3$ we have
+$4r=n$ exactly, so \eqref{eq:bidir} gives $n_1=6J$.
+\end{proof}
+
+\section{Retaining a constant fraction of the diagonal}\label{sec:diagonal}
+
+The active part uses $2J$ units of degree in each leg. To compare
+with the original dimension we need nearly the whole binomial coefficient
+from the unused points. A polynomial loss here could exceed the gain
+from the active part.
+
+\begin{lemma}\label{lem:common}
+If $20r\le7n$, then $F_0^{n,r}$ degenerates to a diagonal of length
+at least $\binom nr/25$. This includes $n=r=0$.
+\end{lemma}
+\begin{proof}
+For $r=0$ the tensor is scalar. Otherwise $n\ge3$. Order all $r$-sets
+by element sum, breaking ties arbitrarily. Scan their coordinate
+functionals on $H_{n,r}$ in this order, retaining one if it is independent
+of all preceding ones. Scan again in reverse. Each scan retains
+$d(n,r)$ pivots. In the first scan every set containing $n$ is discarded.
+Indeed, deleting $n$ gives a completion equation expressing this
+coordinate in terms of strictly earlier ones. In the reverse scan
+the same holds for sets containing $1$. The two discarded sets of
+coordinates therefore overlap in at least $\binom{n-2}{r-2}$ places.
+
+With $p=r/(n+1)\le7/20$, inclusion-exclusion gives the following
+lower bound for the fraction of common pivots.
+\begin{equation}\label{eq:pivots}
+ 1-2\frac{p}{1-p}+\frac{r(r-1)}{n(n-1)}
+ \ \ge\ \frac{13}{20}+p+p^2-\frac{2p}{1-p}\ >\ \frac1{25}.
+\end{equation}
+The last fraction on the left is at least $p^2-p/(n+1)$ and
+$p/(n+1)\le7/20-p$. For the strict inequality use
+$p^2\ge7p/10-49/400$ and $2p/(1-p)\le40p/13$. The resulting affine
+lower bound takes its minimum at $7/20$.
+
+For each common pivot $i$ choose harmonic inputs $a_i,b_i$, normalized
+to one there, with $a_i$ zero on earlier coordinates and $b_i$ zero
+on later ones. These exist by independence in the respective scans.
+Then $F_0(a_i,b_j,a_k)$ vanishes unless $i\le j$ and $k\le j$.
+Weight the three inputs by $v^{-i},v^{2j},v^{-k}$, using the same
+numbering in all three legs. On a nonzero entry the exponent
+$(j-i)+(j-k)$ is nonnegative and vanishes only for $i=j=k$.
+Only that pivot contributes, with value one, giving the required diagonal.
+\end{proof}
+
+Now put $n=N-n_1$ and $r=t-2J$. Restrict to products of harmonic
+inputs on the two parts. Equal local degrees in the three legs force
+the three pair counts to agree within each part. Therefore
+\begin{equation}\label{eq:split}
+ F_j^{N,t}\mapsto\sum_{u+v=j} F_u^{n_1,2J}\bs F_v^{n,r},
+\end{equation}
+where only admissible indices occur. With the maps from
+Proposition~\ref{prop:active}, the image of $T$ is exactly
+$c_JY\bs F_0^{n,r}$. Thus if $n_1\le N$ and $20r\le7n$,
+\begin{equation}\label{eq:credit}
+ \log\spm(T)\ge\log\spm(Y)+\log\binom nr-\log25 .
+\end{equation}
+In particular, for $n_1=3u$ and $u\ge3J$ the first term can be
+taken to be at least $(9/4)\log d(u,J)$ by the three-pair construction.
+The same fixed point values both factors after isolation.
+No multiplicativity of asymptotic rank on different tensors is required.
+
+\section{A uniform comparison of the two parts}\label{sec:uniform}
+
+Write $a_N=t/N$, $s_N=2J/t$ and $G=\log(\spm(T)/d)$.
+The next estimate tracks what we pay to remove the active part.
+
+\begin{lemma}\label{lem:loss}
+For $0\le n_1\le N$ and $2r\le n$, with $n,r$ as above,
+\begin{equation}\label{eq:loss}
+ \log\binom Nt-\log\binom nr
+ \le \max\{n_1,2J/a_N\}\,h(a_N)+O(1)
+\end{equation}
+with an absolute constant.
+\end{lemma}
+\begin{proof}
+For $0\le k\le m/2$, Stirling's formula with bounded remainder gives
+\[
+ \log\binom mk=m h(k/m)-\tfrac12\log\max(1,k)+O(1),
+\]
+where the entropy term is zero for $m=k=0$. This follows by retaining
+the half-logarithms in the three factorials and using $m-k\ge m/2$.
+In the difference on the left of \eqref{eq:loss} the half-logarithms
+contribute $\tfrac12\log(\max\{1,r\}/t)\le0$ since $r\le t$ and
+$t\ge1$. The two bounded remainders contribute $O(1)$.
+For $n>0$ put $c=r/n$. If $c\le a_N$ then
+$h(c)\ge(c/a_N)h(a_N)$ by concavity. Otherwise $h(c)\ge h(a_N)$
+by monotonicity up to $1/2$. These give the two alternatives in
+\eqref{eq:loss}. When $n=0$ the first entry of the maximum is $N$.
+\end{proof}
+
+\begin{lemma}\label{lem:sparse}
+For $J\ge1$ and $a_N\le1/9$ one has $G\ge L/4-O(J+1)$.
+\end{lemma}
+\begin{proof}
+Set $u=\fl{2J/(3a_N)}$, so $u\ge J/(3a_N)\ge3J$.
+Since $3u\le2J/a_N$, the residual density is at most $a_N$
+when there are residual points. We may use \eqref{eq:credit}.
+Now $\log d(u,J)\ge J\log(1/a_N)-O(J+1)$ by the same Stirling
+bound, since $d(u,J)\ge\frac12\binom uJ$ and $h(J/u)\ge(J/u)\log(u/J)$.
+In \eqref{eq:loss} the loss is at most $2L+O(J+1)$ since
+$h(a)\le a\log(1/a)+a/\ln2$. Subtracting this from
+$(9/4)\log d(u,J)$ proves the claim even for bounded $J$.
+\end{proof}
+
+\begin{lemma}\label{lem:bulk}
+Suppose $a_N\to a>0$, $s_N\to s$ and $J\to\infty$.
+Choose a single branch $\Lcal_b$ from \eqref{eq:rate} valid near
+$a$ within $(0,1/3]$. Then
+\begin{equation}\label{eq:bulk}
+ \liminf\frac{G}{J}\ge \frac2a\bigl(\Lcal_b(a)-h(a)\bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+If $a=1/3$, take $\gamma=1/3$ in Proposition~\ref{prop:active}.
+Then $n_1=6J$, so $3(t-2J)\le N-6J$ even for an empty remainder.
+Since $6J\le 2J/a_N$, \eqref{eq:credit} and \eqref{eq:loss} give
+\eqref{eq:bulk} directly.
+
+For $a<1/3$ first fix $\gamma>a$ sufficiently close to $a$.
+Eventually $n_1=2J/\gamma+o(J)\le2J/a_N\le N$, so the residual
+density is at most $a_N$ when any points remain. By
+\eqref{eq:credit} and \eqref{eq:loss} we get
+\[
+ \liminf G/J\ \ge\ (2/\gamma)\Lcal_b(\gamma)-(2/a)\,h(a).
+\]
+Let $\gamma$ decrease to $a$. This order of limits absorbs the rounding error.
+
+\smallskip\noindent
+\textit{Precision when $s=0$.}\label{lem:small}
+Here $n/N\to1$ and $r/t\to1$. The half-logarithmic difference
+$\tfrac12\log(r/t)$ tends to zero, so the total Stirling correction
+is bounded even in absolute value. No loss of order $\log N$ has been
+absorbed into $o(J)$.
+
+\smallskip\noindent
+\textit{When $s>0$.} We use only the upper bound in \eqref{eq:loss}. At $r=0$
+the half-logarithmic difference is $-\tfrac12\log t$, which can be
+unbounded in magnitude and still helps the upper bound.
+\end{proof}
+
+\section{The numerical margin}\label{sec:num}
+
+\begin{lemma}\label{lem:rates}
+For every $0<a\le1/3$ there is a branch in Table~\ref{tab:certificate}
+with
+\begin{equation}\label{eq:margin}
+ \Lcal_b(a)>h(a)+\frac{5a}{144}\log(1/a).
+\end{equation}
+
+\end{lemma}
+\begin{proof}
+Work in natural units, putting $H=h\ln2$. For $b>0$ the variance of
+the tilted size in \eqref{eq:tilt} is
+\[
+ \sigma^2=\mu+(b-1)\frac{x}{1+x}\mu-\mu^2
+       \le \mu(1-\mu/b).
+\]
+This follows by differentiating the mean with respect to $\ln x$
+and using $\mu\ge bx/(1+x)$. At the optimizing $x$ the terms involving
+$x'$ cancel in the first derivative of $\Lcal_b(a)\ln2$, giving
+$-(9/8)\ln x$. Thus
+\[
+ -(\Lcal_b\ln2)''=\frac{27b}{16\kappa\sigma^2}
+ \ \ge\ \frac{9/8}{a(1-3a/(2\kappa))}
+ \ >\ \frac{1}{a(1-a)}+\frac{5}{144a}.
+\]
+For $b=0$ direct differentiation gives the middle expression with
+$\kappa=1$. The strict inequality uses $\kappa\le1$ and $9/8>1+5/144$.
+The right side is the negative second derivative of
+$H(a)+(5a/144)\ln(1/a)$. The difference in \eqref{eq:margin} is
+therefore strictly concave on each interval. At zero its limit is zero.
+The same tilted mean is available at $1/3$ by \eqref{eq:tilt}.
+
+\begin{table}[htb]
+\centering
+\caption{Choice of branch. Entries $l,r$ are exact endpoints. Each
+nonzero endpoint is checked for the branch in its own row, including
+both choices at a shared endpoint.}\label{tab:certificate}
+\begin{tabular}{rrr@{\qquad\qquad}rrr}
+\toprule
+$l$ & $r$ & $b$ & $l$ & $r$ & $b$\\ \midrule
+$0$ & $.001$ & $0$ & $.118$ & $.170$ & $8$\\
+$.001$ & $.007$ & $785$ & $.170$ & $.218$ & $6$\\
+$.007$ & $.026$ & $118$ & $.218$ & $.247$ & $5$\\
+$.026$ & $.063$ & $34$ & $.247$ & $.300$ & $4$\\
+$.063$ & $.118$ & $15$ & $.300$ & $1/3$ & $3$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here are reproducible rational checks for the endpoints. At each
+positive end of a row with $b>0$, bisect $[0,1]$ forty times by comparing
+$bx(1+x)^{b-1}$ with $\mu C_b(x)$. For the resulting bracket $[l',r']$
+use $\ln C_b(l')+\mu\ln(1/r')$ as a lower bound for
+$\ln C_b(x)-\mu\ln x$. Move the target to the left, expressing
+$-H(a)$ as $a\ln a+(1-a)\ln(1-a)$ and the last correction as
+$(5a/144)\ln a$. For $b=0$ expand the positive entropy using logarithms
+of reciprocals. Thus all logarithms have nonnegative multipliers.
+
+For each argument $y>0$ write $y=2^k m$ with $1\le m<2$ and round
+$(m-1)/(m+1)$ down to a multiple $z$ of $10^{-9}$. Use
+\[
+ \ln y\ge k\ln2+2\sum_{i=0}^{5}\frac{z^{2i+1}}{2i+1}.
+\]
+For $\ln2$ use $0.693147180$ below and $0.693147181$ above, according
+to the sign of $k$. These bounds follow from the same series at $1/3$
+through $i=10$, with remaining tail at most
+$2z^{23}/(23(1-z^2))$ there. The resulting rational differences
+exceed $0.0000635$ at all nineteen positive ends, in natural
+units. Use the last row with $\kappa=49/50$ and expand both positive
+entropy terms in \eqref{eq:rate} using logarithms of reciprocals.
+The explicit certificates in \code{StrongTable.lean} use the
+lower-bound proof in \code{NumBounds.lean}. Concavity gives the
+result, including strict positivity inside the first interval.
+\end{proof}
+
+\section{One constant for all sizes}\label{sec:end}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Lemma~\ref{lem:upper} gives the upper bounds and the flattening claim.
+For each unit of $J$ use one disjoint two-point set per pair,
+with $(1,-1)$ at both ends. This gives a nonzero scalar at the last
+index and kills all lower terms. These $6J$ points leave residual
+density at most $1/3$. Thus \eqref{eq:credit} and \eqref{eq:loss}
+give $G\ge -(2J/a_N)h(a_N)-O(1)$, also for $J=0$ with an empty
+first part. In particular $G$ is bounded below whenever $L$ is bounded,
+since $h(a)/a\le\log(1/a)+1/\ln2$.
+
+Suppose $5L/72-G$ is unbounded above. Choose a sequence on which it
+tends to infinity, allowing even $\spm$ to vary. Then $L\to\infty$.
+Extract a subsequence with $a_N\to a\in[0,1/3]$ and $s_N\to s\in[0,1]$.
+If $a=0$, Lemma~\ref{lem:sparse} contradicts the choice since
+$J/L\to0$. Otherwise $J\to\infty$, and Lemmas~\ref{lem:bulk}
+and~\ref{lem:rates} give
+\[
+ \liminf G/J\ge (2/a)(\Lcal_b(a)-h(a))>(5/72)\log(1/a).
+\]
+This contradicts $L/J\to\log(1/a)$. All bounds were uniform in the
+point, using only \eqref{eq:pairs} for its matrix multiplication values.
+Finally $\spm(T)\le\arank(T)$ by duality.
+\end{proof}
+
+\begin{corollary}\label{cor:mixed}
+For any $s$ forms $T_i$ as in Theorem~\ref{thm:main} with dimensions
+$d_i$ and parameters $L_i$, and $q\ge1$,
+\[
+ \arank\bigl(\MM_q\bs T_1\bs\cdots\bs T_s\bigr)
+ \ \ge\ q^{9/4}\left(\prod_i d_i\right)
+ 2^{(5/72)\sum_i L_i-Cs}.
+\]
+\end{corollary}
+\begin{proof}
+Evaluate the product at a single point satisfying \eqref{eq:pairs}
+and use its multiplicativity and \eqref{eq:main}.
+\end{proof}
+
+\begin{corollary}\label{cor:bounded}
+For any sequence in the theorem, boundedness of any one of
+$\arank(T)/d$, $R(T)/d$, $\srank(T)/d$ is equivalent to boundedness
+of $L$. Each ratio tends to infinity exactly when $L$ does.
+\end{corollary}
+\begin{proof}
+Apply \eqref{eq:main} in both directions. The same argument applies
+to any quantity between the point value and symmetric rank, after
+division by $d$.
+\end{proof}
+
+For instance, take $N=6m$ and $T=F_1$ throughout. For $t=2m$
+we have $L=\log3$, while for $t=2$ we have $L=\log(3m)$.
+The three ratios stay bounded in the first sequence and tend to
+infinity in the second.
+
+\begin{corollary}\label{cor:slow}
+For every $0<a\le1/3$ and every sequence $B_N\to\infty$, there
+are pure terms $F_J$ with $t=\fl{aN}$ and $J=o(N)$ for all sufficiently
+large $N$ such that all three ratios tend to infinity and are eventually
+at most $B_N$.
+\end{corollary}
+\begin{proof}
+We may take $B_N>2$ after discarding a finite initial segment.
+Set $t=\fl{aN}$ and for all sufficiently large $N$ choose
+\[
+ J=\min\left\{\fl{\sqrt N},
+   \fl{\frac{\log B_N-1}{\log(N/t)}}\right\}.
+\]
+The denominator tends to $\log(1/a)>0$, so $J\to\infty$. Since
+$J\le\sqrt N$, we have $J=o(N)$ and eventually $2J\le t$. For
+$T=F_J$ the ratios then diverge by Corollary~\ref{cor:bounded},
+and the upper bound in \eqref{eq:main} makes them all at most $B_N$.
+\end{proof}
+
+\section{The sharp exponent at the last layer}\label{sec:corner}
+
+\begin{theorem}\label{thm:sharp}
+With the additional balanced partition estimate \eqref{eq:liu},
+let $N=6J$ and $t=2J$. For every $T$ with $c_J\ne0$,
+\[
+ 6J-O(\sqrt{J\log(J+1)})\le\log\arank(T)
+ \le\log R(T)\le\log\srank(T)\le6J .
+\]
+For $F_0$ all three logarithms are $6J h(1/3)+O(\log(J+1))$.
+\end{theorem}
+
+The lower bound here uses the point $\spt$ and is independent of
+\eqref{eq:pairs}. First we explain which coefficients the two
+restrictions used in its proof can access.
+
+\subsection{Two operators and the shortest uniform length}
+
+Set $A=q^2+4$. We allow the two letters $Mf=qf$ and
+$\mathcal D f=A f'$, with words acting by composition.
+Let $V_k$ be the even polynomials in $q$ of degree at most $k$ and
+write $[A^j]$ for the coefficient functional in the basis of powers of $A$.
+
+\begin{theorem}\label{thm:words}
+Let $k=2m$ and $\Lambda\in V_{2k}^*$. Put $\lambda_i=\Lambda(A^i)$.
+The restrictions to $V_k$ of the functionals $\Lambda W$ for words
+of length exactly $k$ span
+\[
+ \operatorname{span}\{[A^j]:0\le j\le m,\
+       (\lambda_j,\ldots,\lambda_{j+m})\ne0\}.
+\]
+If $\Lambda(1)\ne0$, their span contains $f\mapsto f(2\mathrm i)$.
+For these two letters $k$ is optimal in the worst case. For some
+$\Lambda$ fixed in advance on $\C[q]$ with $\Lambda(1)=1$, no combination
+of shorter words of either parity recovers this evaluation.
+\end{theorem}
+\begin{proof}
+Write the current polynomial as $q^\epsilon f(A)$ and set
+$\theta=A\partial_A$. On an even input $f$, the letters $M,\mathcal D$
+give $qf,2q\theta f$. On an odd input $qf$ they give
+$(A-4)f,Af+2(A-4)\theta f$. Thus a word of length $k$ sends $A^j$
+into the span of $A^j,\ldots,A^{j+m}$, giving one inclusion.
+
+For the reverse, suppose $f(A)$ has lowest and highest nonzero powers
+$v,z$. Let $l$ letters remain, $\epsilon=l\bmod 2$ and
+$z-v\le\fl{l/2}$. We claim that the outputs from $q^\epsilon f(A)$
+span every $A^j$ for
+\[
+ v\le j\le z+\lceil l/2\rceil.
+\]
+The claim at $l=0$ concerns just one monomial. For even $l=2a>0$
+and $v<z$, apply $\mathcal D-2zM$ and $\mathcal D-2vM$ separately.
+After removing the common factor $q$, the first output retains its
+lowest power $v$ and loses the highest one. The second retains $z$
+and loses the lowest one. Both widths are at most $a-1$.
+Induction gives intervals containing $[v,v+a]$ and $[z,z+a]$.
+They meet since $z-v\le a$. For $v=z$, apply $M$ and use induction
+directly.
+
+For odd $l=2a+1$, use $\mathcal D-(2z+1)M$ and $\mathcal D-2vM$.
+The first output is supported in $[v,z]$ with nonzero term at $v$.
+The second is supported in $[v+1,z+1]$ with nonzero term at $z+1$.
+Indeed the coefficients multiplying $A^i$ and $A^{i+1}$ under
+$\mathcal D-cM$ on $qA^i$ are $-4(2i-c)$ and $2i+1-c$.
+Induction now gives $[v,v+a]$ and $[z+1,z+1+a]$, leaving no gap.
+
+Apply the claim with $l=k$ to $0\ne f\in V_k$. All $\Lambda W$ kill
+$f$ exactly when $\lambda_v,\ldots,\lambda_{z+m}$ vanish.
+The intervals $[j,j+m]$ for occupied $j$ cover $[v,z+m]$, since
+$z-v\le m$. Thus the two spaces of functionals have identical common
+kernels, proving equality by finite-dimensional duality.
+
+The constant term in $A$ is $f(2\mathrm i)$. To see optimality for
+$k>0$, take $\Lambda$ to be evaluation at zero on all polynomials
+and $f=q^k$. Each letter lowers the vanishing order at zero by at
+most one. Any shorter word gives zero there, whereas $f(2\mathrm i)\ne0$.
+\end{proof}
+
+\subsection{From unrestricted partitions to harmonic mixtures}
+
+\begin{lemma}\label{lem:corner}
+With the single point $\spt$ in \eqref{eq:liu}, every $T$ in
+\eqref{eq:T} with $3t\le N$ and $J\ge1$ satisfies
+\[
+ \log\spt(T)\ge 6J-O\bigl(\sqrt{J\log(J+1)}\bigr).
+\]
+\end{lemma}
+\begin{proof}
+We first transfer the partition estimate to harmonic inputs. Then
+we show how to match the leading coefficients of that harmonic
+partition tensor by a restriction of an arbitrary mixture.
+
+\paragraph{Finding a large harmonic component.}
+For $n>0$ and $u_1+u_2+u_3=s\le n$ let $Q$ sum the disjoint triples of sets of
+sizes $u_i$ on the corresponding harmonic spaces. We claim
+\begin{equation}\label{eq:unequal}
+ R(Q)\le \sum_{j\le s/2}\binom nj \le 2^{n h(s/(2n))}.
+\end{equation}
+Use one local linear functional per ground point on the eight squarefree
+monomials in three variables. Its value is one on the constant and
+singletons and zero on the others. Taking the product of these
+functionals on the three input polynomials gives $Q$. By translation
+invariance we may subtract one in each variable. The resulting
+singleton, pair and triple moments are $0,-1,2$. Thus $Q$ is a
+combination of forms $E_z$ having no singleton and $z$ triple points.
+Their pair counts are $(u_i+u_j-u_k-z)/2$ for distinct $i,j,k$.
+Only nonnegative integer counts are allowed.
+
+The same centered Bernoulli calculation as in \eqref{eq:Bernoulli},
+now with the three respective degrees in the definition of $G_j$, gives
+\[
+ \sum_j G_j v^j=(1+v)^{n-s}\sum_z E_z v^{(s-z)/2}(1-v)^z.
+\]
+The lowest powers on the right are distinct and at most $s/2$.
+Triangular elimination gives the first inequality of \eqref{eq:unequal}.
+For the second use the binomial distribution with parameter
+$p=s/(2n)\le1/2$. For $j\le np$ the weight $p^j(1-p)^{n-j}$ is at least
+$2^{-nh(p)}$, with the case $p=0$ immediate.
+
+For $n=3m$ split off $\ker D$ repeatedly to obtain
+\[
+ M_{n,m}=\bigoplus_{d=0}^m U^dH_{n,m-d}.
+\]
+Projections on the three legs extend each of the $(m+1)^3$ components
+of $B_m$ by zero. Restriction recovers it, so its value is unchanged.
+By subadditivity some component has value at least $\spt(B_m)/(m+1)^3$,
+adding $3\log(m+1)$ to the loss in \eqref{eq:liu}. Thus for some $d_1,d_2,d_3$
+\[
+ C(x_1,x_2,x_3)=B_m(U^{d_1}x_1,U^{d_2}x_2,U^{d_3}x_3),
+ \qquad \log\spt(C)\ge3m-9\log(m+1).
+\]
+Writing $D_0=\sum d_i$ and $u_i=m-d_i$, one has $C=D_0!\,Q$.
+Indeed, the factors $d_i!$ from raising cancel the denominator in
+the multinomial count for distributing the remaining points.
+By \eqref{eq:unequal} and $1-h(1/2-v)\ge2v^2/\ln2$, obtained by
+integrating the second derivative, $D_0\le\sqrt{54m\ln(m+1)}$.
+
+\paragraph{Restoring the missing degrees.}
+Let $W_b$ be $B_b$ restricted to $H_{3b,b}^3$. To see that it is nonzero,
+put $(1,1,-2)$ in every leg on each of $b$ triples and take products.
+The value is $(-12)^b$. Write $b=m+l$ with $l\ge\max_i d_i$.
+For each $d=d_i$, $u=m-d$, attach $y\in H_{3l,l}$ to $x\in H_{n,u}$ by
+\begin{equation}\label{eq:lift}
+ \sum_{j=0}^{d} a_j U^{d-j}x\otimes U^j y,\qquad
+ a_0=1,\quad
+ \frac{a_{j+1}}{a_j}=-\frac{(d-j)(n-2u-d+j+1)}{(j+1)(l-j)} .
+\end{equation}
+Lemma~\ref{lem:commute} shows as in \eqref{eq:correction} that this is
+harmonic. In a partition, the auxiliary region cannot contain
+$3l+\sum j_i$ selected points unless every $j_i=0$. Hence
+$C\bs W_l\preceq W_b$. Taking $l=\lceil8\sqrt{b\log(b+1)}\rceil$
+for all sufficiently large $b$ ensures $l<b$ and $l\ge D_0$.
+Set $e(b)=3b-\log\spt(W_b)\ge0$ by \eqref{eq:unequal}. Then
+\[
+ e(b)\le9\log(m+1)+e(l),\qquad e(b)=O(\log(b+1)).
+\]
+Indeed $\log(l+1)\le(3/4)\log(b+1)$ eventually, so induction works
+with any sufficiently large constant at least $36$ covering the
+finite initial range. Keeping $W_l$ and using the same $\spt$ throughout
+is what gives this logarithmic loss.
+
+\paragraph{Two operations with the same last two maps.}
+For $t\ge1$ set $P_t(q)=\sum_j q^{t-2j}F_j^{3t,t}$. Its local moments on the
+constant, singletons, pairs and triple are $1,0,1,q$ respectively.
+By the centered moments $0,-1,2$ above,
+$W_t=\mathrm i^{3t}P_t(2\mathrm i)$, where $\mathrm i^2=-1$.
+To match the top flag coefficients of $P_t(2\mathrm i)$,
+we combine restrictions by varying only the first-leg map.
+
+Let $M$ multiply by $q$ and $\mathcal D=(q^2+4)\partial_q$.
+There are restrictions of $P_{t+1}$ to $MP_t$ and $\mathcal D P_t$
+with the last two maps identical.
+
+Indeed, on the three new points attach $(1,-1,0)$ to each of the last
+two legs. On the first leg the map $x\mapsto x\otimes(1,0,-1)$
+produces $q P_t$. A second harmonic map is
+\[
+ x\mapsto x\otimes(1,1,0)-(2/t)Ux\otimes e_\varnothing ,
+\]
+since the completion operator $D$ satisfies $DUx=tx$.
+This map produces $2qP_t-(4/t)K_t$, where $K_t$ uses
+$Ux$ on the old points in the first leg with the same local moments.
+To compute $K_t$, replace the unselected basis vector $e_0$ in that
+leg by $e_0+v e_1$ at every old point. The linear term adds one
+previously unselected point to the first leg. At each $(t+1)$-set $S$
+it gives $\sum_{i\in S}x_{S\setminus\{i\}}=(Ux)_S$.
+The new singleton means are $0,v,v$. Centering gives pair
+moments $1,1,1+qv-v^2$ and triple moment $q-2v$. Thus
+\begin{equation}\label{eq:operator}
+ K_t=[v]\sum_j(1+qv-v^2)^j(q-2v)^{t-2j}F_j^{3t,t}
+     =\tfrac12(tqP_t-\mathcal D P_t).
+\end{equation}
+Scaling the second choice of first-leg map by $t/2$ gives $\mathcal D P_t$.
+The maps are independent of $q$, so each word of length $k$ in
+$M,\mathcal D$ acts by restriction from $P_{t+k}$. To combine such words
+linearly, combine only their first-leg maps.
+
+\paragraph{Recovering the highest coefficients.}
+Suppose $N=3b$, $t=b$ even and $J=b/2$. Define
+$\Lambda(q^{b-2j})=c_j$, so $T=\Lambda(P_b)$ and $\Lambda(1)\ne0$.
+For positive even $k$ with $2k\le b$ put $t'=b-k$.
+Apply Theorem~\ref{thm:words} to the restriction of $\Lambda$ to $V_{2k}$.
+We obtain a linear combination $L_0$ of words of length $k$ with
+\[
+ \Lambda(L_0 f)=f(2\mathrm i)\qquad(f\in V_k).
+\]
+They restrict from degree $b$ to $t'=b-k$ using the same last two maps.
+The maps are independent of $q$, so applying $\Lambda$ commutes
+with the restriction. Every word sends polynomials of degree at most
+$t'$ to polynomials of degree at most $b$. Consequently
+$S=\Lambda(L_0 P_{t'})\preceq T$ agrees with $P_{t'}(2\mathrm i)$
+at every index with $t'-2j\le k$.
+Writing $n'=3t'$, the remaining terms have $t'+j<(n'-k)/2$.
+Triangular elimination and the binomial estimate in \eqref{eq:unequal} give
+\[
+ R(P_{t'}(2\mathrm i)-S)\le
+ 2^{n'h(1/2-k/(2n'))}\le 2^{n'-k^2/(2n'\ln2)}
+\]
+when $k<n'$. Take $k$ to be the smallest even integer at least
+$A_0\sqrt{N\log(N+1)}$ with $A_0$ fixed. Since $n'\le N$ and $e(t')=O(\log(N+1))$, we can choose
+$A_0$ large enough that $k^2/(2n'\ln2)\ge e(t')+1$ eventually.
+Also $k<n'$ and $2k<b$ eventually. The error rank is then at most
+$\spt(W_{t'})/2$. Since $W_{t'}$ and $P_{t'}(2\mathrm i)$ differ
+by a nonzero scalar, subadditivity gives
+$\spt(T)\ge\spt(S)\ge\spt(W_{t'})/2$, hence
+$\log\spt(T)\ge N-O(\sqrt{N\log(N+1)})$.
+
+Finally split off $6J$ points of degree $2J$ by \eqref{eq:split}.
+On the remainder use the same harmonic inputs in all legs, one
+$(1,1,-2)$ per triple for $t-2J$ triples. They fit since $N\ge3t$,
+and their diagonal evaluation is nonzero. Thus the coefficient at
+$J$ remains nonzero on the first part. Apply the even case there
+with $b=2J$. For the finitely many small $J$ increase the implied
+constant, using $\spt(T)\ge1$ for nonzero $T$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:sharp}]
+Lemma~\ref{lem:corner} gives the lower bound. The cube expansion
+gives the upper bound $\sum_{i=0}^J\binom{6J}{2J+i}\le 2^{6J}$.
+For $F_0$, flattening and the first cube sum sandwich the three
+ranks between $\tfrac12\binom{6J}{2J}$ and $\binom{6J}{2J}$.
+Stirling's formula completes the proof.
+\end{proof}
+
+\section{Beyond the stable range}\label{sec:extended}
+
+\subsection{Which coordinates remain independent?}
+
+For $2t\le N$ set
+\[
+ e=\max\{0,\lceil(3t-N)/2\rceil\},\qquad
+ D_*=\fl{t/2}-e,\qquad
+ P_{N,t}(q)=\sum_j q^{t-2j} F_j^{N,t}.
+\]
+
+\begin{proposition}\label{prop:reduced}
+The forms $F_0,\ldots,F_{D_*}$ form a basis of all invariant trilinear
+forms. If $D_*<0$ the space is zero. The linear relations among the
+full list of coefficients are given by
+\begin{equation}\label{eq:divisible}
+ (q^2+4)^e\mid P_{N,t}(q).
+\end{equation}
+\end{proposition}
+\begin{proof}
+The endpoints in \cite[Corollary~5]{Rosas} are $x=e$ and
+$y=\lceil(t+1)/2\rceil$, giving dimension $\max(0,D_*+1)$.
+For independence observe that $J\le D_*$ is equivalent to
+\begin{equation}\label{eq:admissible}
+ 2J\le t,\quad 2t+2J\le N,\quad
+ 2t+2J=N\ \Longrightarrow\ t\ \text{even}.
+\end{equation}
+In fact $2\fl{t/2}=t-(t\bmod 2)$.
+
+For $2s\le m$ we can make $F_0^{m,s}$ nonzero unless $2s=m$ and
+$s$ is odd, when the invariant space is zero. Use one four-point
+block per two units of degree and one triple for an odd unit.
+On a quartet put $x_{14}=x_{23}=-2$ and $x_{ij}=1$ on the other four
+pairs. The row sums vanish and $\sum x_{ij}^3=-12$ over unordered
+pairs. On a triple use $(1,1,-2)$. Take products, also allowing an
+empty product. Now reserve $6J$ points for the two-point pairings of
+Proposition~\ref{prop:flag}. On the remainder $(m,s)=(N-6J,t-2J)$
+the diagonal test works by \eqref{eq:admissible}. Thus any proposed
+relation with last index $J\le D_*$ gives a nonzero evaluation.
+
+To describe all relations, assume $D_*\ge0$, as otherwise every
+coefficient is zero. Direct evaluation on the quartet above gives
+$F_1=-48$ and hence $P_{4,2}(q)=-12(q^2+4)$. Use $e$ such quartets.
+The remaining parameters $n=N-4e$, $r=t-2e$ satisfy $n\ge3r\ge0$.
+The convolution \eqref{eq:split}, valid for arbitrary splits of
+the degree, identifies the restricted polynomial with
+\[
+ (-12)^e(q^2+4)^e P_{n,r}(q).
+\]
+Restriction to these tests is injective on the invariant space.
+Indeed the first $D_*+1$ coefficients in descending degree restrict
+to an invertible triangular combination of the stable basis on the
+remaining points. A linear functional on polynomials of the required
+degree and parity therefore annihilates $P_{N,t}$ exactly when it
+annihilates all $(q^2+4)^e q^{r-2i}$, $0\le i\le D_*$.
+By duality the scalar evaluations of $P_{N,t}$ span precisely the
+space of these multiples, proving \eqref{eq:divisible} and completeness
+of the resulting relations.
+\end{proof}
+
+For example, $N=100$, $t=34$ gives $e=1$ and $D_*=16$.
+Evaluation at $2\mathrm i$ eliminates
+$F_{17}=-\sum_{j=0}^{16}(-4)^{17-j}F_j$.
+From now on $J$ always refers to the last nonzero coordinate
+\emph{after} this elimination.
+
+\subsection{A larger range for the residual diagonal}
+
+\begin{lemma}\label{lem:wider}
+For $9r\le4n$ the diagonal $F_0^{n,r}$ degenerates to a diagonal of
+length at least $2^{-1800}\binom nr$.
+\end{lemma}
+\begin{proof}
+If $n<1800$ use the nonzero test above and retain a single entry.
+If $20r\le7n$ use Lemma~\ref{lem:common}. Otherwise put $m=n-20$,
+so $11\le r$ and $20r\le9m$. Set aside two disjoint reserves of ten
+points each. On the central $m$ points take the space
+$W=\ker(D^{11}:M_{m,r}\to M_{m,r-11})$. Its codimension is at most
+\[
+ \binom m{r-11}\le (9/11)^{11}\binom mr < \tfrac14\binom mr .
+\]
+The forward and reverse pivot scans on $W$ therefore have at least
+half the coordinates in common.
+
+Lift $W$ to harmonic inputs by \eqref{eq:correction} with $s=10$ and
+the empty-set vector on a reserve. Use one reserve for legs one and
+three and the other for leg two, leaving the unused reserve empty.
+On the diagonal a point must occur in all three inputs, so only the
+uncorrected terms contribute. We can now use exactly the triangular
+degeneration in Lemma~\ref{lem:common} on the central coordinates.
+Finally $\binom mr\ge 2^{-20}\binom nr$ since each deletion retains
+at least half the sets.
+\end{proof}
+
+\subsection{Uniform separation with the reduced index}
+
+\begin{theorem}\label{thm:extended}
+Assume \eqref{eq:pairs} and \eqref{eq:liu}. For $1\le t\le17N/50$
+and any nonzero invariant trilinear form, define $J$ using
+Proposition~\ref{prop:reduced} and $L=J\log(N/t)$. Then for an
+absolute $C'$,
+\[
+ \frac L{17}-C'
+ \le\log\frac{\arank(T)}d\le\log\frac{R(T)}d
+ \le\log\frac{\srank(T)}d\le L+\log(33/16).
+\]
+All three flattenings have rank $d$. Corollary~\ref{cor:bounded}
+holds throughout this range.
+\end{theorem}
+\begin{proof}
+The argument for Lemma~\ref{lem:orbit} applies when $2t\le N$.
+The triangular comparison in \eqref{eq:Bernoulli} still works at
+the origin because $(1+u)^{N-3t}$ has constant term one.
+Repeat Lemma~\ref{lem:upper} with
+$\binom Nt/d=(N-t+1)/(N-2t+1)\le(1-a)/(1-2a)\le33/16$,
+where $a=t/N$. For the lower bound we need only consider
+$1/3<a\le17/50$. Put $u=6J/N$, $n=N-6J$, $r=t-2J$.
+By \eqref{eq:admissible}, $2r\le n$. Also $L\le J\log3$, so the
+flattening bound suffices for bounded $J$.
+
+First suppose $u\le47/50$. Then
+\[
+ c=\frac rn=\frac13+\frac{a-1/3}{1-u}\le\frac49.
+\]
+Use the actual simultaneous restriction of Proposition~\ref{prop:active}
+at $\gamma=1/3$ on $6J$ points. By Lemma~\ref{lem:rates}, for all
+large $J$ its logarithmic value is at least
+$6J(h(1/3)+(5/432)\log3)$, with room to absorb the $o(J)$.
+Using Lemma~\ref{lem:wider} on the remainder and the half-logarithms
+as in Lemma~\ref{lem:loss} gives
+\[
+ \log\frac{\spm(T)}d\ge
+ 6J\bigl(h(1/3)+(5/432)\log3\bigr)+nh(c)-Nh(a)-O(1).
+\]
+On $[1/3,4/9]$ the function $h(x)+(9/(4\ln2))x^2$ is convex.
+As $a=u/3+(1-u)c$,
+\[
+ h(a)-u h(1/3)-(1-u)h(c)
+ \le\frac{9u}{4\ln2}(a-1/3)(c-1/3)
+ \le\frac{u}{600\ln2}.
+\]
+Since $(5/72-1/17)\ln3>6/600$, we obtain the asserted bound.
+
+For $u\ge47/50$ fix the residual inputs to the diagonal test in
+Proposition~\ref{prop:reduced}, possible by \eqref{eq:admissible}.
+By \eqref{eq:split} the coefficient at $J$ on $6J$ points is $c_J$
+times this nonzero test value. Lemma~\ref{lem:corner} now gives
+$\log\arank(T)\ge6J-O(\sqrt{J\log(J+1)})$.
+The term of index $t$ in $(t+(N-t))^N$ shows
+$\log d\le\log\binom Nt\le Nh(a)\le Nh(17/50)$.
+The strict inequality
+\[
+ (47/50)(1-\log3/102)>h(17/50)
+\]
+follows from the series in Section~\ref{sec:num}, using
+$\ln(1/3)$, $\ln(17/50)$ and $\ln(33/50)$ with positive coefficients
+after moving the right side to the left. The margin absorbs the
+sublinear loss since $L/17\le6J(\log3)/102$.
+This proves the lower bound. The two cases may use different points.
+The assertion on ratios follows by taking the two bounds together.
+\end{proof}
+
+\appendix
+\section{An explicit constant at a smaller slope}\label{sec:effective}
+
+\begin{theorem}\label{thm:effective}
+For every point and every form in Theorem~\ref{thm:main},
+\begin{equation}\label{eq:effective}
+ \log\bigl(\spm(T)/d\bigr)\ge L/17-1000 .
+\end{equation}
+\end{theorem}
+
+Here the constant $1000$ accompanies $1/17$. The constant for $5/72$
+remains unspecified. The proof replaces many layers by a single layer
+with several orders of its points. This makes all losses explicit.
+
+Use natural logarithms throughout the estimates below. Put $a=t/N$,
+$\lambda=\ln(1/a)$, $\mathcal H=h\ln2$,
+$B=2\mathcal H(a)/a+\lambda/17$, and $G_*=\ln(\spm(T)/d)$.
+For $m\le2J/a$ say a construction on $m$ points admits $w$ if,
+after adjoining the residual diagonal, it gives
+$\spm(T)\ge \exp(w)\binom{N-m}{t-2J}/(125\cdot25)$. Then
+\begin{equation}\label{eq:effective-loss}
+ G_*\ge w-(2J/a)\mathcal H(a)-13 .
+\end{equation}
+Indeed the residual density is at most $a$ when the remainder is
+nonempty. In Lemma~\ref{lem:loss} we may take the absolute error for
+each binomial to be $2$ in natural units. For $s\ge1$ the Stirling
+remainder $\ln(s!)-(s\ln s-s+\tfrac12\ln s)$ lies between $0$ and
+$1$ by Stirling's formula with remainder. For $1\le k\le s/2$ the
+additional term $\tfrac12\ln(s/(s-k))$ lies between $0$ and $1$.
+The case $k=0$ is exact. Now $4+\ln25+\ln125<13$.
+We will use $B\le2+35\lambda/17$, $.69<\ln2<.70$ and
+\[
+ \ln J\le k\ln2+J/2^k-1\qquad(J\ge1,\ k\ge0).
+\]
+
+\paragraph{Small indices and small densities.}
+The two-point tests on $6J$ points give $w=0$, handling $J=0$.
+For $a>1/9$ we have $\lambda\le3\ln2+1/8$ and $B\le27/4$,
+so $99B+13<1000\ln2$ and this also handles $J<100$ there.
+For $1\le J$ and $a\le1/9$ take $u=\fl{2J/(3a)}$ in the three-pair
+construction. For $0<z\le2/3-a$ we have $u\ge zJ/a$ and
+\[
+ u\mathcal H(J/u)\ge J(\ln(u/J)+1-J/u)
+ \ge J\bigl(\lambda+1-a/z-(1/z-1)\bigr)
+\]
+by $-\ln(1-y)\ge y$ and $\ln(1/z)\le1/z-1$.
+Here $u\ge3J$, so
+$\ln d(u,J)\ge u\mathcal H(J/u)-\tfrac12\ln J-3$.
+Inserting $w=(9/4)\ln d(u,J)$ gives
+\[
+ G_*\ge J(\lambda/4+9D'/4-2)-(9/8)\ln J-20,\qquad
+ D'=1-a/z-(1/z-1).
+\]
+For $a\le.001$ take $z=33/50$, so $D'\ge2/5$ and
+$\lambda\ge9\ln2>6.2$. Substituting the tangent with $k=4$
+gives $G_*\ge J\lambda/17-1000\ln2$.
+For $J<100$ the same follows with $z=1/2$, $D'\ge-1$, $k=5$.
+
+\begin{lemma}\label{lem:order}
+Let $r,\ell\ge1$, $n=2\ell b$, $4r\le n$ and $H\ge1$ with
+$4(n+1)\le3^{2H}(n-4r+1)$.
+For $J\ge2r+2H$ set $\delta=J-2r-2H$, $m=3(n+4H)+6\delta$,
+$M=\binom{2\ell}\ell$ and $D=[X^r]C_b(X)^\ell$. Assume $D>0$.
+When $m\le2J/a$ the construction on $m$ points admits
+\begin{equation}\label{eq:order}
+ w=\tfrac94(\ln M+2\ln D)-3\ln\bigl(4(n+1)^2\bigr).
+\end{equation}
+\end{lemma}
+\begin{proof}
+In each sender region reserve $4H$ points. The head and tail construction
+of Proposition~\ref{prop:bidir} without middle layers gives normalized
+harmonic inputs of degrees $(2H,H,H)$ there. On the $n$ remaining
+points, order sets by the sum of distinct powers of two assigned to
+the points in a chosen order. Scan for pivots as in
+Lemma~\ref{lem:common}, forward on $H_{n,2r}$ for the sender,
+backward on $\ker D^{2H+1}$ in degree $r$ for each receiver.
+Here the $D$ in the kernel denotes the completion operator.
+Use normalized triangular vectors at pivots, and zero elsewhere.
+The receiver vectors become harmonic using \eqref{eq:correction}
+towards the reserve with $s=2H$. Any positive correction is impossible
+in a contributing term. Indeed the sender set equals the disjoint union
+of the two receiver sets in this region, and the sender uses exactly
+$2H$ reserve points.
+
+Write $\nu$ for the sum of powers of two. Give the three nominal
+indices $S,U,V$ weights $-\nu(S),\nu(U),\nu(V)$.
+An actual nonzero term uses $S'=U'\sqcup V'$ with
+$\nu(S)\le\nu(S')$ and $\nu(U')\le\nu(U)$, $\nu(V')\le\nu(V)$.
+Thus the total weight is nonnegative. It vanishes only at the original
+indices, by uniqueness of binary expansion. The constant term selects
+exactly those disjoint unions for which all three sets are pivots.
+
+Under a uniform permutation a given sender set is a pivot with probability
+$d(n,2r)/\binom n{2r}\ge(n-4r+1)/(n+1)$.
+Each receiver fails with probability at most
+$\binom n{r-2H-1}/\binom nr\le3^{-2H}$ by codimension and $4r\le n$.
+By hypothesis each union survives with probability at least $1/(2(n+1))$.
+A batch of $2(n+1)$ independent orders misses a given union with
+probability at most $1/2$. Taking $2(n+1)$ batches, the union bound
+over fewer than $4^{n+1}$ pairs gives a cover with $4(n+1)^2$ orders.
+
+Sum these constant terms using that many copies in direct sum.
+The coefficient of each valid union is now its positive coverage count.
+Take independent order indices in the three cyclic regions.
+Use the two-point tests for $\delta$ extra units and adjoin the
+residual diagonal as in \eqref{eq:split}. The active part has no triple
+point, so all lower coefficients vanish. Use all $2\ell$ blocks with complementary receiver labels as in
+Section~\ref{subsec:assignments}. After the Fourier step, the sender
+knows the label, so its union determines the two receiver sets.
+It can now divide by their coverage count locally.
+As in \eqref{eq:blockbound}, the matrix factor contributes
+$(MD^2)^{9/4}/125$, divided by the cube of the cover size.
+The diagonal contributes at least $\binom{N-m}{t-2J}/25$,
+proving \eqref{eq:order}.
+\end{proof}
+
+\begin{lemma}\label{lem:effective-round}
+Suppose $J\ge100$, $.001\le a\le1/3$. Choose a positive $b$ from
+Table~\ref{tab:certificate}, now using \emph{all} blocks even for $b=3$.
+Put $\mu=3ab/2$, $\ell=\fl{r/\mu}$, $n=2\ell b$, where
+\[
+ \begin{array}{lll}
+ b\ge4 & H=11, &r=\fl{J/2}-11,\\
+ b=3 & H=5+\fl{\log_2 J}, & r=3\fl{(J-2H)/6}.
+ \end{array}
+\]
+These data satisfy Lemma~\ref{lem:order} with $m\le2J/a$,
+$n+1\le1024J$ and $1<r/\ell\le\min(11,b/2)$.
+\end{lemma}
+\begin{proof}
+We have $0\le\delta\le1$ or $0\le\delta\le5$ respectively, and $r\ge39$.
+For the second row use $88+2k\le2^k$ for $k=\fl{\log_2 J}\ge7$ by
+induction, checking $k=6$ directly. At the table endpoints,
+$1<\mu\le33/4$. Thus $\ell\ge1$, $\ell<r$ and
+$r/\ell<r\mu/(r-\mu)\le11$.
+For $b\ge4$ the right endpoints give $\mu\le39(1-31a/10)$,
+so $\ell\mu>r-\mu\ge31ar/10$. Hence $15n\ge62r$ and
+$n-4r\ge n/31$. For $b=3$ we have $\ell\ge2r/3$ by
+$\mu\le3/2$ and $3\mid r$. Also $n<6J$ and
+$3^{2H}\ge3^{10}2^{\fl{\log_2 J}}>24J+4$.
+These verify both order conditions and $r/\ell\le b/2$.
+Since $\ell<r<b\ell$, the coefficient $D$ is positive.
+Finally $n\le4r/(3a)$ implies $n+1\le1024J$ and
+$3(n+4H)+6\delta\le2J/a$.
+\end{proof}
+
+\begin{lemma}\label{lem:effective-margin}
+With these data, $w\ge JB-676$.
+\end{lemma}
+\begin{proof}
+Set $P(v,x)=\ln C_b(x)-v\ln x$ and let $x_*$ have tilted mean $\mu$.
+The nine rows with positive $b$ satisfy
+\[
+ g_b(a):=\frac3{4b}\bigl(\ln2+P(\mu,x_*)\bigr)>
+ \mathcal H(a)+a\lambda/34+a/D_b,\qquad
+ D_b=\begin{cases}150& b\ge4,\\8000&b=3.\end{cases}
+\]
+Use the concavity calculation of Section~\ref{sec:num} with
+$\kappa=1$ and $1/34$ in place of $5/144$. Subtracting $a/D_b$
+leaves concavity unchanged. The same rational checks at the eighteen
+ends, recorded in \code{EffectiveTable.lean}, give positive margins.
+
+Let $y=r/\ell$, $z_*=r/\mu$, and let $x$ have tilted mean $y$.
+Since $x<1$, $\ln C_b(x)\le bx\le2y\le22$. By minimization in $x$
+and $0\le z_*-\ell<1$,
+\[
+ \frac{4r}a g_b(a)
+ \le \frac92 z_*(\ln2+P(\mu,x))
+ \le \frac92\ell(\ln2+P(y,x))+104 .
+\]
+Indeed the last difference is
+$\tfrac92(z_*-\ell)(\ln2+\ln C_b(x))$.
+The maximal-term argument of Lemma~\ref{lem:dimension} gives
+$\ln D\ge\ell P(y,x)-\ln(n+1)$. Also
+$\ln M\ge2\ell\ln2-\tfrac12\ln\ell-2$.
+Substitution in \eqref{eq:order} yields
+\[
+ w\ge2r B+4r/D_b-113-12\ln(n+1),
+\]
+using $104+9/2+6\ln2<113$ and $9/8+9/2+6<12$.
+Now $12\ln(n+1)\le84+12\ln J$. We finish by checking
+\[
+ (J-2r)B+12\ln J\le4r/D_b+479 .
+\]
+For $b\ge4$, use $B\le33/2$ from $\lambda\le10\ln2$,
+$J-2r\le23$, and the tangent with $k=11$.
+For $b=3$, use $B\le5$ from $\lambda\le2\ln2$ and
+$J-2r\le15+3\ln J$. Here $4r/D_b\ge(J-15-3\ln J)/4000$,
+and the tangent with $k=17$ gives
+$28\ln J\le28(17\ln2-1)+J/4000$. These give the stated bound.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:effective}]
+In the remaining range Lemmas~\ref{lem:effective-round}
+and~\ref{lem:effective-margin} together with \eqref{eq:effective-loss}
+give $G_*\ge J\lambda/17-689$. Since $689<1000\ln2$, division
+by $\ln2$ gives \eqref{eq:effective}.
+\end{proof}
+
+\section*{Verification and scope}\label{sec:formal}
+The Lean project is identified by
+\url{https://github.com/ixixi/specht-rank-separation}.
+The following names are relative to \code{SpechtRankSeparation}.
+The formalization uses natural logarithms internally.
+
+\code{Strong.separation} proves \eqref{eq:main} starting from
+\eqref{eq:T}. Its input \code{Strong.Fixed} supplies the spectral
+properties used here. These are additivity on identical copies,
+the matrix lower bound in \eqref{eq:pairs}, monotonicity for the
+weighted degenerations used in the proof, and domination by
+asymptotic rank. The uniform lower estimate precedes the choice of
+point. The formal argument evaluates the combined degeneration on
+the original input directly. Only the separate evaluation of the
+active part, \code{Strong.isolated}, adds \code{ArrayMonotone} for
+finite arrays. The main proof checks the harmonic corrections,
+the vacant block selection, the Fourier maps, the entropy bounds
+and the rational witnesses. \code{Strong.ratio\_scales} and
+\code{Strong.slow\_all} give the sequence statements.
+\code{Strong.mixed} adds consistency under choice of basis,
+multiplicativity and domination by decomposition length.
+
+\code{Effective.lower} proves the separate bound
+\eqref{eq:effective}. Its input \code{Order.Point} allows local vectors
+and weights to depend on the copy and supplies the weighted inequality
+between finite arrays for the second degeneration. Both follow from
+the same spectral point by interpolation.
+
+\code{Operator.classification} and \code{Operator.optimal} check
+Theorem~\ref{thm:words} for polynomial operators. Functionals may be
+extended linearly to the whole polynomial ring. Only their values on
+the stated degree range enter the classification.
+The tensor realization of the operators and the transfer from
+\eqref{eq:liu} to Lemma~\ref{lem:corner} are paper arguments.
+\code{BoundaryInput} supplies the resulting fixed-point lower
+bound and domination by asymptotic rank to \code{Sharp.last}
+and \code{Outside.separation}. The latter also takes
+\code{Outside.Matrix} for the matrix argument on the extended range.
+\code{Outside.ratio\_scales} checks the two criteria there.
+
+The variants named \code{separation\_invariant} in \code{Strong},
+\code{Effective} and \code{Outside} additionally take the dimension
+from Rosas's formula. Lean checks independence of the specified
+coordinates and the triangular cube expansion. \code{Outside.relations}
+and \code{Outside.divisible} check the characterization of the
+relations and \eqref{eq:divisible} using the same dimension input.
+Neither the identification with the Specht module nor the existence
+of the spectral points is formalized. We leave $C$ and $C'$ unspecified
+and make no optimality claim for the coefficients in the separation bounds.
+
+\paragraph{AI assistance.}
+ChatGPT provided review material with alternative proofs and checks.
+OpenAI Codex was used to examine these arguments, develop proofs,
+write and check the Lean formalization, perform numerical checks,
+draft and revise the English text, review it and inspect the typeset pages.
+
+\clearpage
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{CHI}
+L.~Chiantini, J.~D.~Hauenstein, C.~Ikenmeyer, J.~M.~Landsberg and
+G.~Ottaviani,
+\emph{Polynomials and the exponent of matrix multiplication},
+\arx{1706.05074v1}.
+
+\bibitem{CVZ}
+M.~Christandl, P.~Vrana and J.~Zuiddam,
+\emph{Universal points in the asymptotic spectrum of tensors},
+\arx{1709.07851v3}.
+
+\bibitem{FM}
+Y.~Filmus and E.~Mossel,
+\emph{Harmonicity and invariance on slices of the Boolean cube},
+\arx{1507.02713v5}.
+
+\bibitem{KM}
+P.~Kaski and M.~Micha{\l}ek,
+\emph{A universal sequence of tensors for the asymptotic rank conjecture},
+ITCS 2025, \href{https://doi.org/10.4230/LIPIcs.ITCS.2025.64}{LIPIcs 325,
+Article 64}.
+
+\bibitem{Liu}
+Y.~Liu,
+\emph{Sharp exponential circuit lower bounds for the noncommutative
+permanent and determinant},
+\href{https://hexagonmath.org/pdf/2611.00994v2}{Hexagon 2611.00994v2},
+26 November 2026.
+
+\bibitem{Finite}
+OpenAI, \href{https://raw.githubusercontent.com/openai/math/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/build/paper.tex}{\emph{An upper bound of $9/4$ for the matrix multiplication exponent}},
+preprint, 2 October 2026.
+
+\bibitem{MM}
+OpenAI, \href{https://mathcommunity.github.io/oai-math-revised/papers/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf}{\emph{The matrix multiplication exponent is nine fourths}},
+preprint, 24 November 2026.
+
+\bibitem{PTD}
+I.~R.~Pimentel, T.~Temesv\'ari and C.~De~Dominicis,
+\emph{Spin glass transition in a magnetic field: a renormalization
+group study}, \arx{cond-mat/0204615v1}.
+
+\bibitem{Rosas}
+M.~H.~Rosas, \emph{The Kronecker product of Schur functions indexed
+by two-row shapes or hook shapes}, \arx{math/0001084v1}.
+
+\bibitem{Singh}
+D.~P.~Singh, \emph{The matrix-multiplication spectrum of small tensors
+after $\omega=9/4$: matched ranks, square-zero radicals and certified
+conversion rates}, \href{https://hexagonmath.org/pdf/2612.06510v1}{Hexagon 2612.06510v1},
+revised 23 December 2026.
+\end{thebibliography}
+\end{document}
