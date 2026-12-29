@@ -95,6 +95,8 @@ theorem match_low (ht : 1 ≤ t) (hb : b=t+2*m) (he : b=2*(b/2))
 def diff (t : ℕ) (L : Dual ℂ Operator.P) (x y z : H t) :=
   (Outside.series x y z).eval (2*Complex.I) - L (Outside.series x y z)
 
+theorem tail_index {j : ℕ} (h : 2*m < t-2*j) : 2*(t+j) < 3*t-2*m := by omega
+
 theorem tail_decomposition (h : 2*m ≤ t) (he : t=2*(t/2))
     (L : Dual ℂ Operator.P) (hL : ∀ i : ℕ, i ≤ m → L (X^(2*i)) = (2*Complex.I)^(2*i)) :
     ∃ X : Fin (flagSum (3*t) t ((t-2*m)/2)) → Dual ℂ (H t),
@@ -117,20 +119,45 @@ theorem tail_decomposition (h : 2*m ≤ t) (he : t=2*(t/2))
     rw [ha,mul_comm]
     ring
 
-theorem diff_price (φ : Point) (h : 2*m ≤ t) (he : t=2*(t/2))
+/-- Ordinary rank of the error. Its top flag coefficient can vanish. -/
+def diffLengths (t : ℕ) (L : Dual ℂ Operator.P) : Set ℕ :=
+  {n | ∃ A B D : Fin n → Dual ℂ (H t), ∀ x y z,
+    diff t L x y z = ∑ i, A i x * B i y * D i z}
+
+def diffRank (t : ℕ) (L : Dual ℂ Operator.P) : ℝ := ↑(sInf (diffLengths t L))
+
+theorem tail_rank (φ : Point) (h : 2*m ≤ t) (he : t=2*(t/2))
     (L : Dual ℂ Operator.P) (hL : ∀ i : ℕ, i ≤ m → L (X^(2*i)) = (2*Complex.I)^(2*i)) :
-    φ.AtMost (diff t L) (Real.exp ((3*t:ℝ)*Real.log 2 - (2*m:ℝ)^2/(6*t))) := by
+    φ.AtMost (diff t L) (diffRank t L) ∧
+    diffRank t L ≤ (flagSum (3*t) t ((t-2*m)/2):ℝ) := by
   obtain ⟨U,hU⟩ := tail_decomposition h he L hL
-  refine Point.AtMost.mono (φ.decomposes (fun i => U i) (fun i => U i) (fun i => U i) hU) ?_
-  rw [Fintype.card_fin]
+  have hs : flagSum (3*t) t ((t-2*m)/2) ∈ diffLengths t L := ⟨U,U,U,hU⟩
+  refine ⟨?_,Nat.cast_le.mpr (Nat.sInf_le hs)⟩
+  obtain ⟨A,B,D,hD⟩ := Nat.sInf_mem (s:=diffLengths t L) ⟨_,hs⟩
+  have hu : φ.AtMost (diff t L) (Fintype.card (Fin (sInf (diffLengths t L)))) :=
+    φ.decomposes (fun i => A i) (fun i => B i) (fun i => D i) hD
+  rw [Fintype.card_fin] at hu
+  intro I J K _ _ _ x y z
+  exact hu x y z
+
+theorem tail_length (h : 2*m ≤ t) :
+    (flagSum (3*t) t ((t-2*m)/2):ℝ) ≤ Real.exp (3*t * Real.binEntropy (1/2 - (2*m:ℝ)/(6*t))) ∧
+    Real.exp (3*t * Real.binEntropy (1/2 - (2*m:ℝ)/(6*t))) ≤
+      Real.exp ((3*t:ℝ)*Real.log 2 - (2*m:ℝ)^2/(6*t)) := by
   have hsum : flagSum (3*t) t ((t-2*m)/2) ≤
       ∑ i ∈ range (t+(t-2*m)/2+1), (3*t).choose i := by
     rw [add_assoc,sum_range_add]
     exact Nat.le_add_left _ _
-  apply (show (↑(flagSum (3*t) t ((t-2*m)/2)):ℝ) ≤ _ from Nat.cast_le.mpr hsum).trans
-  have hd := partial_tail (show 2*(t+(t-2*m)/2)+2*m ≤ 3*t by omega)
+  have hd := partial_tail_bounds (show 2*(t+(t-2*m)/2)+2*m ≤ 3*t by omega)
   push_cast at hd
   rw [show 2*(3*(t:ℝ))=6*t by ring] at hd
-  simpa only [Nat.cast_sum] using hd
+  refine ⟨(show (↑(flagSum (3*t) t ((t-2*m)/2)):ℝ) ≤ _ from Nat.cast_le.mpr hsum).trans ?_,hd.2⟩
+  simpa only [Nat.cast_sum] using hd.1
+
+theorem diff_price (φ : Point) (h : 2*m ≤ t) (he : t=2*(t/2))
+    (L : Dual ℂ Operator.P) (hL : ∀ i : ℕ, i ≤ m → L (X^(2*i)) = (2*Complex.I)^(2*i)) :
+    φ.AtMost (diff t L) (Real.exp ((3*t:ℝ)*Real.log 2 - (2*m:ℝ)^2/(6*t))) := by
+  obtain ⟨hu,hr⟩ := tail_rank φ h he L hL
+  exact Point.AtMost.mono hu (hr.trans ((tail_length h).1.trans (tail_length h).2))
 
 end SpechtRankSeparation.BoundaryWork

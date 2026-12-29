@@ -1941,6 +1941,26 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.project_eq"
 #print SpechtRankSeparation.BoundaryWork.project_eq
 #print axioms SpechtRankSeparation.BoundaryWork.project_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.project_of_sum"
+#check @SpechtRankSeparation.BoundaryWork.project_of_sum
+#print "BODY SpechtRankSeparation.BoundaryWork.project_of_sum"
+#print SpechtRankSeparation.BoundaryWork.project_of_sum
+#print axioms SpechtRankSeparation.BoundaryWork.project_of_sum
+#print "CHECK SpechtRankSeparation.BoundaryWork.projection"
+#check @SpechtRankSeparation.BoundaryWork.projection
+#print "BODY SpechtRankSeparation.BoundaryWork.projection"
+#print SpechtRankSeparation.BoundaryWork.projection
+#print axioms SpechtRankSeparation.BoundaryWork.projection
+#print "CHECK SpechtRankSeparation.BoundaryWork.inclusion"
+#check @SpechtRankSeparation.BoundaryWork.inclusion
+#print "BODY SpechtRankSeparation.BoundaryWork.inclusion"
+#print SpechtRankSeparation.BoundaryWork.inclusion
+#print axioms SpechtRankSeparation.BoundaryWork.inclusion
+#print "CHECK SpechtRankSeparation.BoundaryWork.project_inclusion"
+#check @SpechtRankSeparation.BoundaryWork.project_inclusion
+#print "BODY SpechtRankSeparation.BoundaryWork.project_inclusion"
+#print SpechtRankSeparation.BoundaryWork.project_inclusion
+#print axioms SpechtRankSeparation.BoundaryWork.project_inclusion
 #print "CHECK SpechtRankSeparation.BoundaryWork.component"
 #check @SpechtRankSeparation.BoundaryWork.component
 #print "BODY SpechtRankSeparation.BoundaryWork.component"
@@ -1951,6 +1971,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.component_sum"
 #print SpechtRankSeparation.BoundaryWork.component_sum
 #print axioms SpechtRankSeparation.BoundaryWork.component_sum
+#print "CHECK SpechtRankSeparation.BoundaryWork.projected_iff"
+#check @SpechtRankSeparation.BoundaryWork.projected_iff
+#print "BODY SpechtRankSeparation.BoundaryWork.projected_iff"
+#print SpechtRankSeparation.BoundaryWork.projected_iff
+#print axioms SpechtRankSeparation.BoundaryWork.projected_iff
 #print "CHECK SpechtRankSeparation.BoundaryWork.extract"
 #check @SpechtRankSeparation.BoundaryWork.extract
 #print "BODY SpechtRankSeparation.BoundaryWork.extract"
@@ -1986,6 +2011,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.halfLength"
 #print SpechtRankSeparation.BoundaryWork.halfLength
 #print axioms SpechtRankSeparation.BoundaryWork.halfLength
+#print "CHECK SpechtRankSeparation.BoundaryWork.half_min"
+#check @SpechtRankSeparation.BoundaryWork.half_min
+#print "BODY SpechtRankSeparation.BoundaryWork.half_min"
+#print SpechtRankSeparation.BoundaryWork.half_min
+#print axioms SpechtRankSeparation.BoundaryWork.half_min
 #print "CHECK SpechtRankSeparation.BoundaryWork.radius_prop"
 #check @SpechtRankSeparation.BoundaryWork.radius_prop
 #print "BODY SpechtRankSeparation.BoundaryWork.radius_prop"
@@ -2376,6 +2406,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.contract_series"
 #print SpechtRankSeparation.BoundaryWork.contract_series
 #print axioms SpechtRankSeparation.BoundaryWork.contract_series
+#print "CHECK SpechtRankSeparation.BoundaryWork.partial_tail_bounds"
+#check @SpechtRankSeparation.BoundaryWork.partial_tail_bounds
+#print "BODY SpechtRankSeparation.BoundaryWork.partial_tail_bounds"
+#print SpechtRankSeparation.BoundaryWork.partial_tail_bounds
+#print axioms SpechtRankSeparation.BoundaryWork.partial_tail_bounds
 #print "CHECK SpechtRankSeparation.BoundaryWork.partial_tail"
 #check @SpechtRankSeparation.BoundaryWork.partial_tail
 #print "BODY SpechtRankSeparation.BoundaryWork.partial_tail"
@@ -2471,6 +2506,31 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.Q_decompose"
 #print SpechtRankSeparation.BoundaryWork.Q_decompose
 #print axioms SpechtRankSeparation.BoundaryWork.Q_decompose
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_lengths"
+#check @SpechtRankSeparation.BoundaryWork.Q_lengths
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_lengths"
+#print SpechtRankSeparation.BoundaryWork.Q_lengths
+#print axioms SpechtRankSeparation.BoundaryWork.Q_lengths
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_rank"
+#check @SpechtRankSeparation.BoundaryWork.Q_rank
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_rank"
+#print SpechtRankSeparation.BoundaryWork.Q_rank
+#print axioms SpechtRankSeparation.BoundaryWork.Q_rank
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_length_mem"
+#check @SpechtRankSeparation.BoundaryWork.Q_length_mem
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_length_mem"
+#print SpechtRankSeparation.BoundaryWork.Q_length_mem
+#print axioms SpechtRankSeparation.BoundaryWork.Q_length_mem
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_rank_le"
+#check @SpechtRankSeparation.BoundaryWork.Q_rank_le
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_rank_le"
+#print SpechtRankSeparation.BoundaryWork.Q_rank_le
+#print axioms SpechtRankSeparation.BoundaryWork.Q_rank_le
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_rank_bounds"
+#check @SpechtRankSeparation.BoundaryWork.Q_rank_bounds
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_rank_bounds"
+#print SpechtRankSeparation.BoundaryWork.Q_rank_bounds
+#print axioms SpechtRankSeparation.BoundaryWork.Q_rank_bounds
 #print "CHECK SpechtRankSeparation.BoundaryWork.Q_price"
 #check @SpechtRankSeparation.BoundaryWork.Q_price
 #print "BODY SpechtRankSeparation.BoundaryWork.Q_price"
@@ -2526,11 +2586,36 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.diff"
 #print SpechtRankSeparation.BoundaryWork.diff
 #print axioms SpechtRankSeparation.BoundaryWork.diff
+#print "CHECK SpechtRankSeparation.BoundaryWork.tail_index"
+#check @SpechtRankSeparation.BoundaryWork.tail_index
+#print "BODY SpechtRankSeparation.BoundaryWork.tail_index"
+#print SpechtRankSeparation.BoundaryWork.tail_index
+#print axioms SpechtRankSeparation.BoundaryWork.tail_index
 #print "CHECK SpechtRankSeparation.BoundaryWork.tail_decomposition"
 #check @SpechtRankSeparation.BoundaryWork.tail_decomposition
 #print "BODY SpechtRankSeparation.BoundaryWork.tail_decomposition"
 #print SpechtRankSeparation.BoundaryWork.tail_decomposition
 #print axioms SpechtRankSeparation.BoundaryWork.tail_decomposition
+#print "CHECK SpechtRankSeparation.BoundaryWork.diffLengths"
+#check @SpechtRankSeparation.BoundaryWork.diffLengths
+#print "BODY SpechtRankSeparation.BoundaryWork.diffLengths"
+#print SpechtRankSeparation.BoundaryWork.diffLengths
+#print axioms SpechtRankSeparation.BoundaryWork.diffLengths
+#print "CHECK SpechtRankSeparation.BoundaryWork.diffRank"
+#check @SpechtRankSeparation.BoundaryWork.diffRank
+#print "BODY SpechtRankSeparation.BoundaryWork.diffRank"
+#print SpechtRankSeparation.BoundaryWork.diffRank
+#print axioms SpechtRankSeparation.BoundaryWork.diffRank
+#print "CHECK SpechtRankSeparation.BoundaryWork.tail_rank"
+#check @SpechtRankSeparation.BoundaryWork.tail_rank
+#print "BODY SpechtRankSeparation.BoundaryWork.tail_rank"
+#print SpechtRankSeparation.BoundaryWork.tail_rank
+#print axioms SpechtRankSeparation.BoundaryWork.tail_rank
+#print "CHECK SpechtRankSeparation.BoundaryWork.tail_length"
+#check @SpechtRankSeparation.BoundaryWork.tail_length
+#print "BODY SpechtRankSeparation.BoundaryWork.tail_length"
+#print SpechtRankSeparation.BoundaryWork.tail_length
+#print axioms SpechtRankSeparation.BoundaryWork.tail_length
 #print "CHECK SpechtRankSeparation.BoundaryWork.diff_price"
 #check @SpechtRankSeparation.BoundaryWork.diff_price
 #print "BODY SpechtRankSeparation.BoundaryWork.diff_price"
@@ -2621,6 +2706,36 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.nonzero_entry"
 #print SpechtRankSeparation.BoundaryWork.nonzero_entry
 #print axioms SpechtRankSeparation.BoundaryWork.nonzero_entry
+#print "CHECK SpechtRankSeparation.BoundaryWork.recovered"
+#check @SpechtRankSeparation.BoundaryWork.recovered
+#print "BODY SpechtRankSeparation.BoundaryWork.recovered"
+#print SpechtRankSeparation.BoundaryWork.recovered
+#print axioms SpechtRankSeparation.BoundaryWork.recovered
+#print "CHECK SpechtRankSeparation.BoundaryWork.evaluated"
+#check @SpechtRankSeparation.BoundaryWork.evaluated
+#print "BODY SpechtRankSeparation.BoundaryWork.evaluated"
+#print SpechtRankSeparation.BoundaryWork.evaluated
+#print axioms SpechtRankSeparation.BoundaryWork.evaluated
+#print "CHECK SpechtRankSeparation.BoundaryWork.recovered_upper"
+#check @SpechtRankSeparation.BoundaryWork.recovered_upper
+#print "BODY SpechtRankSeparation.BoundaryWork.recovered_upper"
+#print SpechtRankSeparation.BoundaryWork.recovered_upper
+#print axioms SpechtRankSeparation.BoundaryWork.recovered_upper
+#print "CHECK SpechtRankSeparation.BoundaryWork.evaluated_price"
+#check @SpechtRankSeparation.BoundaryWork.evaluated_price
+#print "BODY SpechtRankSeparation.BoundaryWork.evaluated_price"
+#print SpechtRankSeparation.BoundaryWork.evaluated_price
+#print axioms SpechtRankSeparation.BoundaryWork.evaluated_price
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_half"
+#check @SpechtRankSeparation.BoundaryWork.W_half
+#print "BODY SpechtRankSeparation.BoundaryWork.W_half"
+#print SpechtRankSeparation.BoundaryWork.W_half
+#print axioms SpechtRankSeparation.BoundaryWork.W_half
+#print "CHECK SpechtRankSeparation.BoundaryWork.relative_recovery"
+#check @SpechtRankSeparation.BoundaryWork.relative_recovery
+#print "BODY SpechtRankSeparation.BoundaryWork.relative_recovery"
+#print SpechtRankSeparation.BoundaryWork.relative_recovery
+#print axioms SpechtRankSeparation.BoundaryWork.relative_recovery
 #print "CHECK SpechtRankSeparation.BoundaryWork.even_transfer"
 #check @SpechtRankSeparation.BoundaryWork.even_transfer
 #print "BODY SpechtRankSeparation.BoundaryWork.even_transfer"
@@ -5136,6 +5251,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Paper.unequal"
 #print SpechtRankSeparation.Paper.unequal
 #print axioms SpechtRankSeparation.Paper.unequal
+#print "CHECK SpechtRankSeparation.Paper.unequal_rank"
+#check @SpechtRankSeparation.Paper.unequal_rank
+#print "BODY SpechtRankSeparation.Paper.unequal_rank"
+#print SpechtRankSeparation.Paper.unequal_rank
+#print axioms SpechtRankSeparation.Paper.unequal_rank
 #print "CHECK SpechtRankSeparation.Paper.Rosas"
 #check @SpechtRankSeparation.Paper.Rosas
 #print "BODY SpechtRankSeparation.Paper.Rosas"
@@ -5176,6 +5296,16 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Paper.unsigned_eq"
 #print SpechtRankSeparation.Paper.unsigned_eq
 #print axioms SpechtRankSeparation.Paper.unsigned_eq
+#print "CHECK SpechtRankSeparation.Paper.unsigned_price"
+#check @SpechtRankSeparation.Paper.unsigned_price
+#print "BODY SpechtRankSeparation.Paper.unsigned_price"
+#print SpechtRankSeparation.Paper.unsigned_price
+#print axioms SpechtRankSeparation.Paper.unsigned_price
+#print "CHECK SpechtRankSeparation.Paper.unsigned_component"
+#check @SpechtRankSeparation.Paper.unsigned_component
+#print "BODY SpechtRankSeparation.Paper.unsigned_component"
+#print SpechtRankSeparation.Paper.unsigned_component
+#print axioms SpechtRankSeparation.Paper.unsigned_component
 #print "CHECK SpechtRankSeparation.Paper.LiuSites.toLiu"
 #check @SpechtRankSeparation.Paper.LiuSites.toLiu
 #print "BODY SpechtRankSeparation.Paper.LiuSites.toLiu"

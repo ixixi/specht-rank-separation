@@ -100,6 +100,68 @@ theorem project_eq (hn : 2*m ≤ n) (x : Layer n m) :
   rw [Fin.sum_univ_eq_sum_range]
   exact (resolve hn le_rfl x.val (layer_hom x) (full_down (layer_hom x))).choose_spec
 
+theorem project_of_sum (hn : 2*m ≤ n) (x : Layer n m) (v : Ladder n m)
+    (hx : x.val = ∑ d ∈ range (m+1), stepVec v d) (hr : r ≤ m) :
+    project hn x r = v r := by
+  have hp := project_eq hn x
+  rw [Fin.sum_univ_eq_sum_range] at hp
+  have h : ∑ d ∈ range (m+1), stepVec (project hn x - v) d = 0 := by
+    rw [← sub_self x.val]
+    conv_rhs => lhs; rw [hp]
+    conv_rhs => rhs; rw [hx]
+    rw [← sum_sub_distrib]
+    apply sum_congr rfl
+    intro i _
+    simp only [stepVec,Pi.sub_apply,Submodule.coe_sub]
+    change (⇑(raise (α:=Fin n)))^[i] _ = _ - _
+    rw [← Module.End.pow_apply,map_sub,Module.End.pow_apply,Module.End.pow_apply]
+    rfl
+  exact sub_eq_zero.mp (ladder_unique hn le_rfl _ h r hr)
+
+def projection (hn : 2*m ≤ n) (hr : r ≤ m) : Layer n m →ₗ[ℂ] Harmonic n (m-r) where
+  toFun x := project hn x r
+  map_add' x y := by
+    refine project_of_sum hn (x+y) (project hn x + project hn y) ?_ hr
+    simp only [Submodule.coe_add,project_eq hn x,project_eq hn y,
+      Fin.sum_univ_eq_sum_range,← sum_add_distrib]
+    apply sum_congr rfl
+    intro i _
+    simp only [stepVec,Pi.add_apply,Submodule.coe_add]
+    change _ + _ = (⇑(raise (α:=Fin n)))^[i] _
+    rw [← Module.End.pow_apply,map_add,Module.End.pow_apply,Module.End.pow_apply]
+    rfl
+  map_smul' c x := by
+    refine project_of_sum hn (c • x) (c • project hn x) ?_ hr
+    simp only [Submodule.coe_smul_of_tower,project_eq hn x,Fin.sum_univ_eq_sum_range,smul_sum]
+    apply sum_congr rfl
+    intro i _
+    simp only [stepVec,Pi.smul_apply,Submodule.coe_smul_of_tower]
+    change _ = (⇑(raise (α:=Fin n)))^[i] _
+    rw [← Module.End.pow_apply,map_smul,Module.End.pow_apply]
+    rfl
+
+def inclusion (hr : r ≤ m) : Harmonic n (m-r) →ₗ[ℂ] Layer n m :=
+  ((raise (α:=Fin n))^r).comp (Harmonic n (m-r)).subtype |>.codRestrict _ (by
+    intro x s hs
+    rw [LinearMap.comp_apply,Module.End.pow_apply]
+    exact Active.raise_support x.property.1 r s
+      (fun he => hs (mem_powersetCard.mpr ⟨subset_univ _,by omega⟩)))
+
+theorem project_inclusion (hn : 2*m ≤ n) (hr : r ≤ m) (x : Harmonic n (m-r)) :
+    project hn (inclusion hr x) r = x := by
+  let v : Ladder n m := Function.update 0 r x
+  have he : v r = x := by simp [v]
+  refine (project_of_sum hn (inclusion hr x) v ?_ hr).trans he
+  rw [sum_eq_single_of_mem r (mem_range.mpr (by omega))]
+  · rw [stepVec,he]
+    change ((raise (α:=Fin n))^r) x.val = _
+    rw [Module.End.pow_apply]
+    rfl
+  · intro i _ hi
+    have hz : v i = 0 := by simp [v,Function.update_of_ne hi]
+    rw [stepVec,hz]
+    exact Function.iterate_fixed (f := up) (by funext s; simp [up]) i
+
 def component (n m i j k : ℕ)
     (x : Harmonic n (m-i)) (y : Harmonic n (m-j)) (z : Harmonic n (m-k)) :=
   part (up^[i] x.val) (up^[j] y.val) (up^[k] z.val)
@@ -133,6 +195,20 @@ theorem component_sum (m : ℕ) (x y z : Layer (3*m) m) :
   rw [part_cycle]
   rfl
 
+/-- Extension by the three projections preserves every lower bound, in both directions. -/
+theorem projected_iff (φ : Point) {i j k : ℕ} (hi : i ≤ m) (hj : j ≤ m) (hk : k ≤ m)
+    (w : ℝ) :
+    φ.AtLeast (fun x y z : Layer (3*m) m => component (3*m) m i j k
+      (project (by omega) x i) (project (by omega) y j) (project (by omega) z k)) w ↔
+    φ.AtLeast (component (3*m) m i j k) w := by
+  constructor
+  · intro h
+    exact h.restrict (projection (by omega) hi) (projection (by omega) hj)
+      (projection (by omega) hk) (fun _ _ _ => rfl)
+  · intro h
+    exact h.restrict (inclusion hi) (inclusion hj) (inclusion hk)
+      (fun x y z => by simp only [project_inclusion])
+
 theorem extract (φ : Point) (m : ℕ) (w : ℝ) (h : φ.AtLeast (B m) w) :
     ∃ i j k, i ≤ m ∧ j ≤ m ∧ k ≤ m ∧ φ.AtLeast (component (3*m) m i j k) (w/(m+1:ℝ)^3) := by
   obtain ⟨⟨i,j,k⟩,hp⟩ := h.some_le _ (component_sum m)
@@ -140,7 +216,6 @@ theorem extract (φ : Point) (m : ℕ) (w : ℝ) (h : φ.AtLeast (B m) w) :
   have hc : (Fintype.card (Fin (m+1) × Fin (m+1) × Fin (m+1)):ℝ) = (m+1:ℝ)^3 := by
     simp; ring
   rw [hc] at hp
-  exact hp.restrict (fun x => project (by omega) x i) (fun y => project (by omega) y j)
-    (fun z => project (by omega) z k) (fun _ _ _ => rfl)
+  exact (projected_iff φ (m:=m) (i:=i) (j:=j) (k:=k) (by omega) (by omega) (by omega) _).mp hp
 
 end SpechtRankSeparation.BoundaryWork

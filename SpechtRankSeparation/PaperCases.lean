@@ -56,4 +56,10 @@ theorem unequal {n s : ℕ} (hn : 0 < n) (hs : s ≤ n) :
   rw [show (n:ℝ)*(s/(2*n))=s/2 by field_simp]
   linarith
 
+theorem unequal_rank {n u v w : ℕ} (hn : 0 < n) (hs : u+v+w ≤ n) :
+    BoundaryWork.Q_rank n u v w ≤ (↑(∑ j ∈ range ((u+v+w)/2+1), n.choose j):ℝ) ∧
+    (↑(∑ j ∈ range ((u+v+w)/2+1), n.choose j):ℝ) ≤
+      exp (n * binEntropy (↑(u+v+w) / (2*n))) :=
+  ⟨BoundaryWork.Q_rank_le hs,unequal hn hs⟩
+
 end SpechtRankSeparation.Paper

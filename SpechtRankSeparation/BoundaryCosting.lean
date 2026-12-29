@@ -12,6 +12,27 @@ namespace SpechtRankSeparation.BoundaryWork
 def radius (j : ℕ) := √((j:ℝ)*log (j+1))
 def halfLength (C : ℝ) (j : ℕ) := ⌈C*√(6*(j:ℝ)*log (6*j+1)/log 2)⌉₊
 
+/-- With A₀ = 2C, this is the least even length above the prescribed threshold. -/
+theorem half_min {C : ℝ} (hc : 36 ≤ C) {j : ℕ} (hj : 1 ≤ j) :
+    let a := 2*C*√(6*(j:ℝ)*log (6*j+1)/log 2)
+    0 < 2*halfLength C j ∧ a ≤ (↑(2*halfLength C j):ℝ) ∧
+      ∀ k : ℕ, Even k → a ≤ (k:ℝ) → 2*halfLength C j ≤ k := by
+  let u := C*√(6*(j:ℝ)*log (6*j+1)/log 2)
+  have he : 2*C*√(6*(j:ℝ)*log (6*j+1)/log 2) = 2*u := mul_assoc _ _ _
+  have hp : 0 < u := by
+    have h₁ : 0 < C := by linarith
+    have h₂ : 0 < log (6*(j:ℝ)+1) := log_pos (by linarith [show 1 ≤ (j:ℝ) by exact_mod_cast hj])
+    unfold u
+    positivity
+  have h₀ : u ≤ (halfLength C j:ℝ) := Nat.le_ceil _
+  dsimp only
+  rw [he]
+  refine ⟨by exact Nat.mul_pos (by decide) (Nat.ceil_pos.mpr hp),by push_cast; linarith,?_⟩
+  rintro k ⟨i,rfl⟩ h
+  push_cast at h
+  have hh : halfLength C j ≤ i := Nat.ceil_le.mpr (show u ≤ (i:ℝ) by linarith)
+  omega
+
 theorem radius_prop {j : ℕ} (hj : 1 ≤ j) :
     1/2 ≤ radius j ∧ log (j+1:ℝ) ≤ radius j ∧ log (6*j+1:ℝ) ≤ 4*log (j+1) := by
   have h : 1 ≤ (j:ℝ) := by exact_mod_cast hj

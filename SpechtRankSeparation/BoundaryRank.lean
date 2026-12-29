@@ -99,11 +99,43 @@ theorem Q_decompose (hn : u+v+w ≤ n) :
   rw [← sum_coe_sort,mul_sum]
   simp only [LinearMap.smul_apply,smul_eq_mul,mul_assoc]
 
+/-- Ordinary rank on the three possibly different harmonic spaces. -/
+def Q_lengths (n u v w : ℕ) : Set ℕ :=
+  {r | ∃ (X : Fin r → Dual ℂ (Harmonic n u))
+        (Y : Fin r → Dual ℂ (Harmonic n v))
+        (Z : Fin r → Dual ℂ (Harmonic n w)),
+    ∀ x y z, Q n u v w x y z = ∑ i, X i x * Y i y * Z i z}
+
+def Q_rank (n u v w : ℕ) : ℝ := ↑(sInf (Q_lengths n u v w))
+
+theorem Q_length_mem (hn : u+v+w ≤ n) :
+    Fintype.card (Low n ((u+v+w)/2)) ∈ Q_lengths n u v w := by
+  obtain ⟨X,Y,Z,h⟩ := Q_decompose hn
+  let e := (Fintype.equivFin (Low n ((u+v+w)/2))).symm
+  refine ⟨X ∘ e,Y ∘ e,Z ∘ e,fun x y z => ?_⟩
+  rw [h]
+  exact (e.sum_comp fun i => X i x * Y i y * Z i z).symm
+
+theorem Q_rank_le (hn : u+v+w ≤ n) :
+    Q_rank n u v w ≤ (↑(∑ j ∈ range ((u+v+w)/2+1), n.choose j):ℝ) := by
+  rw [← low_card]
+  exact Nat.cast_le.mpr (Nat.sInf_le (Q_length_mem hn))
+
+theorem Q_rank_bounds (φ : Point) (hn : u+v+w ≤ n) :
+    φ.AtMost (Q n u v w) (Q_rank n u v w) ∧
+    Q_rank n u v w ≤ (↑(∑ j ∈ range ((u+v+w)/2+1), n.choose j):ℝ) := by
+  have hs := Q_length_mem hn
+  refine ⟨?_,Q_rank_le hn⟩
+  obtain ⟨A,B,C,hc⟩ := Nat.sInf_mem (s:=Q_lengths n u v w) ⟨_,hs⟩
+  have hu : φ.AtMost (Q n u v w) (Fintype.card (Fin (sInf (Q_lengths n u v w)))) :=
+    φ.decomposes (fun i => A i) (fun i => B i) (fun i => C i) hc
+  rw [Fintype.card_fin] at hu
+  exact @hu
+
 theorem Q_price (φ : Point) (hn : u+v+w ≤ n) :
     φ.AtMost (Q n u v w) (↑(∑ j ∈ range ((u+v+w)/2+1), n.choose j):ℝ) := by
-  obtain ⟨X,Y,Z,h⟩ := Q_decompose hn
-  rw [← low_card]
-  exact φ.decomposes (fun i => X i) (fun i => Y i) (fun i => Z i) h
+  obtain ⟨hu,hr⟩ := Q_rank_bounds φ hn
+  exact Point.AtMost.mono hu hr
 
 theorem Q_deficit (φ : Point) {d : ℕ} (hd : u+v+w+d ≤ n) :
     φ.AtMost (Q n u v w) (Real.exp ((n:ℝ)*Real.log 2 - (d:ℝ)^2/(2*n))) :=

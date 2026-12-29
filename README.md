@@ -59,6 +59,10 @@ For the sharp endpoint and the extension, Lean derives
 unsigned partition estimate at one fixed point. This includes the
 harmonic projection, restoration of the degrees, realization of the
 polynomial operators and the error estimate for mixed coefficients.
+For the same restriction $S$ in Lemma 9.3,
+[BoundaryWork.relative_recovery](SpechtRankSeparation/BoundaryTransfer.lean)
+bounds the ordinary error rank above and the point value of $S$ below
+by half the actual value of the harmonic partition tensor.
 
 ## Proof components
 

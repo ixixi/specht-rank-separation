@@ -15,6 +15,76 @@ theorem nonzero_entry (φ : Point) (e : Entry) :
   funext x y z
   exact by_contra fun h₀ => h (φ.nonzero h₀)
 
+def recovered (t : ℕ) (L : Module.Dual ℂ Operator.P) (x y z : H t) :=
+  L (Outside.series x y z)
+
+def evaluated (t : ℕ) (x y z : H t) :=
+  (Outside.series x y z).eval (2*Complex.I)
+
+theorem recovered_upper (φ : Point) (t : ℕ) (L : Module.Dual ℂ Operator.P) :
+    φ.AtMost (recovered t L) (φ.price (3*t) t (recovered t L)) := by
+  have he : recovered t L = T (3*t) t (t/2) (fun i => L (Polynomial.X^(t-2*i))) :=
+    funext fun x => funext fun y => funext fun z => series_apply L x y z
+  rw [he]
+  intro I J K _ _ _ x y z
+  exact φ.price_upper x y z
+
+theorem evaluated_price (φ : Point) (t : ℕ) :
+    φ.price (3*t) t (evaluated t) = φ.price (3*t) t (W t) := by
+  have he : W t = fun x y z => Complex.I^(3*t) * evaluated t x y z :=
+    funext fun x => funext fun y => funext fun z => W_series x y z
+  let B := Module.finBasis ℂ (Harmonic (3*t) t)
+  have hs : φ.AtLeast (W t) (φ.price (3*t) t (evaluated t)) := by
+    rw [he]
+    exact (φ.realizes (evaluated t)).smul (pow_ne_zero _ Complex.I_ne_zero)
+  refine le_antisymm (hs.le (W_upper φ t)) ?_
+  rw [he]
+  exact φ.scale (fun i j k => evaluated t (B i) (B j) (B k)) (Complex.I^(3*t))
+
+/-- The logarithmic loss of the actual partition tensor, plus one bit. -/
+theorem W_half {C : ℝ} (hc : 36 ≤ C)
+    (hW : ∀ b : ℕ, φ.AtLeast (W b) (exp (3*b*log 2-C*log (b+1))))
+    {j t : ℕ} (hj : 1 ≤ j) (ht : 0 < t) (ht' : t ≤ 2*j) :
+    3*t*log 2 - log (φ.price (3*t) t (W t)) + log 2 ≤ (2*(halfLength C j:ℝ))^2/(6*t) ∧
+    exp (3*t*log 2-(2*(halfLength C j:ℝ))^2/(6*t)) ≤ φ.price (3*t) t (W t)/2 := by
+  have h := (error_half hc hj ht ht').trans (div_le_div_of_nonneg_right
+    ((hW t).le (W_upper φ t)) (by norm_num))
+  refine ⟨?_,h⟩
+  have hp := lt_of_lt_of_le zero_lt_one (W_range φ t).1
+  rw [← le_log_iff_exp_le (by positivity),log_div hp.ne' (by norm_num)] at h
+  linarith
+
+/-- A single choice of the word combination gives all the comparisons.
+The middle term is the ordinary rank, even if the difference is zero. -/
+theorem relative_recovery {C : ℝ} (hc : 36 ≤ C)
+    (hW : ∀ b : ℕ, φ.AtLeast (W b) (exp (3*b*log 2-C*log (b+1))))
+    {j t : ℕ} (hj : 1 ≤ j) (hk : 2*halfLength C j < j)
+    (hf : 2*j = t+2*halfLength C j) {c : ℕ → ℂ} (htop : c j ≠ 0) :
+    ∃ (L : Module.Dual ℂ Operator.P) (U Y : H t →ₗ[ℂ] H (2*j)),
+      (∀ i : ℕ, i ≤ halfLength C j → L (Polynomial.X^(2*i)) = (2*Complex.I)^(2*i)) ∧
+      (∀ x y z, T (3*(2*j)) (2*j) j c (U x) (Y y) (Y z) = recovered t L x y z) ∧
+      diffRank t L ≤ (flagSum (3*t) t ((t-2*halfLength C j)/2):ℝ) ∧
+      (flagSum (3*t) t ((t-2*halfLength C j)/2):ℝ) ≤ φ.price (3*t) t (W t)/2 ∧
+      φ.price (3*t) t (W t) - diffRank t L ≤ φ.price (3*t) t (recovered t L) ∧
+      φ.price (3*t) t (W t)/2 ≤ φ.price (3*t) t (recovered t L) ∧
+      φ.price (3*t) t (recovered t L) ≤ φ.price (3*(2*j)) (2*j) (T (3*(2*j)) (2*j) j c) := by
+  have ht : 0 < t := by omega
+  have he : t=2*(t/2) := by omega
+  have hm : 2*halfLength C j ≤ t := by omega
+  obtain ⟨L,U,Y,hL,hU⟩ := match_low ht hf (by omega)
+    (c:=c) (by rw [show 2*j/2=j by omega]; exact htop)
+  rw [show 2*j/2=j by omega] at hU
+  obtain ⟨hu,hr⟩ := tail_rank φ hm he L hL
+  obtain ⟨h₁,h₂⟩ := tail_length hm
+  have hlen := h₁.trans (h₂.trans (W_half hc hW hj ht (by omega)).2)
+  have hp := φ.realizes (evaluated t)
+  rw [evaluated_price] at hp
+  have hs := (hp.sub (g:=recovered t L) (v:=diffRank t L) hu).le (recovered_upper φ t L)
+  refine ⟨L,U,Y,hL,hU,hr,hlen,hs,by linarith only [hs,hr,hlen],?_⟩
+  have hT := (φ.realizes (recovered t L)).restrict U Y Y
+    (h:=T (3*(2*j)) (2*j) j c) (fun x y z => (hU x y z).symm)
+  exact hT.le φ.price_upper
+
 theorem even_transfer {C : ℝ} (hc : 36 ≤ C)
     (hW : ∀ b : ℕ, φ.AtLeast (W b) (exp (3*b*log 2-C*log (b+1))))
     {j : ℕ} (hj : 1 ≤ j) (hk : 2*halfLength C j < j)
@@ -25,25 +95,10 @@ theorem even_transfer {C : ℝ} (hc : 36 ≤ C)
   let t := 2*j-2*m
   have hf : 2*j = t+2*m := by unfold t m; omega
   have ht : 0 < t := by unfold m at *; omega
-  have he : t=2*(t/2) := by omega
-  obtain ⟨L,U,Y,hL,hU⟩ := match_low ht hf (by omega)
-    (c:=c) (by rw [show 2*j/2=j by omega]; exact htop)
-  rw [show 2*j/2=j by omega] at hU
-  let P := fun x y z : H t => (Outside.series x y z).eval (2*Complex.I)
-  let S := fun x y z : H t => L (Outside.series x y z)
-  have hp : φ.AtLeast P (exp (3*t*log 2-C*log (t+1))) := by
-    have h := (hW t).smul (c := (Complex.I^(3*t))⁻¹) (inv_ne_zero (pow_ne_zero _ Complex.I_ne_zero))
-    have hp' : P = fun x y z => (Complex.I^(3*t))⁻¹ * W t x y z := by
-      funext x y z
-      rw [W_series,inv_mul_cancel_left₀ (pow_ne_zero _ Complex.I_ne_zero)]
-    rw [hp']
-    exact h
-  have hs : φ.AtLeast S (exp (3*t*log 2-C*log (t+1)) -
-      exp (3*t*log 2-(2*(m:ℝ))^2/(6*t))) :=
-    hp.sub (g:=S) (diff_price φ (by omega : 2*m ≤ t) he L hL)
-  apply (hs.restrict U Y Y (fun x y z => (hU x y z).symm)).mono
-  have h₀ := error_half hc hj ht (by omega : t ≤ 2*j)
-  apply le_trans (b := exp (3*t*log 2-C*log (t+1))/2) _ (by unfold m; linarith)
+  obtain ⟨L,U,Y,hL,hU,hr,hlen,hs,hhalf,hT⟩ := relative_recovery hc hW hj hk hf htop
+  apply (φ.realizes (T (3*(2*j)) (2*j) j c)).mono
+  apply le_trans _ (hhalf.trans hT)
+  apply le_trans _ (div_le_div_of_nonneg_right ((hW t).le (W_upper φ t)) (by norm_num))
   rw [← le_log_iff_exp_le (by positivity),log_div (by positivity) (by norm_num),log_exp]
   have hm : (m:ℝ) ≤ (8*C+2)*radius j := (half_bounds hc hj).2
   obtain ⟨hr,hj',hh⟩ := radius_prop hj

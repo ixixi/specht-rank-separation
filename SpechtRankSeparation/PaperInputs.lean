@@ -55,14 +55,23 @@ theorem unsigned_eq {m : ℕ} (a b c : Sets m) :
     simp [hd]
   · simp
 
+theorem unsigned_price (φ : Point) (m : ℕ) :
+    φ.AtLeast (B m) (φ.val (unsigned m)) := by
+  refine ⟨Sets m,Sets m,Sets m,inferInstance,inferInstance,inferInstance,
+    unit,unit,unit,?_⟩
+  simp only [unsigned_eq,le_refl]
+
+theorem unsigned_component (φ : Point) (m : ℕ) :
+    ∃ i j k, i ≤ m ∧ j ≤ m ∧ k ≤ m ∧
+      φ.AtLeast (component (3*m) m i j k) (φ.val (unsigned m)/(m+1:ℝ)^3) :=
+  extract φ m _ (unsigned_price φ m)
+
 theorem LiuSites.toLiu {φ : Point} (h : LiuSites φ) : Liu φ := by
   intro m hm
   obtain ⟨hp,hl⟩ := h m hm
   apply liu_price
-  refine ⟨Sets m,Sets m,Sets m,inferInstance,inferInstance,inferInstance,
-    unit,unit,unit,?_⟩
-  rw [show (fun a b c : Sets m => B m (unit a) (unit b) (unit c)) = unsigned m by
-        funext a b c; exact unsigned_eq a b c,← le_log_iff_exp_le hp]
+  apply (unsigned_price φ m).mono
+  rw [← le_log_iff_exp_le hp]
   have h₂ := log_pos (show (1:ℝ)<2 by norm_num)
   simp only [logb] at hl
   field_simp at hl
