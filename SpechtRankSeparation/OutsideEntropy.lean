@@ -30,9 +30,11 @@ theorem convex :
   field_simp
   nlinarith [hx.1,hx.2]
 
-theorem defect {u a c : ℝ} (hu : 0 ≤ u) (hu' : u ≤ 47/50)
+theorem defect_terms {u a c : ℝ} (hu : 0 ≤ u) (hu' : u ≤ 47/50)
     (ha : 1/3 ≤ a) (ha' : a ≤ 17/50) (hc : a = u/3 + (1-u)*c) :
-    binEntropy a ≤ u*binEntropy (1/3) + (1-u)*binEntropy c + u/600 := by
+    c = 1/3 + (a-1/3)/(1-u) ∧ 1/3 ≤ c ∧ c ≤ 4/9 ∧
+    binEntropy a - u*binEntropy (1/3) - (1-u)*binEntropy c ≤ 9/4*u*(a-1/3)*(c-1/3) ∧
+    9/4*u*(a-1/3)*(c-1/3) ≤ u/600 := by
   have h₁ : 1/3 ≤ c := by nlinarith
   have h₂ : c ≤ 4/9 := by nlinarith
   have h := convex.2 (show (1/3:ℝ) ∈ Icc (1/3:ℝ) (4/9) by constructor <;> norm_num)
@@ -41,10 +43,23 @@ theorem defect {u a c : ℝ} (hu : 0 ≤ u) (hu' : u ≤ 47/50)
   rw [show u*(1/3)+(1-u)*c = a by linarith] at h
   have hh : a^2 + u * ((a-1/3)*(c-1/3)) = u*(1/3)^2 + (1-u)*c^2 := by rw [hc]; ring
   have h₃ : (a-1/3)*(c-1/3) ≤ 1/1350 := by nlinarith
-  linarith [mul_le_mul_of_nonneg_left h₃ hu]
+  refine ⟨?_, h₁, h₂, ?_, ?_⟩
+  · have : 0 < 1-u := by linarith
+    field_simp
+    linarith
+  · linarith
+  · linarith [mul_le_mul_of_nonneg_left h₃ hu]
+
+theorem defect {u a c : ℝ} (hu : 0 ≤ u) (hu' : u ≤ 47/50)
+    (ha : 1/3 ≤ a) (ha' : a ≤ 17/50) (hc : a = u/3 + (1-u)*c) :
+    binEntropy a ≤ u*binEntropy (1/3) + (1-u)*binEntropy c + u/600 := by
+  obtain ⟨_,_,_,hl,hupp⟩ := defect_terms hu hu' ha ha' hc
+  linarith
 
 theorem log3 : 1 < log 3 :=
   (lt_log_iff_exp_lt (by norm_num)).mpr (by linarith [exp_one_lt_d9])
+
+theorem slope_margin : 6/600 < (5/72-1/17)*log 3 := by linarith [log3]
 
 theorem strict_margin :
     binEntropy (17/50) < 47/50 * (log 2 - log 3 / 102 - 1/10000) := by
@@ -68,6 +83,6 @@ theorem entropy_loss {N t J : ℝ} (hn : 0 < N) (ha : N ≤ 3*t) (ha' : 50*t ≤
   rw [mul_add,mul_add,← mul_assoc,mul_div_cancel₀ _ hn.ne',← mul_assoc,
     mul_sub,mul_one,mul_div_cancel₀ _ hn.ne',← mul_div_assoc,
     mul_div_cancel₀ _ hn.ne'] at h'
-  linarith [mul_le_mul_of_nonneg_left log3.le hj]
+  linarith [mul_le_mul_of_nonneg_left slope_margin.le hj]
 
 end SpechtRankSeparation.Outside

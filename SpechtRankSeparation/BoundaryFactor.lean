@@ -83,6 +83,17 @@ theorem raises_aux (x : Harmonic n u) (y : Harmonic n v) (z : Harmonic n w)
           show n-(w+k+(u+0)+(v+0))=n-(u+v+w)-(0+0+k) by omega,show 0+0+(k+1)=0+0+k+1 by omega,
           Nat.descFactorial_succ,Nat.cast_mul,mul_assoc]
 
+theorem component_parameter {m : ℕ} (hm : 1 ≤ m)
+    (hi : i ≤ m) (hj : j ≤ m) (hk : k ≤ m) :
+    m-i+(m-j)+(m-k) = 3*m-(i+j+k) ∧
+    (↑(m-i+(m-j)+(m-k)):ℝ)/(2*(3*m:ℝ)) = 1/2 - (↑(i+j+k):ℝ)/(6*m) := by
+  refine ⟨by omega,?_⟩
+  rw [show m-i+(m-j)+(m-k) = 3*m-(i+j+k) by omega,Nat.cast_sub (by omega)]
+  have hp : 0 < (m:ℝ) := by exact_mod_cast hm
+  push_cast
+  field_simp
+  ring
+
 theorem component_price (φ : Point) {m : ℕ} (hi : i ≤ m) (hj : j ≤ m) (hk : k ≤ m) :
     φ.AtMost (component (3*m) m i j k)
       (exp (3*m*log 2 - (↑(i+j+k):ℝ)^2/(6*m))) := by

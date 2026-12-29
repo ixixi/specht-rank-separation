@@ -10,10 +10,25 @@ noncomputable section
 open Real Finset
 namespace SpechtRankSeparation.Outside
 
-structure Matrix extends MatrixPoint SpechtRankSeparation.arank where
-  extended : ∀ (e : Data) (A I : Type) [Fintype A] [Fintype I]
+/-- Keep the target of the comparison explicit. It may be the price
+itself, even on forms outside the stable range. -/
+def Priced {R : Entry → ℝ} (φ : MatrixPoint R) (V : Data → ℝ) : Prop :=
+  ∀ (e : Data) (A I : Type) [Fintype A] [Fintype I]
     (u : Array3 A) (X Y Z : A → Wire (Harmonic e.N e.t) I),
-    Weighted (T e.N e.t e.J e.c) u X Y Z → val u ≤ Fintype.card I * arank e
+    Weighted (T e.N e.t e.J e.c) u X Y Z → φ.val u ≤ Fintype.card I * V e
+
+structure Matrix extends MatrixPoint SpechtRankSeparation.arank where
+  value : Data → ℝ
+  priced : Priced toMatrixPoint value
+  bound : ∀ e, value e ≤ arank e
+
+/-- The interface still accepts a comparison with rank alone. -/
+def Matrix.ofRank (φ : MatrixPoint SpechtRankSeparation.arank) (h : Priced φ arank) : Matrix :=
+  ⟨φ,arank,h,fun _ => le_rfl⟩
+
+theorem Matrix.extended (φ : Matrix) : Priced φ.toMatrixPoint arank := by
+  intro e A I _ _ u X Y Z hw
+  exact (φ.priced e A I u X Y Z hw).trans (mul_le_mul_of_nonneg_left (φ.bound e) (by positivity))
 
 variable {L W I : Type} [Fintype L] [Fintype W] [Fintype I]
 
@@ -60,13 +75,15 @@ theorem extend_minor (e : Data) {m : ℕ} (hf : e.fits m) (h : ActiveMinor m e.J
     field_simp
     rfl
 
-theorem minor_price (φ : Matrix) (e : Data) (h : Minor (T e.N e.t e.J e.c) L W I) :
-    Fintype.card L * (Fintype.card W:ℝ) ^ (9/4:ℝ) ≤ Fintype.card I * arank e := by
+variable {R : Entry → ℝ} {φ : MatrixPoint R} {V : Data → ℝ}
+
+theorem Priced.minor_price (hp : Priced φ V) (e : Data) (h : Minor (T e.N e.t e.J e.c) L W I) :
+    Fintype.card L * (Fintype.card W:ℝ) ^ (9/4:ℝ) ≤ Fintype.card I * V e := by
   classical
   obtain ⟨X,Y,Z,h⟩ := h
   apply le_trans (mul_le_mul_of_nonneg_left (φ.exponent W) (Nat.cast_nonneg _))
   rw [← φ.copies]
-  apply φ.extended e _ _ _ X Y Z
+  apply hp e _ _ _ X Y Z
   intro x y z
   dsimp only
   rw [← sum_mul]
@@ -85,28 +102,44 @@ theorem minor_price (φ : Matrix) (e : Data) (h : Minor (T e.N e.t e.J e.c) L W 
   · rename_i hw
     exact (ite_eq_right (fun hp => hw (hh.1 hp).1)).symm
 
-theorem minor_log {m : ℕ} (φ : Matrix) (e : Data) (h : ActiveMinor m e.J L W I) (hf : e.fits m)
+theorem Priced.minor_log {m : ℕ} (hV : Priced φ V) (e : Data) (h : ActiveMinor m e.J L W I) (hf : e.fits m)
     (hL : 0 < Fintype.card L) (hW : 0 < Fintype.card W) (hI : 0 < Fintype.card I) :
-    log (Fintype.card L) + 9/4*log (Fintype.card W) +
-      log ((e.N-m).choose (e.t-2*e.J)) - 1800 * log 2 - log (Fintype.card I) ≤ log (arank e) := by
+    0 < V e ∧ log (Fintype.card L) + 9/4*log (Fintype.card W) +
+      log ((e.N-m).choose (e.t-2*e.J)) - 1800 * log 2 - log (Fintype.card I) ≤ log (V e) := by
   obtain ⟨k,hk,h⟩ := extend_minor e hf h
   have hp : 0 < (e.N-m).choose (e.t-2*e.J) := Nat.choose_pos (by have := hf.2; omega)
   have hkp : 0 < k := by omega
-  have h₁ := minor_price φ e h
+  have h₁ := hV.minor_price e h
   rw [Fintype.card_prod,Fintype.card_fin,Nat.cast_mul] at h₁
   have h₂ := log_le_log (by positivity) h₁
-  have hrs : 0 < arank e := pos_of_mul_pos_right (lt_of_lt_of_le (by positivity) h₁) (by positivity)
+  have hrs : 0 < V e := pos_of_mul_pos_right (lt_of_lt_of_le (by positivity) h₁) (by positivity)
   rw [log_mul (by positivity) (by positivity), log_mul (by positivity) (by positivity),
     log_rpow (by positivity), log_mul (by positivity) hrs.ne'] at h₂
   have h₃ := log_nat_mono hk
   rw [Nat.cast_mul, Nat.cast_pow, Nat.cast_ofNat, log_mul (by positivity) (by positivity), log_pow] at h₃
   norm_num at h₃
-  linarith
+  exact ⟨hrs, by linarith⟩
+
+theorem Priced.lower {m : ℕ} {w : ℝ} (hV : Priced φ V)
+    (e : Data) (h : Strong.Supply m e.J w) (hf : e.fits m) :
+    0 < V e ∧ w + log ((e.N-m).choose (e.t-2*e.J)) - 1800 * log 2 ≤ log (V e) := by
+  obtain ⟨L,W,I,hL,hW,hI,h,hl,hw,hi,hprice⟩ := h
+  obtain ⟨hpos,hlog⟩ := hV.minor_log e h hf hl hw hi
+  exact ⟨hpos, by linarith⟩
+
+theorem minor_price (φ : Matrix) (e : Data) (h : Minor (T e.N e.t e.J e.c) L W I) :
+    Fintype.card L * (Fintype.card W:ℝ) ^ (9/4:ℝ) ≤ Fintype.card I * arank e :=
+  φ.extended.minor_price e h
+
+theorem minor_log {m : ℕ} (φ : Matrix) (e : Data) (h : ActiveMinor m e.J L W I) (hf : e.fits m)
+    (hL : 0 < Fintype.card L) (hW : 0 < Fintype.card W) (hI : 0 < Fintype.card I) :
+    log (Fintype.card L) + 9/4*log (Fintype.card W) +
+      log ((e.N-m).choose (e.t-2*e.J)) - 1800 * log 2 - log (Fintype.card I) ≤ log (arank e) :=
+  (φ.extended.minor_log e h hf hL hW hI).2
 
 theorem lower {m : ℕ} {w : ℝ} (φ : Matrix)
     (e : Data) (h : Strong.Supply m e.J w) (hf : e.fits m) :
-    w + log ((e.N-m).choose (e.t-2*e.J)) - 1800 * log 2 ≤ log (arank e) := by
-  obtain ⟨L,W,I,hL,hW,hI,h,hl,hw,hi,hprice⟩ := h
-  linarith [minor_log φ e h hf hl hw hi]
+    w + log ((e.N-m).choose (e.t-2*e.J)) - 1800 * log 2 ≤ log (arank e) :=
+  (φ.extended.lower e h hf).2
 
 end SpechtRankSeparation.Outside

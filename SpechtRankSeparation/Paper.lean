@@ -118,6 +118,27 @@ theorem sharp (hl : LiuSites ψ) :
   field_simp
   linarith
 
+/-- The intermediate estimate of Theorem 10.3 in bits. The active
+restriction and its threshold are independent of the chosen point. -/
+theorem middle :
+    ∃ j : ℕ, ∀ φ : Point, φ.MatrixTwo → ∀ e : Outside.Data, j ≤ e.J →
+      e.N ≤ 3*e.t → 50*(6*e.J) ≤ 47*e.N →
+      0 < φ.price e.N e.t (T e.N e.t e.J e.c) ∧
+      6*e.J*(binEntropy (1/3)/log 2 + 5/432*logb 2 3) +
+        (e.N-6*e.J:ℝ)*(binEntropy (((e.t:ℝ)-2*e.J)/(e.N-6*e.J))/log 2) -
+        e.N*(binEntropy ((e.t:ℝ)/e.N)/log 2) - (4/log 2 + 1800) ≤
+        logb 2 (φ.price e.N e.t (T e.N e.t e.J e.c) / e.dim) := by
+  obtain ⟨j,hj⟩ := eventually_atTop.1 Strong.endpoint
+  refine ⟨j,?_⟩
+  intro φ h e he ha hu
+  obtain ⟨hp,hl⟩ := Point.outside_middle h e ha hu (hj e.J he)
+  have h₂ := log_pos (show (1:ℝ)<2 by norm_num)
+  refine ⟨hp,?_⟩
+  rw [← log_div_log,← log_div_log,log_div hp.ne' e.dim_pos.ne']
+  field_simp
+  rw [mul_comm (e.J:ℝ) 2]
+  linarith
+
 theorem extended (h : φ.MatrixTwo) (hl : LiuSites ψ) :
     ∃ C : ℝ, ∀ e : Outside.Data,
       ThreeInjective (T e.N e.t e.J e.c) ∧

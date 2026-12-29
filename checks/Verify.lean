@@ -2121,6 +2121,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.raises_aux"
 #print SpechtRankSeparation.BoundaryWork.raises_aux
 #print axioms SpechtRankSeparation.BoundaryWork.raises_aux
+#print "CHECK SpechtRankSeparation.BoundaryWork.component_parameter"
+#check @SpechtRankSeparation.BoundaryWork.component_parameter
+#print "BODY SpechtRankSeparation.BoundaryWork.component_parameter"
+#print SpechtRankSeparation.BoundaryWork.component_parameter
+#print axioms SpechtRankSeparation.BoundaryWork.component_parameter
 #print "CHECK SpechtRankSeparation.BoundaryWork.component_price"
 #check @SpechtRankSeparation.BoundaryWork.component_price
 #print "BODY SpechtRankSeparation.BoundaryWork.component_price"
@@ -2156,6 +2161,26 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.buffer_small"
 #print SpechtRankSeparation.BoundaryWork.buffer_small
 #print axioms SpechtRankSeparation.BoundaryWork.buffer_small
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_upper"
+#check @SpechtRankSeparation.BoundaryWork.W_upper
+#print "BODY SpechtRankSeparation.BoundaryWork.W_upper"
+#print SpechtRankSeparation.BoundaryWork.W_upper
+#print axioms SpechtRankSeparation.BoundaryWork.W_upper
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_range"
+#check @SpechtRankSeparation.BoundaryWork.W_range
+#print "BODY SpechtRankSeparation.BoundaryWork.W_range"
+#print SpechtRankSeparation.BoundaryWork.W_range
+#print axioms SpechtRankSeparation.BoundaryWork.W_range
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_step"
+#check @SpechtRankSeparation.BoundaryWork.W_step
+#print "BODY SpechtRankSeparation.BoundaryWork.W_step"
+#print SpechtRankSeparation.BoundaryWork.W_step
+#print axioms SpechtRankSeparation.BoundaryWork.W_step
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_loss"
+#check @SpechtRankSeparation.BoundaryWork.W_loss
+#print "BODY SpechtRankSeparation.BoundaryWork.W_loss"
+#print SpechtRankSeparation.BoundaryWork.W_loss
+#print axioms SpechtRankSeparation.BoundaryWork.W_loss
 #print "CHECK SpechtRankSeparation.BoundaryWork.W_price"
 #check @SpechtRankSeparation.BoundaryWork.W_price
 #print "BODY SpechtRankSeparation.BoundaryWork.W_price"
@@ -2576,6 +2601,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.BoundaryWork.W_signed"
 #print SpechtRankSeparation.BoundaryWork.W_signed
 #print axioms SpechtRankSeparation.BoundaryWork.W_signed
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_coefficient"
+#check @SpechtRankSeparation.BoundaryWork.W_coefficient
+#print "BODY SpechtRankSeparation.BoundaryWork.W_coefficient"
+#print SpechtRankSeparation.BoundaryWork.W_coefficient
+#print axioms SpechtRankSeparation.BoundaryWork.W_coefficient
 #print "CHECK SpechtRankSeparation.BoundaryWork.W_series"
 #check @SpechtRankSeparation.BoundaryWork.W_series
 #print "BODY SpechtRankSeparation.BoundaryWork.W_series"
@@ -4571,6 +4601,26 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Outside.Data.ld"
 #print SpechtRankSeparation.Outside.Data.ld
 #print axioms SpechtRankSeparation.Outside.Data.ld
+#print "CHECK SpechtRankSeparation.Outside.Data.dimension_ratio"
+#check @SpechtRankSeparation.Outside.Data.dimension_ratio
+#print "BODY SpechtRankSeparation.Outside.Data.dimension_ratio"
+#print SpechtRankSeparation.Outside.Data.dimension_ratio
+#print axioms SpechtRankSeparation.Outside.Data.dimension_ratio
+#print "CHECK SpechtRankSeparation.Outside.Data.remainder"
+#check @SpechtRankSeparation.Outside.Data.remainder
+#print "BODY SpechtRankSeparation.Outside.Data.remainder"
+#print SpechtRankSeparation.Outside.Data.remainder
+#print axioms SpechtRankSeparation.Outside.Data.remainder
+#print "CHECK SpechtRankSeparation.Outside.Data.middle_fits"
+#check @SpechtRankSeparation.Outside.Data.middle_fits
+#print "BODY SpechtRankSeparation.Outside.Data.middle_fits"
+#print SpechtRankSeparation.Outside.Data.middle_fits
+#print axioms SpechtRankSeparation.Outside.Data.middle_fits
+#print "CHECK SpechtRankSeparation.Outside.Priced.middle"
+#check @SpechtRankSeparation.Outside.Priced.middle
+#print "BODY SpechtRankSeparation.Outside.Priced.middle"
+#print SpechtRankSeparation.Outside.Priced.middle
+#print axioms SpechtRankSeparation.Outside.Priced.middle
 #print "CHECK SpechtRankSeparation.Outside.middle"
 #check @SpechtRankSeparation.Outside.middle
 #print "BODY SpechtRankSeparation.Outside.middle"
@@ -4591,6 +4641,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Outside.convex"
 #print SpechtRankSeparation.Outside.convex
 #print axioms SpechtRankSeparation.Outside.convex
+#print "CHECK SpechtRankSeparation.Outside.defect_terms"
+#check @SpechtRankSeparation.Outside.defect_terms
+#print "BODY SpechtRankSeparation.Outside.defect_terms"
+#print SpechtRankSeparation.Outside.defect_terms
+#print axioms SpechtRankSeparation.Outside.defect_terms
 #print "CHECK SpechtRankSeparation.Outside.defect"
 #check @SpechtRankSeparation.Outside.defect
 #print "BODY SpechtRankSeparation.Outside.defect"
@@ -4601,6 +4656,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Outside.log3"
 #print SpechtRankSeparation.Outside.log3
 #print axioms SpechtRankSeparation.Outside.log3
+#print "CHECK SpechtRankSeparation.Outside.slope_margin"
+#check @SpechtRankSeparation.Outside.slope_margin
+#print "BODY SpechtRankSeparation.Outside.slope_margin"
+#print SpechtRankSeparation.Outside.slope_margin
+#print axioms SpechtRankSeparation.Outside.slope_margin
 #print "CHECK SpechtRankSeparation.Outside.strict_margin"
 #check @SpechtRankSeparation.Outside.strict_margin
 #print "BODY SpechtRankSeparation.Outside.strict_margin"
@@ -4611,11 +4671,26 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Outside.entropy_loss"
 #print SpechtRankSeparation.Outside.entropy_loss
 #print axioms SpechtRankSeparation.Outside.entropy_loss
+#print "CHECK SpechtRankSeparation.Outside.Priced"
+#check @SpechtRankSeparation.Outside.Priced
+#print "BODY SpechtRankSeparation.Outside.Priced"
+#print SpechtRankSeparation.Outside.Priced
+#print axioms SpechtRankSeparation.Outside.Priced
 #print "CHECK SpechtRankSeparation.Outside.Matrix"
 #check @SpechtRankSeparation.Outside.Matrix
 #print "BODY SpechtRankSeparation.Outside.Matrix"
 #print SpechtRankSeparation.Outside.Matrix
 #print axioms SpechtRankSeparation.Outside.Matrix
+#print "CHECK SpechtRankSeparation.Outside.Matrix.ofRank"
+#check @SpechtRankSeparation.Outside.Matrix.ofRank
+#print "BODY SpechtRankSeparation.Outside.Matrix.ofRank"
+#print SpechtRankSeparation.Outside.Matrix.ofRank
+#print axioms SpechtRankSeparation.Outside.Matrix.ofRank
+#print "CHECK SpechtRankSeparation.Outside.Matrix.extended"
+#check @SpechtRankSeparation.Outside.Matrix.extended
+#print "BODY SpechtRankSeparation.Outside.Matrix.extended"
+#print SpechtRankSeparation.Outside.Matrix.extended
+#print axioms SpechtRankSeparation.Outside.Matrix.extended
 #print "CHECK SpechtRankSeparation.Outside.Data.fits"
 #check @SpechtRankSeparation.Outside.Data.fits
 #print "BODY SpechtRankSeparation.Outside.Data.fits"
@@ -4626,6 +4701,21 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Outside.extend_minor"
 #print SpechtRankSeparation.Outside.extend_minor
 #print axioms SpechtRankSeparation.Outside.extend_minor
+#print "CHECK SpechtRankSeparation.Outside.Priced.minor_price"
+#check @SpechtRankSeparation.Outside.Priced.minor_price
+#print "BODY SpechtRankSeparation.Outside.Priced.minor_price"
+#print SpechtRankSeparation.Outside.Priced.minor_price
+#print axioms SpechtRankSeparation.Outside.Priced.minor_price
+#print "CHECK SpechtRankSeparation.Outside.Priced.minor_log"
+#check @SpechtRankSeparation.Outside.Priced.minor_log
+#print "BODY SpechtRankSeparation.Outside.Priced.minor_log"
+#print SpechtRankSeparation.Outside.Priced.minor_log
+#print axioms SpechtRankSeparation.Outside.Priced.minor_log
+#print "CHECK SpechtRankSeparation.Outside.Priced.lower"
+#check @SpechtRankSeparation.Outside.Priced.lower
+#print "BODY SpechtRankSeparation.Outside.Priced.lower"
+#print SpechtRankSeparation.Outside.Priced.lower
+#print axioms SpechtRankSeparation.Outside.Priced.lower
 #print "CHECK SpechtRankSeparation.Outside.minor_price"
 #check @SpechtRankSeparation.Outside.minor_price
 #print "BODY SpechtRankSeparation.Outside.minor_price"
@@ -5006,6 +5096,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Paper.sharp"
 #print SpechtRankSeparation.Paper.sharp
 #print axioms SpechtRankSeparation.Paper.sharp
+#print "CHECK SpechtRankSeparation.Paper.middle"
+#check @SpechtRankSeparation.Paper.middle
+#print "BODY SpechtRankSeparation.Paper.middle"
+#print SpechtRankSeparation.Paper.middle
+#print axioms SpechtRankSeparation.Paper.middle
 #print "CHECK SpechtRankSeparation.Paper.extended"
 #check @SpechtRankSeparation.Paper.extended
 #print "BODY SpechtRankSeparation.Paper.extended"
@@ -5496,6 +5591,16 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Point.orderPoint"
 #print SpechtRankSeparation.Point.orderPoint
 #print axioms SpechtRankSeparation.Point.orderPoint
+#print "CHECK SpechtRankSeparation.Point.outsidePrices"
+#check @SpechtRankSeparation.Point.outsidePrices
+#print "BODY SpechtRankSeparation.Point.outsidePrices"
+#print SpechtRankSeparation.Point.outsidePrices
+#print axioms SpechtRankSeparation.Point.outsidePrices
+#print "CHECK SpechtRankSeparation.Point.outside_middle"
+#check @SpechtRankSeparation.Point.outside_middle
+#print "BODY SpechtRankSeparation.Point.outside_middle"
+#print SpechtRankSeparation.Point.outside_middle
+#print axioms SpechtRankSeparation.Point.outside_middle
 #print "CHECK SpechtRankSeparation.Point.outside"
 #check @SpechtRankSeparation.Point.outside
 #print "BODY SpechtRankSeparation.Point.outside"

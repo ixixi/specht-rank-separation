@@ -20,6 +20,19 @@ theorem W_signed (x y z : Harmonic (3*t) t) :
     show 3*t+3*t=2*(3*t) by omega,pow_mul,neg_one_sq,one_pow,one_mul]
   rfl
 
+theorem W_coefficient {j : ℕ} (h : 2*j ≤ t) :
+    (-1:ℂ)^(3*t+t+j) * 2^(t-2*j) = (-1:ℂ)^j * 2^(t-2*j) ∧
+    (-1:ℂ)^j * 2^(t-2*j) = Complex.I^(3*t) * (2*Complex.I)^(t-2*j) := by
+  have h₁ : (-1:ℂ)^(3*t+t+j) = (-1:ℂ)^j := by
+    rw [show 3*t+t+j=2*(2*t)+j by omega,pow_add,pow_mul,neg_one_sq,one_pow,one_mul]
+  refine ⟨by rw [h₁],?_⟩
+  have hi : (-1:ℂ)^j = Complex.I^(3*t) * Complex.I^(t-2*j) := by
+    rw [← pow_add,← h₁,← Complex.I_sq,← pow_mul,
+      show 2*(3*t+t+j)=4*(t+j)+(3*t+(t-2*j)) by omega,
+      pow_add,pow_mul,Complex.I_pow_four,one_pow,one_mul]
+  rw [hi,mul_pow]
+  ring
+
 theorem W_series (x y z : Harmonic (3*t) t) :
     W t x y z = Complex.I^(3*t) * (Outside.series x y z).eval (2*Complex.I) := by
   classical
@@ -40,12 +53,10 @@ theorem W_series (x y z : Harmonic (3*t) t) :
     simp only [index]
     rw [sum_eq_single_of_mem A.card (mem_range.mpr (by omega))]
     · simp only [↓reduceIte]
-      rw [show (1:ℂ)- -1=2 by norm_num,mul_pow]
-      have hi : (-1:ℂ)^(3*t) * (-1:ℂ)^(t+A.card) = Complex.I^(3*t) * Complex.I^(t-2*A.card) := by
-        rw [← pow_add,← pow_add,← Complex.I_sq,← pow_mul,
-          show 2*(3*t+(t+A.card))=4*(t+A.card)+(3*t+(t-2*A.card)) by omega,
-          pow_add,pow_mul,Complex.I_pow_four,one_pow,one_mul]
-      linear_combination (term x y z (Z,A,B,D) * 2^(t-2*A.card)) * hi
+      rw [show (1:ℂ)- -1=2 by norm_num]
+      obtain ⟨h₁,h₂⟩ := W_coefficient (t:=t) (j:=A.card) (by omega)
+      rw [Nat.add_assoc (3*t),pow_add _ (3*t)] at h₁
+      linear_combination term x y z (Z,A,B,D) * (h₁.trans h₂)
     · intro i _ hn
       simp [hn.symm]
   · contradiction

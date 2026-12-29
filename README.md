@@ -32,6 +32,7 @@ The common point also gives bounds on products of different forms.
 | Explicit $L/17-1000$ lower bound | [Paper.effective](SpechtRankSeparation/Paper.lean) | The same matrix point |
 | Two polynomial operators | [Operator.classification](SpechtRankSeparation/OperatorRows.lean), [Operator.exact_length, Operator.optimal](SpechtRankSeparation/OperatorOptimal.lean) | Linear algebra over the complex numbers |
 | Extreme exponents at $t=N/3$ | [Sharp.first_exponent](SpechtRankSeparation/Sharp.lean), [Paper.sharp](SpechtRankSeparation/Paper.lean) | The last layer uses [Liu's fixed-site partition estimate](SpechtRankSeparation/PaperInputs.lean) |
+| Intermediate price for $1/3\le t/N\le17/50$ and $6J/N\le47/50$ | [Paper.middle](SpechtRankSeparation/Paper.lean) | The matrix point, with a common threshold for $J$ |
 | Uniform $L/17-O(1)$ lower bound through $t/N=17/50$ | [Paper.extended, Paper.extended_scales](SpechtRankSeparation/Paper.lean) | The two points may differ |
 
 The constant $1000$ applies at slope $1/17$ in the stable range.
@@ -66,6 +67,7 @@ polynomial operators and the error estimate for mixed coefficients.
 - [StrongTable](SpechtRankSeparation/StrongTable.lean) checks nineteen positive endpoints. [StrongNum](SpechtRankSeparation/StrongNum.lean) covers all densities. At density $1/3$ the construction uses exactly $6J$ points.
 - [SpectralCredit](SpechtRankSeparation/SpectralCredit.lean) supplies the same active maps for all eligible points. [SpectralPartition](SpechtRankSeparation/SpectralPartition.lean) prices the full partition array before harmonic restriction.
 - [EndpointMargins](SpechtRankSeparation/EndpointMargins.lean) checks the nineteen rational margins. [Appendix](SpechtRankSeparation/Appendix.lean) checks both row choices at shared endpoints and the loss of 676 in natural units.
+- [OutsideMinor](SpechtRankSeparation/OutsideMinor.lean) and [OutsideBounds](SpechtRankSeparation/OutsideBounds.lean) keep the price through the binomial estimates, including the residual endpoint $r/n=4/9$. The loss is $1800+4/\ln 2$ bits.
 - [OrderPrice](SpechtRankSeparation/OrderPrice.lean) and [EffectiveSparse](SpechtRankSeparation/EffectiveSparse.lean) give the separate finite estimate.
 
 ## Reproduction

@@ -9,7 +9,7 @@
 \usepackage[colorlinks,allcolors=ink]{hyperref}
 
 \newcommand{\PaperTitle}{Tensor Rank along the Invariant Flag of Two-Row Specht Modules}
-\newcommand{\VersionDate}{29 December 2026}
+\newcommand{\VersionDate}{30 December 2026}
 \hypersetup{pdftitle={\PaperTitle},pdfauthor={YURI ODAGIRI},pdfsubject={Preprint}}
 \title{\bfseries Tensor Rank along the Invariant Flag\\of Two-Row Specht Modules}
 \author{\href{https://orcid.org/0009-0001-2250-1784}{YURI ODAGIRI}}
@@ -1075,8 +1075,8 @@ adding $3\log(m+1)$ to the loss in \eqref{eq:liu}. Thus for some $d_1,d_2,d_3$
  \qquad \log\spt(C)\ge3m-9\log(m+1).
 \]
 Writing $D_0=\sum d_i$ and $u_i=m-d_i$, one has $C=D_0!\,Q$.
-Indeed, each raising step can use any point still free, and the
-number of such choices drops from $D_0$ to one.
+Each raising step uses a free point, with $D_0$ choices down to one.
+Here $s=3m-D_0$, so $s/(2n)=1/2-D_0/(6m)$.
 By \eqref{eq:unequal} and $1-h(1/2-v)\ge2v^2/\ln2$, obtained by
 integrating the second derivative, $D_0\le\sqrt{54m\ln(m+1)}$.
 
@@ -1107,10 +1107,10 @@ is what gives this logarithmic loss.
 \paragraph{Two operations with the same last two maps.}
 For $t\ge1$ set $P_t(q)=\sum_j q^{t-2j}F_j^{3t,t}$. Its local moments on the
 constant, singletons, pairs and triple are $1,0,1,q$ respectively.
-Evaluating the centered identity at $v=-1$ gives pair and triple
-moments $-1,2$ after distributing the sign $(-1)^{3t}$.
-Thus
-$W_t=\mathrm i^{3t}P_t(2\mathrm i)$, where $\mathrm i^2=-1$.
+At $v=-1$, multiply \eqref{eq:Bernoulli} by $(-1)^{3t}$ to recover
+$W_t$. The coefficient of $F_j$ is
+$(-1)^{3t+t+j}2^{t-2j}=(-1)^j2^{t-2j}=\mathrm i^{3t}(2\mathrm i)^{t-2j}$,
+where $\mathrm i^2=-1$. Thus $W_t=\mathrm i^{3t}P_t(2\mathrm i)$.
 To match the top flag coefficients of $P_t(2\mathrm i)$,
 we combine restrictions by varying only the first-leg map.
 
@@ -1252,8 +1252,8 @@ of the resulting relations.
 For example, $N=100$, $t=34$ gives $e=1$ and $D_*=16$.
 Evaluation at $2\mathrm i$ eliminates
 $F_{17}=-\sum_{j=0}^{16}(-4)^{17-j}F_j$.
-From now on $J$ always refers to the last nonzero coordinate
-\emph{after} this elimination.
+In the rest of Section~\ref{sec:extended}, $J$ denotes the last nonzero
+index \emph{after} this elimination.
 
 \subsection{A larger range for the residual diagonal}
 
@@ -1317,11 +1317,14 @@ Use the actual simultaneous restriction of Proposition~\ref{prop:active}
 at $\gamma=1/3$ on $6J$ points. By Lemma~\ref{lem:rates}, for all
 large $J$ its logarithmic value is at least
 $6J(h(1/3)+(5/432)\log3)$, with room to absorb the $o(J)$.
-Using Lemma~\ref{lem:wider} on the remainder and the half-logarithms
-as in Lemma~\ref{lem:loss} gives
+Use Lemma~\ref{lem:wider} on the remainder at the same point $\spm$.
+Subtracting the binomial estimates in the reverse order from
+\eqref{eq:loss} makes the half-logarithm contribution nonnegative.
+Each error is at most $2/\ln 2$ bits by the estimate after
+\eqref{eq:effective-loss}. Thus
 \[
  \log\frac{\spm(T)}d\ge
- 6J\bigl(h(1/3)+(5/432)\log3\bigr)+nh(c)-Nh(a)-O(1).
+ 6J\bigl(h(1/3)+(5/432)\log3\bigr)+nh(c)-Nh(a)-1800-4/\ln 2.
 \]
 On $[1/3,4/9]$ the function $h(x)+(9/(4\ln2))x^2$ is convex.
 As $a=u/3+(1-u)c$,
@@ -1588,8 +1591,10 @@ the harmonic projections and lifts, and the recursion for $W_b$.
 The tensor realization uses the same last two maps for every word
 of a given length. \code{BoundaryWork.input} packages the resulting
 bound as \code{BoundaryInput}. \code{Paper.sharp} uses only the
-partition point. \code{Paper.extended} and \code{Paper.extended\_scales}
-use both points.
+partition point. In Theorem~\ref{thm:extended}, \code{Paper.middle}
+retains the matrix point value for $1/3\le t/N\le17/50$ and $6J/N\le47/50$
+once $J$ is sufficiently large. \code{Paper.extended} and
+\code{Paper.extended\_scales} use both points.
 
 For arbitrary invariant forms, the additional input
 \code{Paper.Rosas} is the equal-shape multiplicity formula.

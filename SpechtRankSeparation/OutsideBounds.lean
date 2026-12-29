@@ -28,22 +28,78 @@ lemma Data.nonneg (e : Data) : 0 ≤ e.scale := by
 lemma Data.ld (e : Data) : log e.dim ≤ log (e.N.choose e.t) :=
   log_nat_mono (Nat.sub_le _ _)
 
-theorem middle (φ : Matrix) (e : Data) (ha : e.N ≤ 3*e.t) (hu : 50*(6*e.J) ≤ 47*e.N)
+theorem Data.dimension_ratio (e : Data) :
+    ((e.N.choose e.t:ℝ)/e.dim = ((e.N:ℝ)-e.t+1)/(e.N-2*e.t+1:ℝ)) ∧
+    ((e.N:ℝ)-e.t+1)/(e.N-2*e.t+1:ℝ) ≤ (1-(e.t:ℝ)/e.N)/(1-2*((e.t:ℝ)/e.N)) ∧
+    (1-(e.t:ℝ)/e.N)/(1-2*((e.t:ℝ)/e.N)) ≤ 33/16 := by
+  have ht := e.ht
+  have hn := e.hN
+  have hN := e.posN
+  have hr : 50*(e.t:ℝ) ≤ 17*e.N := by exact_mod_cast hn
+  have h₁ : 0 < (e.N:ℝ)-2*e.t := by linarith
+  have h₂ : 0 < (e.N:ℝ)-2*e.t+1 := by linarith
+  have he : (1-(e.t:ℝ)/e.N)/(1-2*((e.t:ℝ)/e.N)) = ((e.N:ℝ)-e.t)/(e.N-2*e.t:ℝ) := by
+    have ha : 0 < 1-2*((e.t:ℝ)/e.N) := by
+      rw [← mul_div_assoc,sub_pos,div_lt_iff₀ hN]
+      linarith
+    rw [div_eq_div_iff ha.ne' h₁.ne']
+    field_simp
+  rw [he]
+  refine ⟨?_,(div_le_div_iff₀ h₂ h₁).mpr (by nlinarith [Nat.cast_nonneg (α:=ℝ) e.t]),
+    (div_le_iff₀ h₁).mpr (by linarith)⟩
+  have h := Nat.choose_succ_right_eq e.N (e.t-1)
+  rw [Nat.sub_add_cancel ht,show e.N-(e.t-1) = e.N-e.t+1 by omega] at h
+  have hc : ↑(e.N.choose e.t)*(e.t:ℝ) =
+      ↑(e.N.choose (e.t-1))*↑(e.N-e.t+1:ℕ) := by exact_mod_cast h
+  rw [Nat.cast_add,Nat.cast_sub (by omega),Nat.cast_one] at hc
+  have hd := e.pos
+  unfold Data.dim d at hd
+  simp only [show e.t ≠ 0 by omega,↓reduceIte] at hd
+  apply (div_eq_div_iff e.dim_pos.ne' h₂.ne').mpr
+  unfold Data.dim d
+  simp only [show e.t ≠ 0 by omega,↓reduceIte]
+  rw [Nat.cast_sub (by omega)]
+  linarith
+
+theorem Data.remainder (e : Data) :
+    6*e.J ≤ e.N ∧ 2*(e.t-2*e.J) ≤ e.N-6*e.J ∧
+    (2*(e.t-2*e.J) = e.N-6*e.J → (e.t-2*e.J)%2 = 0) := by
+  obtain ⟨hj,hn,hp⟩ := length_iff.mp e.size
+  omega
+
+theorem Data.middle_fits (e : Data) (hu : 50*(6*e.J) ≤ 47*e.N) : e.fits (6*e.J) := by
+  have := e.hN
+  have := e.hj
+  exact ⟨e.remainder.1, by omega⟩
+
+/-- Before the convexity estimate, with the same price as in the
+weighted comparison. The two half-logarithms cancel in the favorable direction. -/
+theorem Priced.middle {R : Entry → ℝ} {φ : MatrixPoint R} {V : Data → ℝ}
+    (hV : Priced φ V) (e : Data) (ha : e.N ≤ 3*e.t) (hu : 50*(6*e.J) ≤ 47*e.N)
     (h : Strong.Supply (6*e.J) e.J (6*e.J*(binEntropy (1/3) + 5/432 * log 3))) :
-    e.scale / 17 - (4 + 1800*log 2) ≤ log (arank e) - log e.dim := by
+    0 < V e ∧
+    6*e.J*(binEntropy (1/3) + 5/432*log 3) +
+      (e.N-6*e.J:ℝ)*binEntropy (((e.t:ℝ)-2*e.J)/(e.N-6*e.J)) -
+      e.N*binEntropy ((e.t:ℝ)/e.N) - (4 + 1800*log 2) ≤ log (V e) - log e.dim := by
   have hn := e.hN
   have hj := e.hj
-  have hf : e.fits (6*e.J) := ⟨by omega, by omega⟩
-  have hprice := lower φ e h hf
+  have hf := e.middle_fits hu
+  obtain ⟨hpos,hprice⟩ := hV.lower e h hf
   have h₁ := (log_choose_bounds (show 2*e.t ≤ e.N by omega)).2
   have h₂ := (log_choose_bounds (show 2*(e.t-2*e.J) ≤ e.N-6*e.J by omega)).1
   have h₃ := log_nat_mono (Nat.sub_le e.t (2*e.J))
-  have hg := entropy_loss (t := e.t) (J := e.J) e.posN (by exact_mod_cast ha)
-    (by exact_mod_cast hn) (by positivity) (by exact_mod_cast hu)
   rw [Nat.cast_sub hf.1,Nat.cast_sub hj] at h₂
   rw [Nat.cast_sub hj] at h₃
   push_cast at h₂ h₃
-  linarith only [e.ld, e.scale_le ha, h₁,h₂,h₃,hg,hprice]
+  exact ⟨hpos,by linarith only [e.ld,h₁,h₂,h₃,hprice]⟩
+
+theorem middle (φ : Matrix) (e : Data) (ha : e.N ≤ 3*e.t) (hu : 50*(6*e.J) ≤ 47*e.N)
+    (h : Strong.Supply (6*e.J) e.J (6*e.J*(binEntropy (1/3) + 5/432 * log 3))) :
+    e.scale / 17 - (4 + 1800*log 2) ≤ log (arank e) - log e.dim := by
+  obtain ⟨hpos,hprice⟩ := φ.priced.middle e ha hu h
+  have hg := entropy_loss (t := e.t) (J := e.J) e.posN (by exact_mod_cast ha)
+    (by exact_mod_cast e.hN) (by positivity) (by exact_mod_cast hu)
+  linarith only [e.scale_le ha,hg,hprice,log_le_log hpos (φ.bound e)]
 
 theorem large_index (e : Data) (ha : e.N ≤ 3*e.t) (hu : 47*e.N ≤ 50*(6*e.J))
     {f : ℕ → ℝ} (hh : ∀ b : Entry, 1 ≤ b.J → 6*b.J*log 2 - f b.J ≤ log (SpechtRankSeparation.arank b))
