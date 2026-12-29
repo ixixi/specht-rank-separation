@@ -56,11 +56,10 @@ theorem eval (x y z : Large P Q d) (j : ℕ) :
     noTriple_of_degree x.property.1 y.property.1 z.property.1
   exact triple_formula _ _ _ _ _ _ _ _ _ (aux _ _ _) (aux _ _ _) (aux _ _ _) j
 
-theorem assembled (G : Family n t P Q d) :
-    ActiveMinor (3*n) (2*t) (Labels P × Labels Q) (Edge Q d) (Copies Q) := by
-  refine ⟨G.U,G.V,G.W,?_,?_⟩
-  · intro i hi x y z
-    rw [G.eval,ite_eq_right hi.ne]
+theorem assembled_on (G : Family n t P Q d) :
+    ∀ x y z, Lead (Matches x y z) ((G.U x).weight + (G.V y).weight + (G.W z).weight)
+      (filterCoeff (G.U x).phase (G.V y).phase (G.W z).phase *
+        F (3*n) (2*(2*t)) (2*t) (G.U x).val (G.V y).val (G.W z).val) := by
   intro x y z
   rw [G.eval,ite_eq_left rfl]
   have he : Matches x y z ↔ x.1.1 = y.1.1 ∧ y.1.1 = z.1.1 ∧ Matches (small x) (small y) (small z) := by
@@ -86,6 +85,12 @@ theorem assembled (G : Family n t P Q d) :
     have := G.value_eq hn.2.2.2
     simp only [Prod.ext_iff] at h
     grind
+
+theorem assembled (G : Family n t P Q d) :
+    ActiveMinor (3*n) (2*t) (Labels P × Labels Q) (Edge Q d) (Copies Q) := by
+  refine ⟨G.U,G.V,G.W,?_,G.assembled_on⟩
+  intro i hi x y z
+  rw [G.eval,ite_eq_right hi.ne]
 
 end Family
 

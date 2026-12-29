@@ -736,6 +736,46 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Pools.triple_formula"
 #print SpechtRankSeparation.Pools.triple_formula
 #print axioms SpechtRankSeparation.Pools.triple_formula
+#print "CHECK SpechtRankSeparation.Effective.Allocation.paper_margin"
+#check @SpechtRankSeparation.Effective.Allocation.paper_margin
+#print "BODY SpechtRankSeparation.Effective.Allocation.paper_margin"
+#print SpechtRankSeparation.Effective.Allocation.paper_margin
+#print axioms SpechtRankSeparation.Effective.Allocation.paper_margin
+#print "CHECK SpechtRankSeparation.Effective.paper_loss"
+#check @SpechtRankSeparation.Effective.paper_loss
+#print "BODY SpechtRankSeparation.Effective.paper_loss"
+#print SpechtRankSeparation.Effective.paper_loss
+#print axioms SpechtRankSeparation.Effective.paper_loss
+#print "CHECK SpechtRankSeparation.Effective.paper_order"
+#check @SpechtRankSeparation.Effective.paper_order
+#print "BODY SpechtRankSeparation.Effective.paper_order"
+#print SpechtRankSeparation.Effective.paper_order
+#print axioms SpechtRankSeparation.Effective.paper_order
+#print "CHECK SpechtRankSeparation.Effective.TableRow"
+#check @SpechtRankSeparation.Effective.TableRow
+#print "BODY SpechtRankSeparation.Effective.TableRow"
+#print SpechtRankSeparation.Effective.TableRow
+#print axioms SpechtRankSeparation.Effective.TableRow
+#print "CHECK SpechtRankSeparation.Effective.TableRow.valid"
+#check @SpechtRankSeparation.Effective.TableRow.valid
+#print "BODY SpechtRankSeparation.Effective.TableRow.valid"
+#print SpechtRankSeparation.Effective.TableRow.valid
+#print axioms SpechtRankSeparation.Effective.TableRow.valid
+#print "CHECK SpechtRankSeparation.Effective.TableRow.allocation"
+#check @SpechtRankSeparation.Effective.TableRow.allocation
+#print "BODY SpechtRankSeparation.Effective.TableRow.allocation"
+#print SpechtRankSeparation.Effective.TableRow.allocation
+#print axioms SpechtRankSeparation.Effective.TableRow.allocation
+#print "CHECK SpechtRankSeparation.Effective.Allocation.count_pos"
+#check @SpechtRankSeparation.Effective.Allocation.count_pos
+#print "BODY SpechtRankSeparation.Effective.Allocation.count_pos"
+#print SpechtRankSeparation.Effective.Allocation.count_pos
+#print axioms SpechtRankSeparation.Effective.Allocation.count_pos
+#print "CHECK SpechtRankSeparation.Effective.table_bound"
+#check @SpechtRankSeparation.Effective.table_bound
+#print "BODY SpechtRankSeparation.Effective.table_bound"
+#print SpechtRankSeparation.Effective.table_bound
+#print axioms SpechtRankSeparation.Effective.table_bound
 #print "CHECK SpechtRankSeparation.Bidir.repeat_chain"
 #check @SpechtRankSeparation.Bidir.repeat_chain
 #print "BODY SpechtRankSeparation.Bidir.repeat_chain"
@@ -816,6 +856,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Bidir.Receiver"
 #print SpechtRankSeparation.Bidir.Receiver
 #print axioms SpechtRankSeparation.Bidir.Receiver
+#print "CHECK SpechtRankSeparation.Bidir.assigned_full"
+#check @SpechtRankSeparation.Bidir.assigned_full
+#print "BODY SpechtRankSeparation.Bidir.assigned_full"
+#print SpechtRankSeparation.Bidir.assigned_full
+#print axioms SpechtRankSeparation.Bidir.assigned_full
 #print "CHECK SpechtRankSeparation.Bidir.assigned"
 #check @SpechtRankSeparation.Bidir.assigned
 #print "BODY SpechtRankSeparation.Bidir.assigned"
@@ -1016,6 +1061,11 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Bidir.Family.eval"
 #print SpechtRankSeparation.Bidir.Family.eval
 #print axioms SpechtRankSeparation.Bidir.Family.eval
+#print "CHECK SpechtRankSeparation.Bidir.Family.assembled_on"
+#check @SpechtRankSeparation.Bidir.Family.assembled_on
+#print "BODY SpechtRankSeparation.Bidir.Family.assembled_on"
+#print SpechtRankSeparation.Bidir.Family.assembled_on
+#print axioms SpechtRankSeparation.Bidir.Family.assembled_on
 #print "CHECK SpechtRankSeparation.Bidir.Family.assembled"
 #check @SpechtRankSeparation.Bidir.Family.assembled
 #print "BODY SpechtRankSeparation.Bidir.Family.assembled"
@@ -1856,6 +1906,791 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.small_correction"
 #print SpechtRankSeparation.small_correction
 #print axioms SpechtRankSeparation.small_correction
+#print "CHECK SpechtRankSeparation.BoundaryWork.Ladder"
+#check @SpechtRankSeparation.BoundaryWork.Ladder
+#print "BODY SpechtRankSeparation.BoundaryWork.Ladder"
+#print SpechtRankSeparation.BoundaryWork.Ladder
+#print axioms SpechtRankSeparation.BoundaryWork.Ladder
+#print "CHECK SpechtRankSeparation.BoundaryWork.stepVec"
+#check @SpechtRankSeparation.BoundaryWork.stepVec
+#print "BODY SpechtRankSeparation.BoundaryWork.stepVec"
+#print SpechtRankSeparation.BoundaryWork.stepVec
+#print axioms SpechtRankSeparation.BoundaryWork.stepVec
+#print "CHECK SpechtRankSeparation.BoundaryWork.lowered"
+#check @SpechtRankSeparation.BoundaryWork.lowered
+#print "BODY SpechtRankSeparation.BoundaryWork.lowered"
+#print SpechtRankSeparation.BoundaryWork.lowered
+#print axioms SpechtRankSeparation.BoundaryWork.lowered
+#print "CHECK SpechtRankSeparation.BoundaryWork.resolve"
+#check @SpechtRankSeparation.BoundaryWork.resolve
+#print "BODY SpechtRankSeparation.BoundaryWork.resolve"
+#print SpechtRankSeparation.BoundaryWork.resolve
+#print axioms SpechtRankSeparation.BoundaryWork.resolve
+#print "CHECK SpechtRankSeparation.BoundaryWork.ladder_unique"
+#check @SpechtRankSeparation.BoundaryWork.ladder_unique
+#print "BODY SpechtRankSeparation.BoundaryWork.ladder_unique"
+#print SpechtRankSeparation.BoundaryWork.ladder_unique
+#print axioms SpechtRankSeparation.BoundaryWork.ladder_unique
+#print "CHECK SpechtRankSeparation.BoundaryWork.project"
+#check @SpechtRankSeparation.BoundaryWork.project
+#print "BODY SpechtRankSeparation.BoundaryWork.project"
+#print SpechtRankSeparation.BoundaryWork.project
+#print axioms SpechtRankSeparation.BoundaryWork.project
+#print "CHECK SpechtRankSeparation.BoundaryWork.project_eq"
+#check @SpechtRankSeparation.BoundaryWork.project_eq
+#print "BODY SpechtRankSeparation.BoundaryWork.project_eq"
+#print SpechtRankSeparation.BoundaryWork.project_eq
+#print axioms SpechtRankSeparation.BoundaryWork.project_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.component"
+#check @SpechtRankSeparation.BoundaryWork.component
+#print "BODY SpechtRankSeparation.BoundaryWork.component"
+#print SpechtRankSeparation.BoundaryWork.component
+#print axioms SpechtRankSeparation.BoundaryWork.component
+#print "CHECK SpechtRankSeparation.BoundaryWork.component_sum"
+#check @SpechtRankSeparation.BoundaryWork.component_sum
+#print "BODY SpechtRankSeparation.BoundaryWork.component_sum"
+#print SpechtRankSeparation.BoundaryWork.component_sum
+#print axioms SpechtRankSeparation.BoundaryWork.component_sum
+#print "CHECK SpechtRankSeparation.BoundaryWork.extract"
+#check @SpechtRankSeparation.BoundaryWork.extract
+#print "BODY SpechtRankSeparation.BoundaryWork.extract"
+#print SpechtRankSeparation.BoundaryWork.extract
+#print axioms SpechtRankSeparation.BoundaryWork.extract
+#print "CHECK SpechtRankSeparation.BoundaryWork.price_lower"
+#check @SpechtRankSeparation.BoundaryWork.price_lower
+#print "BODY SpechtRankSeparation.BoundaryWork.price_lower"
+#print SpechtRankSeparation.BoundaryWork.price_lower
+#print axioms SpechtRankSeparation.BoundaryWork.price_lower
+#print "CHECK SpechtRankSeparation.BoundaryWork.input"
+#check @SpechtRankSeparation.BoundaryWork.input
+#print "BODY SpechtRankSeparation.BoundaryWork.input"
+#print SpechtRankSeparation.BoundaryWork.input
+#print axioms SpechtRankSeparation.BoundaryWork.input
+#print "CHECK SpechtRankSeparation.BoundaryWork.last"
+#check @SpechtRankSeparation.BoundaryWork.last
+#print "BODY SpechtRankSeparation.BoundaryWork.last"
+#print SpechtRankSeparation.BoundaryWork.last
+#print axioms SpechtRankSeparation.BoundaryWork.last
+#print "CHECK SpechtRankSeparation.BoundaryWork.last_exponent"
+#check @SpechtRankSeparation.BoundaryWork.last_exponent
+#print "BODY SpechtRankSeparation.BoundaryWork.last_exponent"
+#print SpechtRankSeparation.BoundaryWork.last_exponent
+#print axioms SpechtRankSeparation.BoundaryWork.last_exponent
+#print "CHECK SpechtRankSeparation.BoundaryWork.radius"
+#check @SpechtRankSeparation.BoundaryWork.radius
+#print "BODY SpechtRankSeparation.BoundaryWork.radius"
+#print SpechtRankSeparation.BoundaryWork.radius
+#print axioms SpechtRankSeparation.BoundaryWork.radius
+#print "CHECK SpechtRankSeparation.BoundaryWork.halfLength"
+#check @SpechtRankSeparation.BoundaryWork.halfLength
+#print "BODY SpechtRankSeparation.BoundaryWork.halfLength"
+#print SpechtRankSeparation.BoundaryWork.halfLength
+#print axioms SpechtRankSeparation.BoundaryWork.halfLength
+#print "CHECK SpechtRankSeparation.BoundaryWork.radius_prop"
+#check @SpechtRankSeparation.BoundaryWork.radius_prop
+#print "BODY SpechtRankSeparation.BoundaryWork.radius_prop"
+#print SpechtRankSeparation.BoundaryWork.radius_prop
+#print axioms SpechtRankSeparation.BoundaryWork.radius_prop
+#print "CHECK SpechtRankSeparation.BoundaryWork.half_bounds"
+#check @SpechtRankSeparation.BoundaryWork.half_bounds
+#print "BODY SpechtRankSeparation.BoundaryWork.half_bounds"
+#print SpechtRankSeparation.BoundaryWork.half_bounds
+#print axioms SpechtRankSeparation.BoundaryWork.half_bounds
+#print "CHECK SpechtRankSeparation.BoundaryWork.length_small"
+#check @SpechtRankSeparation.BoundaryWork.length_small
+#print "BODY SpechtRankSeparation.BoundaryWork.length_small"
+#print SpechtRankSeparation.BoundaryWork.length_small
+#print axioms SpechtRankSeparation.BoundaryWork.length_small
+#print "CHECK SpechtRankSeparation.BoundaryWork.error_half"
+#check @SpechtRankSeparation.BoundaryWork.error_half
+#print "BODY SpechtRankSeparation.BoundaryWork.error_half"
+#print SpechtRankSeparation.BoundaryWork.error_half
+#print axioms SpechtRankSeparation.BoundaryWork.error_half
+#print "CHECK SpechtRankSeparation.BoundaryWork.cost_sq"
+#check @SpechtRankSeparation.BoundaryWork.cost_sq
+#print "BODY SpechtRankSeparation.BoundaryWork.cost_sq"
+#print SpechtRankSeparation.BoundaryWork.cost_sq
+#print axioms SpechtRankSeparation.BoundaryWork.cost_sq
+#print "CHECK SpechtRankSeparation.BoundaryWork.loss_step"
+#check @SpechtRankSeparation.BoundaryWork.loss_step
+#print "BODY SpechtRankSeparation.BoundaryWork.loss_step"
+#print SpechtRankSeparation.BoundaryWork.loss_step
+#print axioms SpechtRankSeparation.BoundaryWork.loss_step
+#print "CHECK SpechtRankSeparation.BoundaryWork.half_transfer"
+#check @SpechtRankSeparation.BoundaryWork.half_transfer
+#print "BODY SpechtRankSeparation.BoundaryWork.half_transfer"
+#print SpechtRankSeparation.BoundaryWork.half_transfer
+#print axioms SpechtRankSeparation.BoundaryWork.half_transfer
+#print "CHECK SpechtRankSeparation.BoundaryWork.log_slope"
+#check @SpechtRankSeparation.BoundaryWork.log_slope
+#print "BODY SpechtRankSeparation.BoundaryWork.log_slope"
+#print SpechtRankSeparation.BoundaryWork.log_slope
+#print axioms SpechtRankSeparation.BoundaryWork.log_slope
+#print "CHECK SpechtRankSeparation.BoundaryWork.entropy_gap"
+#check @SpechtRankSeparation.BoundaryWork.entropy_gap
+#print "BODY SpechtRankSeparation.BoundaryWork.entropy_gap"
+#print SpechtRankSeparation.BoundaryWork.entropy_gap
+#print axioms SpechtRankSeparation.BoundaryWork.entropy_gap
+#print "CHECK SpechtRankSeparation.BoundaryWork.component_sq"
+#check @SpechtRankSeparation.BoundaryWork.component_sq
+#print "BODY SpechtRankSeparation.BoundaryWork.component_sq"
+#print SpechtRankSeparation.BoundaryWork.component_sq
+#print axioms SpechtRankSeparation.BoundaryWork.component_sq
+#print "CHECK SpechtRankSeparation.BoundaryWork.dSeed"
+#check @SpechtRankSeparation.BoundaryWork.dSeed
+#print "BODY SpechtRankSeparation.BoundaryWork.dSeed"
+#print SpechtRankSeparation.BoundaryWork.dSeed
+#print axioms SpechtRankSeparation.BoundaryWork.dSeed
+#print "CHECK SpechtRankSeparation.BoundaryWork.dSeed_support"
+#check @SpechtRankSeparation.BoundaryWork.dSeed_support
+#print "BODY SpechtRankSeparation.BoundaryWork.dSeed_support"
+#print SpechtRankSeparation.BoundaryWork.dSeed_support
+#print axioms SpechtRankSeparation.BoundaryWork.dSeed_support
+#print "CHECK SpechtRankSeparation.BoundaryWork.dSeed_down"
+#check @SpechtRankSeparation.BoundaryWork.dSeed_down
+#print "BODY SpechtRankSeparation.BoundaryWork.dSeed_down"
+#print SpechtRankSeparation.BoundaryWork.dSeed_down
+#print axioms SpechtRankSeparation.BoundaryWork.dSeed_down
+#print "CHECK SpechtRankSeparation.BoundaryWork.dLeg"
+#check @SpechtRankSeparation.BoundaryWork.dLeg
+#print "BODY SpechtRankSeparation.BoundaryWork.dLeg"
+#print SpechtRankSeparation.BoundaryWork.dLeg
+#print axioms SpechtRankSeparation.BoundaryWork.dLeg
+#print "CHECK SpechtRankSeparation.BoundaryWork.d_after_moments"
+#check @SpechtRankSeparation.BoundaryWork.d_after_moments
+#print "BODY SpechtRankSeparation.BoundaryWork.d_after_moments"
+#print SpechtRankSeparation.BoundaryWork.d_after_moments
+#print axioms SpechtRankSeparation.BoundaryWork.d_after_moments
+#print "CHECK SpechtRankSeparation.BoundaryWork.wt_split"
+#check @SpechtRankSeparation.BoundaryWork.wt_split
+#print "BODY SpechtRankSeparation.BoundaryWork.wt_split"
+#print SpechtRankSeparation.BoundaryWork.wt_split
+#print axioms SpechtRankSeparation.BoundaryWork.wt_split
+#print "CHECK SpechtRankSeparation.BoundaryWork.contract_prod"
+#check @SpechtRankSeparation.BoundaryWork.contract_prod
+#print "BODY SpechtRankSeparation.BoundaryWork.contract_prod"
+#print SpechtRankSeparation.BoundaryWork.contract_prod
+#print axioms SpechtRankSeparation.BoundaryWork.contract_prod
+#print "CHECK SpechtRankSeparation.BoundaryWork.contract_small"
+#check @SpechtRankSeparation.BoundaryWork.contract_small
+#print "BODY SpechtRankSeparation.BoundaryWork.contract_small"
+#print SpechtRankSeparation.BoundaryWork.contract_small
+#print axioms SpechtRankSeparation.BoundaryWork.contract_small
+#print "CHECK SpechtRankSeparation.BoundaryWork.dSeed_eval"
+#check @SpechtRankSeparation.BoundaryWork.dSeed_eval
+#print "BODY SpechtRankSeparation.BoundaryWork.dSeed_eval"
+#print SpechtRankSeparation.BoundaryWork.dSeed_eval
+#print axioms SpechtRankSeparation.BoundaryWork.dSeed_eval
+#print "CHECK SpechtRankSeparation.BoundaryWork.vac_eval"
+#check @SpechtRankSeparation.BoundaryWork.vac_eval
+#print "BODY SpechtRankSeparation.BoundaryWork.vac_eval"
+#print SpechtRankSeparation.BoundaryWork.vac_eval
+#print axioms SpechtRankSeparation.BoundaryWork.vac_eval
+#print "CHECK SpechtRankSeparation.BoundaryWork.dLeg_eq"
+#check @SpechtRankSeparation.BoundaryWork.dLeg_eq
+#print "BODY SpechtRankSeparation.BoundaryWork.dLeg_eq"
+#print SpechtRankSeparation.BoundaryWork.dLeg_eq
+#print axioms SpechtRankSeparation.BoundaryWork.dLeg_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.Dmap"
+#check @SpechtRankSeparation.BoundaryWork.Dmap
+#print "BODY SpechtRankSeparation.BoundaryWork.Dmap"
+#print SpechtRankSeparation.BoundaryWork.Dmap
+#print axioms SpechtRankSeparation.BoundaryWork.Dmap
+#print "CHECK SpechtRankSeparation.BoundaryWork.D_eval"
+#check @SpechtRankSeparation.BoundaryWork.D_eval
+#print "BODY SpechtRankSeparation.BoundaryWork.D_eval"
+#print SpechtRankSeparation.BoundaryWork.D_eval
+#print axioms SpechtRankSeparation.BoundaryWork.D_eval
+#print "CHECK SpechtRankSeparation.BoundaryWork.letter_D"
+#check @SpechtRankSeparation.BoundaryWork.letter_D
+#print "BODY SpechtRankSeparation.BoundaryWork.letter_D"
+#print SpechtRankSeparation.BoundaryWork.letter_D
+#print axioms SpechtRankSeparation.BoundaryWork.letter_D
+#print "CHECK SpechtRankSeparation.BoundaryWork.free_count"
+#check @SpechtRankSeparation.BoundaryWork.free_count
+#print "BODY SpechtRankSeparation.BoundaryWork.free_count"
+#print SpechtRankSeparation.BoundaryWork.free_count
+#print axioms SpechtRankSeparation.BoundaryWork.free_count
+#print "CHECK SpechtRankSeparation.BoundaryWork.part_up"
+#check @SpechtRankSeparation.BoundaryWork.part_up
+#print "BODY SpechtRankSeparation.BoundaryWork.part_up"
+#print SpechtRankSeparation.BoundaryWork.part_up
+#print axioms SpechtRankSeparation.BoundaryWork.part_up
+#print "CHECK SpechtRankSeparation.BoundaryWork.raises_aux"
+#check @SpechtRankSeparation.BoundaryWork.raises_aux
+#print "BODY SpechtRankSeparation.BoundaryWork.raises_aux"
+#print SpechtRankSeparation.BoundaryWork.raises_aux
+#print axioms SpechtRankSeparation.BoundaryWork.raises_aux
+#print "CHECK SpechtRankSeparation.BoundaryWork.component_price"
+#check @SpechtRankSeparation.BoundaryWork.component_price
+#print "BODY SpechtRankSeparation.BoundaryWork.component_price"
+#print SpechtRankSeparation.BoundaryWork.component_price
+#print axioms SpechtRankSeparation.BoundaryWork.component_price
+#print "CHECK SpechtRankSeparation.BoundaryWork.Liu"
+#check @SpechtRankSeparation.BoundaryWork.Liu
+#print "BODY SpechtRankSeparation.BoundaryWork.Liu"
+#print SpechtRankSeparation.BoundaryWork.Liu
+#print axioms SpechtRankSeparation.BoundaryWork.Liu
+#print "CHECK SpechtRankSeparation.BoundaryWork.liu_price"
+#check @SpechtRankSeparation.BoundaryWork.liu_price
+#print "BODY SpechtRankSeparation.BoundaryWork.liu_price"
+#print SpechtRankSeparation.BoundaryWork.liu_price
+#print axioms SpechtRankSeparation.BoundaryWork.liu_price
+#print "CHECK SpechtRankSeparation.BoundaryWork.large_component"
+#check @SpechtRankSeparation.BoundaryWork.large_component
+#print "BODY SpechtRankSeparation.BoundaryWork.large_component"
+#print SpechtRankSeparation.BoundaryWork.large_component
+#print axioms SpechtRankSeparation.BoundaryWork.large_component
+#print "CHECK SpechtRankSeparation.BoundaryWork.buffer"
+#check @SpechtRankSeparation.BoundaryWork.buffer
+#print "BODY SpechtRankSeparation.BoundaryWork.buffer"
+#print SpechtRankSeparation.BoundaryWork.buffer
+#print axioms SpechtRankSeparation.BoundaryWork.buffer
+#print "CHECK SpechtRankSeparation.BoundaryWork.buffer_sq"
+#check @SpechtRankSeparation.BoundaryWork.buffer_sq
+#print "BODY SpechtRankSeparation.BoundaryWork.buffer_sq"
+#print SpechtRankSeparation.BoundaryWork.buffer_sq
+#print axioms SpechtRankSeparation.BoundaryWork.buffer_sq
+#print "CHECK SpechtRankSeparation.BoundaryWork.buffer_small"
+#check @SpechtRankSeparation.BoundaryWork.buffer_small
+#print "BODY SpechtRankSeparation.BoundaryWork.buffer_small"
+#print SpechtRankSeparation.BoundaryWork.buffer_small
+#print axioms SpechtRankSeparation.BoundaryWork.buffer_small
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_price"
+#check @SpechtRankSeparation.BoundaryWork.W_price
+#print "BODY SpechtRankSeparation.BoundaryWork.W_price"
+#print SpechtRankSeparation.BoundaryWork.W_price
+#print axioms SpechtRankSeparation.BoundaryWork.W_price
+#print "CHECK SpechtRankSeparation.BoundaryWork.centered"
+#check @SpechtRankSeparation.BoundaryWork.centered
+#print "BODY SpechtRankSeparation.BoundaryWork.centered"
+#print SpechtRankSeparation.BoundaryWork.centered
+#print axioms SpechtRankSeparation.BoundaryWork.centered
+#print "CHECK SpechtRankSeparation.BoundaryWork.atom_zero"
+#check @SpechtRankSeparation.BoundaryWork.atom_zero
+#print "BODY SpechtRankSeparation.BoundaryWork.atom_zero"
+#print SpechtRankSeparation.BoundaryWork.atom_zero
+#print axioms SpechtRankSeparation.BoundaryWork.atom_zero
+#print "CHECK SpechtRankSeparation.BoundaryWork.atom_diff"
+#check @SpechtRankSeparation.BoundaryWork.atom_diff
+#print "BODY SpechtRankSeparation.BoundaryWork.atom_diff"
+#print SpechtRankSeparation.BoundaryWork.atom_diff
+#print axioms SpechtRankSeparation.BoundaryWork.atom_diff
+#print "CHECK SpechtRankSeparation.BoundaryWork.wt_erase"
+#check @SpechtRankSeparation.BoundaryWork.wt_erase
+#print "BODY SpechtRankSeparation.BoundaryWork.wt_erase"
+#print SpechtRankSeparation.BoundaryWork.wt_erase
+#print axioms SpechtRankSeparation.BoundaryWork.wt_erase
+#print "CHECK SpechtRankSeparation.BoundaryWork.center_diff"
+#check @SpechtRankSeparation.BoundaryWork.center_diff
+#print "BODY SpechtRankSeparation.BoundaryWork.center_diff"
+#print SpechtRankSeparation.BoundaryWork.center_diff
+#print axioms SpechtRankSeparation.BoundaryWork.center_diff
+#print "CHECK SpechtRankSeparation.BoundaryWork.adjoint"
+#check @SpechtRankSeparation.BoundaryWork.adjoint
+#print "BODY SpechtRankSeparation.BoundaryWork.adjoint"
+#print SpechtRankSeparation.BoundaryWork.adjoint
+#print axioms SpechtRankSeparation.BoundaryWork.adjoint
+#print "CHECK SpechtRankSeparation.BoundaryWork.erase_zero"
+#check @SpechtRankSeparation.BoundaryWork.erase_zero
+#print "BODY SpechtRankSeparation.BoundaryWork.erase_zero"
+#print SpechtRankSeparation.BoundaryWork.erase_zero
+#print axioms SpechtRankSeparation.BoundaryWork.erase_zero
+#print "CHECK SpechtRankSeparation.BoundaryWork.insert_sum"
+#check @SpechtRankSeparation.BoundaryWork.insert_sum
+#print "BODY SpechtRankSeparation.BoundaryWork.insert_sum"
+#print SpechtRankSeparation.BoundaryWork.insert_sum
+#print axioms SpechtRankSeparation.BoundaryWork.insert_sum
+#print "CHECK SpechtRankSeparation.BoundaryWork.centered_sum"
+#check @SpechtRankSeparation.BoundaryWork.centered_sum
+#print "BODY SpechtRankSeparation.BoundaryWork.centered_sum"
+#print SpechtRankSeparation.BoundaryWork.centered_sum
+#print axioms SpechtRankSeparation.BoundaryWork.centered_sum
+#print "CHECK SpechtRankSeparation.BoundaryWork.centered_term"
+#check @SpechtRankSeparation.BoundaryWork.centered_term
+#print "BODY SpechtRankSeparation.BoundaryWork.centered_term"
+#print SpechtRankSeparation.BoundaryWork.centered_term
+#print axioms SpechtRankSeparation.BoundaryWork.centered_term
+#print "CHECK SpechtRankSeparation.BoundaryWork.K_coeff"
+#check @SpechtRankSeparation.BoundaryWork.K_coeff
+#print "BODY SpechtRankSeparation.BoundaryWork.K_coeff"
+#print SpechtRankSeparation.BoundaryWork.K_coeff
+#print axioms SpechtRankSeparation.BoundaryWork.K_coeff
+#print "CHECK SpechtRankSeparation.BoundaryWork.K_eq"
+#check @SpechtRankSeparation.BoundaryWork.K_eq
+#print "BODY SpechtRankSeparation.BoundaryWork.K_eq"
+#print SpechtRankSeparation.BoundaryWork.K_eq
+#print axioms SpechtRankSeparation.BoundaryWork.K_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.down_iter_smul"
+#check @SpechtRankSeparation.BoundaryWork.down_iter_smul
+#print "BODY SpechtRankSeparation.BoundaryWork.down_iter_smul"
+#print SpechtRankSeparation.BoundaryWork.down_iter_smul
+#print axioms SpechtRankSeparation.BoundaryWork.down_iter_smul
+#print "CHECK SpechtRankSeparation.BoundaryWork.down_after_raise"
+#check @SpechtRankSeparation.BoundaryWork.down_after_raise
+#print "BODY SpechtRankSeparation.BoundaryWork.down_after_raise"
+#print SpechtRankSeparation.BoundaryWork.down_after_raise
+#print axioms SpechtRankSeparation.BoundaryWork.down_after_raise
+#print "CHECK SpechtRankSeparation.BoundaryWork.liftLeg"
+#check @SpechtRankSeparation.BoundaryWork.liftLeg
+#print "BODY SpechtRankSeparation.BoundaryWork.liftLeg"
+#print SpechtRankSeparation.BoundaryWork.liftLeg
+#print axioms SpechtRankSeparation.BoundaryWork.liftLeg
+#print "CHECK SpechtRankSeparation.BoundaryWork.lift_base"
+#check @SpechtRankSeparation.BoundaryWork.lift_base
+#print "BODY SpechtRankSeparation.BoundaryWork.lift_base"
+#print SpechtRankSeparation.BoundaryWork.lift_base
+#print axioms SpechtRankSeparation.BoundaryWork.lift_base
+#print "CHECK SpechtRankSeparation.BoundaryWork.lift_le"
+#check @SpechtRankSeparation.BoundaryWork.lift_le
+#print "BODY SpechtRankSeparation.BoundaryWork.lift_le"
+#print SpechtRankSeparation.BoundaryWork.lift_le
+#print axioms SpechtRankSeparation.BoundaryWork.lift_le
+#print "CHECK SpechtRankSeparation.BoundaryWork.fall"
+#check @SpechtRankSeparation.BoundaryWork.fall
+#print "BODY SpechtRankSeparation.BoundaryWork.fall"
+#print SpechtRankSeparation.BoundaryWork.fall
+#print axioms SpechtRankSeparation.BoundaryWork.fall
+#print "CHECK SpechtRankSeparation.BoundaryWork.fall_eq"
+#check @SpechtRankSeparation.BoundaryWork.fall_eq
+#print "BODY SpechtRankSeparation.BoundaryWork.fall_eq"
+#print SpechtRankSeparation.BoundaryWork.fall_eq
+#print axioms SpechtRankSeparation.BoundaryWork.fall_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.fall_ne"
+#check @SpechtRankSeparation.BoundaryWork.fall_ne
+#print "BODY SpechtRankSeparation.BoundaryWork.fall_ne"
+#print SpechtRankSeparation.BoundaryWork.fall_ne
+#print axioms SpechtRankSeparation.BoundaryWork.fall_ne
+#print "CHECK SpechtRankSeparation.BoundaryWork.liftCoeff"
+#check @SpechtRankSeparation.BoundaryWork.liftCoeff
+#print "BODY SpechtRankSeparation.BoundaryWork.liftCoeff"
+#print SpechtRankSeparation.BoundaryWork.liftCoeff
+#print axioms SpechtRankSeparation.BoundaryWork.liftCoeff
+#print "CHECK SpechtRankSeparation.BoundaryWork.liftCoeff_zero"
+#check @SpechtRankSeparation.BoundaryWork.liftCoeff_zero
+#print "BODY SpechtRankSeparation.BoundaryWork.liftCoeff_zero"
+#print SpechtRankSeparation.BoundaryWork.liftCoeff_zero
+#print axioms SpechtRankSeparation.BoundaryWork.liftCoeff_zero
+#print "CHECK SpechtRankSeparation.BoundaryWork.liftCoeff_step"
+#check @SpechtRankSeparation.BoundaryWork.liftCoeff_step
+#print "BODY SpechtRankSeparation.BoundaryWork.liftCoeff_step"
+#print SpechtRankSeparation.BoundaryWork.liftCoeff_step
+#print axioms SpechtRankSeparation.BoundaryWork.liftCoeff_step
+#print "CHECK SpechtRankSeparation.BoundaryWork.lift_formula"
+#check @SpechtRankSeparation.BoundaryWork.lift_formula
+#print "BODY SpechtRankSeparation.BoundaryWork.lift_formula"
+#print SpechtRankSeparation.BoundaryWork.lift_formula
+#print axioms SpechtRankSeparation.BoundaryWork.lift_formula
+#print "CHECK SpechtRankSeparation.BoundaryWork.triple"
+#check @SpechtRankSeparation.BoundaryWork.triple
+#print "BODY SpechtRankSeparation.BoundaryWork.triple"
+#print SpechtRankSeparation.BoundaryWork.triple
+#print axioms SpechtRankSeparation.BoundaryWork.triple
+#print "CHECK SpechtRankSeparation.BoundaryWork.firstM"
+#check @SpechtRankSeparation.BoundaryWork.firstM
+#print "BODY SpechtRankSeparation.BoundaryWork.firstM"
+#print SpechtRankSeparation.BoundaryWork.firstM
+#print axioms SpechtRankSeparation.BoundaryWork.firstM
+#print "CHECK SpechtRankSeparation.BoundaryWork.receiver"
+#check @SpechtRankSeparation.BoundaryWork.receiver
+#print "BODY SpechtRankSeparation.BoundaryWork.receiver"
+#print SpechtRankSeparation.BoundaryWork.receiver
+#print axioms SpechtRankSeparation.BoundaryWork.receiver
+#print "CHECK SpechtRankSeparation.BoundaryWork.new_triple"
+#check @SpechtRankSeparation.BoundaryWork.new_triple
+#print "BODY SpechtRankSeparation.BoundaryWork.new_triple"
+#print SpechtRankSeparation.BoundaryWork.new_triple
+#print axioms SpechtRankSeparation.BoundaryWork.new_triple
+#print "CHECK SpechtRankSeparation.BoundaryWork.M_coefficient"
+#check @SpechtRankSeparation.BoundaryWork.M_coefficient
+#print "BODY SpechtRankSeparation.BoundaryWork.M_coefficient"
+#print SpechtRankSeparation.BoundaryWork.M_coefficient
+#print axioms SpechtRankSeparation.BoundaryWork.M_coefficient
+#print "CHECK SpechtRankSeparation.BoundaryWork.letter_M"
+#check @SpechtRankSeparation.BoundaryWork.letter_M
+#print "BODY SpechtRankSeparation.BoundaryWork.letter_M"
+#print SpechtRankSeparation.BoundaryWork.letter_M
+#print axioms SpechtRankSeparation.BoundaryWork.letter_M
+#print "CHECK SpechtRankSeparation.BoundaryWork.Sets"
+#check @SpechtRankSeparation.BoundaryWork.Sets
+#print "BODY SpechtRankSeparation.BoundaryWork.Sets"
+#print SpechtRankSeparation.BoundaryWork.Sets
+#print axioms SpechtRankSeparation.BoundaryWork.Sets
+#print "CHECK SpechtRankSeparation.BoundaryWork.atom"
+#check @SpechtRankSeparation.BoundaryWork.atom
+#print "BODY SpechtRankSeparation.BoundaryWork.atom"
+#print SpechtRankSeparation.BoundaryWork.atom
+#print axioms SpechtRankSeparation.BoundaryWork.atom
+#print "CHECK SpechtRankSeparation.BoundaryWork.wt"
+#check @SpechtRankSeparation.BoundaryWork.wt
+#print "BODY SpechtRankSeparation.BoundaryWork.wt"
+#print SpechtRankSeparation.BoundaryWork.wt
+#print axioms SpechtRankSeparation.BoundaryWork.wt
+#print "CHECK SpechtRankSeparation.BoundaryWork.contract"
+#check @SpechtRankSeparation.BoundaryWork.contract
+#print "BODY SpechtRankSeparation.BoundaryWork.contract"
+#print SpechtRankSeparation.BoundaryWork.contract
+#print axioms SpechtRankSeparation.BoundaryWork.contract
+#print "CHECK SpechtRankSeparation.BoundaryWork.atom_support"
+#check @SpechtRankSeparation.BoundaryWork.atom_support
+#print "BODY SpechtRankSeparation.BoundaryWork.atom_support"
+#print SpechtRankSeparation.BoundaryWork.atom_support
+#print axioms SpechtRankSeparation.BoundaryWork.atom_support
+#print "CHECK SpechtRankSeparation.BoundaryWork.wt_good"
+#check @SpechtRankSeparation.BoundaryWork.wt_good
+#print "BODY SpechtRankSeparation.BoundaryWork.wt_good"
+#print SpechtRankSeparation.BoundaryWork.wt_good
+#print axioms SpechtRankSeparation.BoundaryWork.wt_good
+#print "CHECK SpechtRankSeparation.BoundaryWork.contract_eq"
+#check @SpechtRankSeparation.BoundaryWork.contract_eq
+#print "BODY SpechtRankSeparation.BoundaryWork.contract_eq"
+#print SpechtRankSeparation.BoundaryWork.contract_eq
+#print axioms SpechtRankSeparation.BoundaryWork.contract_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.contract_series"
+#check @SpechtRankSeparation.BoundaryWork.contract_series
+#print "BODY SpechtRankSeparation.BoundaryWork.contract_series"
+#print SpechtRankSeparation.BoundaryWork.contract_series
+#print axioms SpechtRankSeparation.BoundaryWork.contract_series
+#print "CHECK SpechtRankSeparation.BoundaryWork.partial_tail"
+#check @SpechtRankSeparation.BoundaryWork.partial_tail
+#print "BODY SpechtRankSeparation.BoundaryWork.partial_tail"
+#print SpechtRankSeparation.BoundaryWork.partial_tail
+#print axioms SpechtRankSeparation.BoundaryWork.partial_tail
+#print "CHECK SpechtRankSeparation.BoundaryWork.Layer"
+#check @SpechtRankSeparation.BoundaryWork.Layer
+#print "BODY SpechtRankSeparation.BoundaryWork.Layer"
+#print SpechtRankSeparation.BoundaryWork.Layer
+#print axioms SpechtRankSeparation.BoundaryWork.Layer
+#print "CHECK SpechtRankSeparation.BoundaryWork.separate"
+#check @SpechtRankSeparation.BoundaryWork.separate
+#print "BODY SpechtRankSeparation.BoundaryWork.separate"
+#print SpechtRankSeparation.BoundaryWork.separate
+#print axioms SpechtRankSeparation.BoundaryWork.separate
+#print "CHECK SpechtRankSeparation.BoundaryWork.part"
+#check @SpechtRankSeparation.BoundaryWork.part
+#print "BODY SpechtRankSeparation.BoundaryWork.part"
+#print SpechtRankSeparation.BoundaryWork.part
+#print axioms SpechtRankSeparation.BoundaryWork.part
+#print "CHECK SpechtRankSeparation.BoundaryWork.B"
+#check @SpechtRankSeparation.BoundaryWork.B
+#print "BODY SpechtRankSeparation.BoundaryWork.B"
+#print SpechtRankSeparation.BoundaryWork.B
+#print axioms SpechtRankSeparation.BoundaryWork.B
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q"
+#check @SpechtRankSeparation.BoundaryWork.Q
+#print "BODY SpechtRankSeparation.BoundaryWork.Q"
+#print SpechtRankSeparation.BoundaryWork.Q
+#print axioms SpechtRankSeparation.BoundaryWork.Q
+#print "CHECK SpechtRankSeparation.BoundaryWork.W"
+#check @SpechtRankSeparation.BoundaryWork.W
+#print "BODY SpechtRankSeparation.BoundaryWork.W"
+#print SpechtRankSeparation.BoundaryWork.W
+#print axioms SpechtRankSeparation.BoundaryWork.W
+#print "CHECK SpechtRankSeparation.BoundaryWork.layer_hom"
+#check @SpechtRankSeparation.BoundaryWork.layer_hom
+#print "BODY SpechtRankSeparation.BoundaryWork.layer_hom"
+#print SpechtRankSeparation.BoundaryWork.layer_hom
+#print axioms SpechtRankSeparation.BoundaryWork.layer_hom
+#print "CHECK SpechtRankSeparation.BoundaryWork.sep_size"
+#check @SpechtRankSeparation.BoundaryWork.sep_size
+#print "BODY SpechtRankSeparation.BoundaryWork.sep_size"
+#print SpechtRankSeparation.BoundaryWork.sep_size
+#print axioms SpechtRankSeparation.BoundaryWork.sep_size
+#print "CHECK SpechtRankSeparation.BoundaryWork.sep_le"
+#check @SpechtRankSeparation.BoundaryWork.sep_le
+#print "BODY SpechtRankSeparation.BoundaryWork.sep_le"
+#print SpechtRankSeparation.BoundaryWork.sep_le
+#print axioms SpechtRankSeparation.BoundaryWork.sep_le
+#print "CHECK SpechtRankSeparation.BoundaryWork.part_cycle"
+#check @SpechtRankSeparation.BoundaryWork.part_cycle
+#print "BODY SpechtRankSeparation.BoundaryWork.part_cycle"
+#print SpechtRankSeparation.BoundaryWork.part_cycle
+#print axioms SpechtRankSeparation.BoundaryWork.part_cycle
+#print "CHECK SpechtRankSeparation.BoundaryWork.layerSum"
+#check @SpechtRankSeparation.BoundaryWork.layerSum
+#print "BODY SpechtRankSeparation.BoundaryWork.layerSum"
+#print SpechtRankSeparation.BoundaryWork.layerSum
+#print axioms SpechtRankSeparation.BoundaryWork.layerSum
+#print "CHECK SpechtRankSeparation.BoundaryWork.orbitSum"
+#check @SpechtRankSeparation.BoundaryWork.orbitSum
+#print "BODY SpechtRankSeparation.BoundaryWork.orbitSum"
+#print SpechtRankSeparation.BoundaryWork.orbitSum
+#print axioms SpechtRankSeparation.BoundaryWork.orbitSum
+#print "CHECK SpechtRankSeparation.BoundaryWork.kernelQ"
+#check @SpechtRankSeparation.BoundaryWork.kernelQ
+#print "BODY SpechtRankSeparation.BoundaryWork.kernelQ"
+#print SpechtRankSeparation.BoundaryWork.kernelQ
+#print axioms SpechtRankSeparation.BoundaryWork.kernelQ
+#print "CHECK SpechtRankSeparation.BoundaryWork.layers"
+#check @SpechtRankSeparation.BoundaryWork.layers
+#print "BODY SpechtRankSeparation.BoundaryWork.layers"
+#print SpechtRankSeparation.BoundaryWork.layers
+#print axioms SpechtRankSeparation.BoundaryWork.layers
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_identity"
+#check @SpechtRankSeparation.BoundaryWork.Q_identity
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_identity"
+#print SpechtRankSeparation.BoundaryWork.Q_identity
+#print axioms SpechtRankSeparation.BoundaryWork.Q_identity
+#print "CHECK SpechtRankSeparation.BoundaryWork.Low"
+#check @SpechtRankSeparation.BoundaryWork.Low
+#print "BODY SpechtRankSeparation.BoundaryWork.Low"
+#print SpechtRankSeparation.BoundaryWork.Low
+#print axioms SpechtRankSeparation.BoundaryWork.Low
+#print "CHECK SpechtRankSeparation.BoundaryWork.low_card"
+#check @SpechtRankSeparation.BoundaryWork.low_card
+#print "BODY SpechtRankSeparation.BoundaryWork.low_card"
+#print SpechtRankSeparation.BoundaryWork.low_card
+#print axioms SpechtRankSeparation.BoundaryWork.low_card
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_decompose"
+#check @SpechtRankSeparation.BoundaryWork.Q_decompose
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_decompose"
+#print SpechtRankSeparation.BoundaryWork.Q_decompose
+#print axioms SpechtRankSeparation.BoundaryWork.Q_decompose
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_price"
+#check @SpechtRankSeparation.BoundaryWork.Q_price
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_price"
+#print SpechtRankSeparation.BoundaryWork.Q_price
+#print axioms SpechtRankSeparation.BoundaryWork.Q_price
+#print "CHECK SpechtRankSeparation.BoundaryWork.Q_deficit"
+#check @SpechtRankSeparation.BoundaryWork.Q_deficit
+#print "BODY SpechtRankSeparation.BoundaryWork.Q_deficit"
+#print SpechtRankSeparation.BoundaryWork.Q_deficit
+#print axioms SpechtRankSeparation.BoundaryWork.Q_deficit
+#print "CHECK SpechtRankSeparation.BoundaryWork.H"
+#check @SpechtRankSeparation.BoundaryWork.H
+#print "BODY SpechtRankSeparation.BoundaryWork.H"
+#print SpechtRankSeparation.BoundaryWork.H
+#print axioms SpechtRankSeparation.BoundaryWork.H
+#print "CHECK SpechtRankSeparation.BoundaryWork.words"
+#check @SpechtRankSeparation.BoundaryWork.words
+#print "BODY SpechtRankSeparation.BoundaryWork.words"
+#print SpechtRankSeparation.BoundaryWork.words
+#print axioms SpechtRankSeparation.BoundaryWork.words
+#print "CHECK SpechtRankSeparation.BoundaryWork.readout"
+#check @SpechtRankSeparation.BoundaryWork.readout
+#print "BODY SpechtRankSeparation.BoundaryWork.readout"
+#print SpechtRankSeparation.BoundaryWork.readout
+#print axioms SpechtRankSeparation.BoundaryWork.readout
+#print "CHECK SpechtRankSeparation.BoundaryWork.readout_monomial"
+#check @SpechtRankSeparation.BoundaryWork.readout_monomial
+#print "BODY SpechtRankSeparation.BoundaryWork.readout_monomial"
+#print SpechtRankSeparation.BoundaryWork.readout_monomial
+#print axioms SpechtRankSeparation.BoundaryWork.readout_monomial
+#print "CHECK SpechtRankSeparation.BoundaryWork.series_apply"
+#check @SpechtRankSeparation.BoundaryWork.series_apply
+#print "BODY SpechtRankSeparation.BoundaryWork.series_apply"
+#print SpechtRankSeparation.BoundaryWork.series_apply
+#print axioms SpechtRankSeparation.BoundaryWork.series_apply
+#print "CHECK SpechtRankSeparation.BoundaryWork.readout_T"
+#check @SpechtRankSeparation.BoundaryWork.readout_T
+#print "BODY SpechtRankSeparation.BoundaryWork.readout_T"
+#print SpechtRankSeparation.BoundaryWork.readout_T
+#print axioms SpechtRankSeparation.BoundaryWork.readout_T
+#print "CHECK SpechtRankSeparation.BoundaryWork.firstWith"
+#check @SpechtRankSeparation.BoundaryWork.firstWith
+#print "BODY SpechtRankSeparation.BoundaryWork.firstWith"
+#print SpechtRankSeparation.BoundaryWork.firstWith
+#print axioms SpechtRankSeparation.BoundaryWork.firstWith
+#print "CHECK SpechtRankSeparation.BoundaryWork.match_low"
+#check @SpechtRankSeparation.BoundaryWork.match_low
+#print "BODY SpechtRankSeparation.BoundaryWork.match_low"
+#print SpechtRankSeparation.BoundaryWork.match_low
+#print axioms SpechtRankSeparation.BoundaryWork.match_low
+#print "CHECK SpechtRankSeparation.BoundaryWork.diff"
+#check @SpechtRankSeparation.BoundaryWork.diff
+#print "BODY SpechtRankSeparation.BoundaryWork.diff"
+#print SpechtRankSeparation.BoundaryWork.diff
+#print axioms SpechtRankSeparation.BoundaryWork.diff
+#print "CHECK SpechtRankSeparation.BoundaryWork.tail_decomposition"
+#check @SpechtRankSeparation.BoundaryWork.tail_decomposition
+#print "BODY SpechtRankSeparation.BoundaryWork.tail_decomposition"
+#print SpechtRankSeparation.BoundaryWork.tail_decomposition
+#print axioms SpechtRankSeparation.BoundaryWork.tail_decomposition
+#print "CHECK SpechtRankSeparation.BoundaryWork.diff_price"
+#check @SpechtRankSeparation.BoundaryWork.diff_price
+#print "BODY SpechtRankSeparation.BoundaryWork.diff_price"
+#print SpechtRankSeparation.BoundaryWork.diff_price
+#print axioms SpechtRankSeparation.BoundaryWork.diff_price
+#print "CHECK SpechtRankSeparation.BoundaryWork.triples"
+#check @SpechtRankSeparation.BoundaryWork.triples
+#print "BODY SpechtRankSeparation.BoundaryWork.triples"
+#print SpechtRankSeparation.BoundaryWork.triples
+#print axioms SpechtRankSeparation.BoundaryWork.triples
+#print "CHECK SpechtRankSeparation.BoundaryWork.split_three"
+#check @SpechtRankSeparation.BoundaryWork.split_three
+#print "BODY SpechtRankSeparation.BoundaryWork.split_three"
+#print SpechtRankSeparation.BoundaryWork.split_three
+#print axioms SpechtRankSeparation.BoundaryWork.split_three
+#print "CHECK SpechtRankSeparation.BoundaryWork.sep_split"
+#check @SpechtRankSeparation.BoundaryWork.sep_split
+#print "BODY SpechtRankSeparation.BoundaryWork.sep_split"
+#print SpechtRankSeparation.BoundaryWork.sep_split
+#print axioms SpechtRankSeparation.BoundaryWork.sep_split
+#print "CHECK SpechtRankSeparation.BoundaryWork.disjTerm"
+#check @SpechtRankSeparation.BoundaryWork.disjTerm
+#print "BODY SpechtRankSeparation.BoundaryWork.disjTerm"
+#print SpechtRankSeparation.BoundaryWork.disjTerm
+#print axioms SpechtRankSeparation.BoundaryWork.disjTerm
+#print "CHECK SpechtRankSeparation.BoundaryWork.part_prod"
+#check @SpechtRankSeparation.BoundaryWork.part_prod
+#print "BODY SpechtRankSeparation.BoundaryWork.part_prod"
+#print SpechtRankSeparation.BoundaryWork.part_prod
+#print axioms SpechtRankSeparation.BoundaryWork.part_prod
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_eval"
+#check @SpechtRankSeparation.BoundaryWork.W_eval
+#print "BODY SpechtRankSeparation.BoundaryWork.W_eval"
+#print SpechtRankSeparation.BoundaryWork.W_eval
+#print axioms SpechtRankSeparation.BoundaryWork.W_eval
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_unit"
+#check @SpechtRankSeparation.BoundaryWork.W_unit
+#print "BODY SpechtRankSeparation.BoundaryWork.W_unit"
+#print SpechtRankSeparation.BoundaryWork.W_unit
+#print axioms SpechtRankSeparation.BoundaryWork.W_unit
+#print "CHECK SpechtRankSeparation.BoundaryWork.bridge"
+#check @SpechtRankSeparation.BoundaryWork.bridge
+#print "BODY SpechtRankSeparation.BoundaryWork.bridge"
+#print SpechtRankSeparation.BoundaryWork.bridge
+#print axioms SpechtRankSeparation.BoundaryWork.bridge
+#print "CHECK SpechtRankSeparation.BoundaryWork.liftPair"
+#check @SpechtRankSeparation.BoundaryWork.liftPair
+#print "BODY SpechtRankSeparation.BoundaryWork.liftPair"
+#print SpechtRankSeparation.BoundaryWork.liftPair
+#print axioms SpechtRankSeparation.BoundaryWork.liftPair
+#print "CHECK SpechtRankSeparation.BoundaryWork.restore"
+#check @SpechtRankSeparation.BoundaryWork.restore
+#print "BODY SpechtRankSeparation.BoundaryWork.restore"
+#print SpechtRankSeparation.BoundaryWork.restore
+#print axioms SpechtRankSeparation.BoundaryWork.restore
+#print "CHECK SpechtRankSeparation.BoundaryWork.stable_restriction"
+#check @SpechtRankSeparation.BoundaryWork.stable_restriction
+#print "BODY SpechtRankSeparation.BoundaryWork.stable_restriction"
+#print SpechtRankSeparation.BoundaryWork.stable_restriction
+#print axioms SpechtRankSeparation.BoundaryWork.stable_restriction
+#print "CHECK SpechtRankSeparation.BoundaryWork.of_even"
+#check @SpechtRankSeparation.BoundaryWork.of_even
+#print "BODY SpechtRankSeparation.BoundaryWork.of_even"
+#print SpechtRankSeparation.BoundaryWork.of_even
+#print axioms SpechtRankSeparation.BoundaryWork.of_even
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_signed"
+#check @SpechtRankSeparation.BoundaryWork.W_signed
+#print "BODY SpechtRankSeparation.BoundaryWork.W_signed"
+#print SpechtRankSeparation.BoundaryWork.W_signed
+#print axioms SpechtRankSeparation.BoundaryWork.W_signed
+#print "CHECK SpechtRankSeparation.BoundaryWork.W_series"
+#check @SpechtRankSeparation.BoundaryWork.W_series
+#print "BODY SpechtRankSeparation.BoundaryWork.W_series"
+#print SpechtRankSeparation.BoundaryWork.W_series
+#print axioms SpechtRankSeparation.BoundaryWork.W_series
+#print "CHECK SpechtRankSeparation.BoundaryWork.partial_entropy"
+#check @SpechtRankSeparation.BoundaryWork.partial_entropy
+#print "BODY SpechtRankSeparation.BoundaryWork.partial_entropy"
+#print SpechtRankSeparation.BoundaryWork.partial_entropy
+#print axioms SpechtRankSeparation.BoundaryWork.partial_entropy
+#print "CHECK SpechtRankSeparation.BoundaryWork.nonzero_entry"
+#check @SpechtRankSeparation.BoundaryWork.nonzero_entry
+#print "BODY SpechtRankSeparation.BoundaryWork.nonzero_entry"
+#print SpechtRankSeparation.BoundaryWork.nonzero_entry
+#print axioms SpechtRankSeparation.BoundaryWork.nonzero_entry
+#print "CHECK SpechtRankSeparation.BoundaryWork.even_transfer"
+#check @SpechtRankSeparation.BoundaryWork.even_transfer
+#print "BODY SpechtRankSeparation.BoundaryWork.even_transfer"
+#print SpechtRankSeparation.BoundaryWork.even_transfer
+#print axioms SpechtRankSeparation.BoundaryWork.even_transfer
+#print "CHECK SpechtRankSeparation.BoundaryWork.stable_transfer"
+#check @SpechtRankSeparation.BoundaryWork.stable_transfer
+#print "BODY SpechtRankSeparation.BoundaryWork.stable_transfer"
+#print SpechtRankSeparation.BoundaryWork.stable_transfer
+#print axioms SpechtRankSeparation.BoundaryWork.stable_transfer
+#print "CHECK SpechtRankSeparation.BoundaryWork.lower"
+#check @SpechtRankSeparation.BoundaryWork.lower
+#print "BODY SpechtRankSeparation.BoundaryWork.lower"
+#print SpechtRankSeparation.BoundaryWork.lower
+#print axioms SpechtRankSeparation.BoundaryWork.lower
+#print "CHECK SpechtRankSeparation.BoundaryWork.val3"
+#check @SpechtRankSeparation.BoundaryWork.val3
+#print "BODY SpechtRankSeparation.BoundaryWork.val3"
+#print SpechtRankSeparation.BoundaryWork.val3
+#print axioms SpechtRankSeparation.BoundaryWork.val3
+#print "CHECK SpechtRankSeparation.BoundaryWork.weights"
+#check @SpechtRankSeparation.BoundaryWork.weights
+#print "BODY SpechtRankSeparation.BoundaryWork.weights"
+#print SpechtRankSeparation.BoundaryWork.weights
+#print axioms SpechtRankSeparation.BoundaryWork.weights
+#print "CHECK SpechtRankSeparation.BoundaryWork.mon"
+#check @SpechtRankSeparation.BoundaryWork.mon
+#print "BODY SpechtRankSeparation.BoundaryWork.mon"
+#print SpechtRankSeparation.BoundaryWork.mon
+#print axioms SpechtRankSeparation.BoundaryWork.mon
+#print "CHECK SpechtRankSeparation.BoundaryWork.deg"
+#check @SpechtRankSeparation.BoundaryWork.deg
+#print "BODY SpechtRankSeparation.BoundaryWork.deg"
+#print SpechtRankSeparation.BoundaryWork.deg
+#print axioms SpechtRankSeparation.BoundaryWork.deg
+#print "CHECK SpechtRankSeparation.BoundaryWork.counts"
+#check @SpechtRankSeparation.BoundaryWork.counts
+#print "BODY SpechtRankSeparation.BoundaryWork.counts"
+#print SpechtRankSeparation.BoundaryWork.counts
+#print axioms SpechtRankSeparation.BoundaryWork.counts
+#print "CHECK SpechtRankSeparation.BoundaryWork.E"
+#check @SpechtRankSeparation.BoundaryWork.E
+#print "BODY SpechtRankSeparation.BoundaryWork.E"
+#print SpechtRankSeparation.BoundaryWork.E
+#print axioms SpechtRankSeparation.BoundaryWork.E
+#print "CHECK SpechtRankSeparation.BoundaryWork.poly"
+#check @SpechtRankSeparation.BoundaryWork.poly
+#print "BODY SpechtRankSeparation.BoundaryWork.poly"
+#print SpechtRankSeparation.BoundaryWork.poly
+#print axioms SpechtRankSeparation.BoundaryWork.poly
+#print "CHECK SpechtRankSeparation.BoundaryWork.weight_poly"
+#check @SpechtRankSeparation.BoundaryWork.weight_poly
+#print "BODY SpechtRankSeparation.BoundaryWork.weight_poly"
+#print SpechtRankSeparation.BoundaryWork.weight_poly
+#print axioms SpechtRankSeparation.BoundaryWork.weight_poly
+#print "CHECK SpechtRankSeparation.BoundaryWork.union_poly"
+#check @SpechtRankSeparation.BoundaryWork.union_poly
+#print "BODY SpechtRankSeparation.BoundaryWork.union_poly"
+#print SpechtRankSeparation.BoundaryWork.union_poly
+#print axioms SpechtRankSeparation.BoundaryWork.union_poly
+#print "CHECK SpechtRankSeparation.BoundaryWork.gen"
+#check @SpechtRankSeparation.BoundaryWork.gen
+#print "BODY SpechtRankSeparation.BoundaryWork.gen"
+#print SpechtRankSeparation.BoundaryWork.gen
+#print axioms SpechtRankSeparation.BoundaryWork.gen
+#print "CHECK SpechtRankSeparation.BoundaryWork.supersets"
+#check @SpechtRankSeparation.BoundaryWork.supersets
+#print "BODY SpechtRankSeparation.BoundaryWork.supersets"
+#print SpechtRankSeparation.BoundaryWork.supersets
+#print axioms SpechtRankSeparation.BoundaryWork.supersets
+#print "CHECK SpechtRankSeparation.BoundaryWork.ell_all"
+#check @SpechtRankSeparation.BoundaryWork.ell_all
+#print "BODY SpechtRankSeparation.BoundaryWork.ell_all"
+#print SpechtRankSeparation.BoundaryWork.ell_all
+#print axioms SpechtRankSeparation.BoundaryWork.ell_all
+#print "CHECK SpechtRankSeparation.BoundaryWork.unionPoly"
+#check @SpechtRankSeparation.BoundaryWork.unionPoly
+#print "BODY SpechtRankSeparation.BoundaryWork.unionPoly"
+#print SpechtRankSeparation.BoundaryWork.unionPoly
+#print axioms SpechtRankSeparation.BoundaryWork.unionPoly
+#print "CHECK SpechtRankSeparation.BoundaryWork.union_eq"
+#check @SpechtRankSeparation.BoundaryWork.union_eq
+#print "BODY SpechtRankSeparation.BoundaryWork.union_eq"
+#print SpechtRankSeparation.BoundaryWork.union_eq
+#print axioms SpechtRankSeparation.BoundaryWork.union_eq
+#print "CHECK SpechtRankSeparation.BoundaryWork.union_eval"
+#check @SpechtRankSeparation.BoundaryWork.union_eval
+#print "BODY SpechtRankSeparation.BoundaryWork.union_eval"
+#print SpechtRankSeparation.BoundaryWork.union_eval
+#print axioms SpechtRankSeparation.BoundaryWork.union_eval
+#print "CHECK SpechtRankSeparation.BoundaryWork.monomial"
+#check @SpechtRankSeparation.BoundaryWork.monomial
+#print "BODY SpechtRankSeparation.BoundaryWork.monomial"
+#print SpechtRankSeparation.BoundaryWork.monomial
+#print axioms SpechtRankSeparation.BoundaryWork.monomial
+#print "CHECK SpechtRankSeparation.BoundaryWork.recover"
+#check @SpechtRankSeparation.BoundaryWork.recover
+#print "BODY SpechtRankSeparation.BoundaryWork.recover"
+#print SpechtRankSeparation.BoundaryWork.recover
+#print axioms SpechtRankSeparation.BoundaryWork.recover
 #print "CHECK SpechtRankSeparation.RatioBounds"
 #check @SpechtRankSeparation.RatioBounds
 #print "BODY SpechtRankSeparation.RatioBounds"
@@ -2026,6 +2861,21 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Effective.Allocation"
 #print SpechtRankSeparation.Effective.Allocation
 #print axioms SpechtRankSeparation.Effective.Allocation
+#print "CHECK SpechtRankSeparation.Effective.paperR"
+#check @SpechtRankSeparation.Effective.paperR
+#print "BODY SpechtRankSeparation.Effective.paperR"
+#print SpechtRankSeparation.Effective.paperR
+#print axioms SpechtRankSeparation.Effective.paperR
+#print "CHECK SpechtRankSeparation.Effective.paperL"
+#check @SpechtRankSeparation.Effective.paperL
+#print "BODY SpechtRankSeparation.Effective.paperL"
+#print SpechtRankSeparation.Effective.paperL
+#print axioms SpechtRankSeparation.Effective.paperL
+#print "CHECK SpechtRankSeparation.Effective.choose_exact"
+#check @SpechtRankSeparation.Effective.choose_exact
+#print "BODY SpechtRankSeparation.Effective.choose_exact"
+#print SpechtRankSeparation.Effective.choose_exact
+#print axioms SpechtRankSeparation.Effective.choose_exact
 #print "CHECK SpechtRankSeparation.Effective.choose"
 #check @SpechtRankSeparation.Effective.choose
 #print "BODY SpechtRankSeparation.Effective.choose"
@@ -2166,6 +3016,116 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Effective.right3"
 #print SpechtRankSeparation.Effective.right3
 #print axioms SpechtRankSeparation.Effective.right3
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.epsilon"
+#check @SpechtRankSeparation.Strong.PaperMargins.epsilon
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.epsilon"
+#print SpechtRankSeparation.Strong.PaperMargins.epsilon
+#print axioms SpechtRankSeparation.Strong.PaperMargins.epsilon
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.blockGap"
+#check @SpechtRankSeparation.Strong.PaperMargins.blockGap
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.blockGap"
+#print SpechtRankSeparation.Strong.PaperMargins.blockGap
+#print axioms SpechtRankSeparation.Strong.PaperMargins.blockGap
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.pairGap"
+#check @SpechtRankSeparation.Strong.PaperMargins.pairGap
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.pairGap"
+#print SpechtRankSeparation.Strong.PaperMargins.pairGap
+#print axioms SpechtRankSeparation.Strong.PaperMargins.pairGap
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.pair"
+#check @SpechtRankSeparation.Strong.PaperMargins.pair
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.pair"
+#print SpechtRankSeparation.Strong.PaperMargins.pair
+#print axioms SpechtRankSeparation.Strong.PaperMargins.pair
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left785"
+#check @SpechtRankSeparation.Strong.PaperMargins.left785
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left785"
+#print SpechtRankSeparation.Strong.PaperMargins.left785
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left785
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right785"
+#check @SpechtRankSeparation.Strong.PaperMargins.right785
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right785"
+#print SpechtRankSeparation.Strong.PaperMargins.right785
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right785
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left118"
+#check @SpechtRankSeparation.Strong.PaperMargins.left118
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left118"
+#print SpechtRankSeparation.Strong.PaperMargins.left118
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left118
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right118"
+#check @SpechtRankSeparation.Strong.PaperMargins.right118
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right118"
+#print SpechtRankSeparation.Strong.PaperMargins.right118
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right118
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left34"
+#check @SpechtRankSeparation.Strong.PaperMargins.left34
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left34"
+#print SpechtRankSeparation.Strong.PaperMargins.left34
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left34
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right34"
+#check @SpechtRankSeparation.Strong.PaperMargins.right34
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right34"
+#print SpechtRankSeparation.Strong.PaperMargins.right34
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right34
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left15"
+#check @SpechtRankSeparation.Strong.PaperMargins.left15
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left15"
+#print SpechtRankSeparation.Strong.PaperMargins.left15
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left15
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right15"
+#check @SpechtRankSeparation.Strong.PaperMargins.right15
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right15"
+#print SpechtRankSeparation.Strong.PaperMargins.right15
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right15
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left8"
+#check @SpechtRankSeparation.Strong.PaperMargins.left8
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left8"
+#print SpechtRankSeparation.Strong.PaperMargins.left8
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left8
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right8"
+#check @SpechtRankSeparation.Strong.PaperMargins.right8
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right8"
+#print SpechtRankSeparation.Strong.PaperMargins.right8
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right8
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left6"
+#check @SpechtRankSeparation.Strong.PaperMargins.left6
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left6"
+#print SpechtRankSeparation.Strong.PaperMargins.left6
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left6
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right6"
+#check @SpechtRankSeparation.Strong.PaperMargins.right6
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right6"
+#print SpechtRankSeparation.Strong.PaperMargins.right6
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right6
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left5"
+#check @SpechtRankSeparation.Strong.PaperMargins.left5
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left5"
+#print SpechtRankSeparation.Strong.PaperMargins.left5
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left5
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right5"
+#check @SpechtRankSeparation.Strong.PaperMargins.right5
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right5"
+#print SpechtRankSeparation.Strong.PaperMargins.right5
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right5
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left4"
+#check @SpechtRankSeparation.Strong.PaperMargins.left4
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left4"
+#print SpechtRankSeparation.Strong.PaperMargins.left4
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left4
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right4"
+#check @SpechtRankSeparation.Strong.PaperMargins.right4
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right4"
+#print SpechtRankSeparation.Strong.PaperMargins.right4
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right4
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.left3"
+#check @SpechtRankSeparation.Strong.PaperMargins.left3
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.left3"
+#print SpechtRankSeparation.Strong.PaperMargins.left3
+#print axioms SpechtRankSeparation.Strong.PaperMargins.left3
+#print "CHECK SpechtRankSeparation.Strong.PaperMargins.right3"
+#check @SpechtRankSeparation.Strong.PaperMargins.right3
+#print "BODY SpechtRankSeparation.Strong.PaperMargins.right3"
+#print SpechtRankSeparation.Strong.PaperMargins.right3
+#print axioms SpechtRankSeparation.Strong.PaperMargins.right3
 #print "CHECK SpechtRankSeparation.d"
 #check @SpechtRankSeparation.d
 #print "BODY SpechtRankSeparation.d"
@@ -2556,6 +3516,16 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.up_injectiveOn"
 #print SpechtRankSeparation.up_injectiveOn
 #print axioms SpechtRankSeparation.up_injectiveOn
+#print "CHECK SpechtRankSeparation.Strong.all_label_bounds"
+#check @SpechtRankSeparation.Strong.all_label_bounds
+#print "BODY SpechtRankSeparation.Strong.all_label_bounds"
+#print SpechtRankSeparation.Strong.all_label_bounds
+#print axioms SpechtRankSeparation.Strong.all_label_bounds
+#print "CHECK SpechtRankSeparation.Strong.label_error_small"
+#check @SpechtRankSeparation.Strong.label_error_small
+#print "BODY SpechtRankSeparation.Strong.label_error_small"
+#print SpechtRankSeparation.Strong.label_error_small
+#print axioms SpechtRankSeparation.Strong.label_error_small
 #print "CHECK SpechtRankSeparation.BoundaryInput"
 #check @SpechtRankSeparation.BoundaryInput
 #print "BODY SpechtRankSeparation.BoundaryInput"
@@ -3991,6 +4961,136 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Outside.ratio_scales"
 #print SpechtRankSeparation.Outside.ratio_scales
 #print axioms SpechtRankSeparation.Outside.ratio_scales
+#print "CHECK SpechtRankSeparation.Paper.Bounds"
+#check @SpechtRankSeparation.Paper.Bounds
+#print "BODY SpechtRankSeparation.Paper.Bounds"
+#print SpechtRankSeparation.Paper.Bounds
+#print axioms SpechtRankSeparation.Paper.Bounds
+#print "CHECK SpechtRankSeparation.Paper.separation"
+#check @SpechtRankSeparation.Paper.separation
+#print "BODY SpechtRankSeparation.Paper.separation"
+#print SpechtRankSeparation.Paper.separation
+#print axioms SpechtRankSeparation.Paper.separation
+#print "CHECK SpechtRankSeparation.Paper.mixed"
+#check @SpechtRankSeparation.Paper.mixed
+#print "BODY SpechtRankSeparation.Paper.mixed"
+#print SpechtRankSeparation.Paper.mixed
+#print axioms SpechtRankSeparation.Paper.mixed
+#print "CHECK SpechtRankSeparation.Paper.separation_invariant"
+#check @SpechtRankSeparation.Paper.separation_invariant
+#print "BODY SpechtRankSeparation.Paper.separation_invariant"
+#print SpechtRankSeparation.Paper.separation_invariant
+#print axioms SpechtRankSeparation.Paper.separation_invariant
+#print "CHECK SpechtRankSeparation.Paper.ratio_scales"
+#check @SpechtRankSeparation.Paper.ratio_scales
+#print "BODY SpechtRankSeparation.Paper.ratio_scales"
+#print SpechtRankSeparation.Paper.ratio_scales
+#print axioms SpechtRankSeparation.Paper.ratio_scales
+#print "CHECK SpechtRankSeparation.Paper.slow"
+#check @SpechtRankSeparation.Paper.slow
+#print "BODY SpechtRankSeparation.Paper.slow"
+#print SpechtRankSeparation.Paper.slow
+#print axioms SpechtRankSeparation.Paper.slow
+#print "CHECK SpechtRankSeparation.Paper.effective"
+#check @SpechtRankSeparation.Paper.effective
+#print "BODY SpechtRankSeparation.Paper.effective"
+#print SpechtRankSeparation.Paper.effective
+#print axioms SpechtRankSeparation.Paper.effective
+#print "CHECK SpechtRankSeparation.Paper.effective_invariant"
+#check @SpechtRankSeparation.Paper.effective_invariant
+#print "BODY SpechtRankSeparation.Paper.effective_invariant"
+#print SpechtRankSeparation.Paper.effective_invariant
+#print axioms SpechtRankSeparation.Paper.effective_invariant
+#print "CHECK SpechtRankSeparation.Paper.sharp"
+#check @SpechtRankSeparation.Paper.sharp
+#print "BODY SpechtRankSeparation.Paper.sharp"
+#print SpechtRankSeparation.Paper.sharp
+#print axioms SpechtRankSeparation.Paper.sharp
+#print "CHECK SpechtRankSeparation.Paper.extended"
+#check @SpechtRankSeparation.Paper.extended
+#print "BODY SpechtRankSeparation.Paper.extended"
+#print SpechtRankSeparation.Paper.extended
+#print axioms SpechtRankSeparation.Paper.extended
+#print "CHECK SpechtRankSeparation.Paper.extended_invariant"
+#check @SpechtRankSeparation.Paper.extended_invariant
+#print "BODY SpechtRankSeparation.Paper.extended_invariant"
+#print SpechtRankSeparation.Paper.extended_invariant
+#print axioms SpechtRankSeparation.Paper.extended_invariant
+#print "CHECK SpechtRankSeparation.Paper.extended_scales"
+#check @SpechtRankSeparation.Paper.extended_scales
+#print "BODY SpechtRankSeparation.Paper.extended_scales"
+#print SpechtRankSeparation.Paper.extended_scales
+#print axioms SpechtRankSeparation.Paper.extended_scales
+#print "CHECK SpechtRankSeparation.Paper.dimension"
+#check @SpechtRankSeparation.Paper.dimension
+#print "BODY SpechtRankSeparation.Paper.dimension"
+#print SpechtRankSeparation.Paper.dimension
+#print axioms SpechtRankSeparation.Paper.dimension
+#print "CHECK SpechtRankSeparation.Paper.flag"
+#check @SpechtRankSeparation.Paper.flag
+#print "BODY SpechtRankSeparation.Paper.flag"
+#print SpechtRankSeparation.Paper.flag
+#print axioms SpechtRankSeparation.Paper.flag
+#print "CHECK SpechtRankSeparation.Paper.ranks"
+#check @SpechtRankSeparation.Paper.ranks
+#print "BODY SpechtRankSeparation.Paper.ranks"
+#print SpechtRankSeparation.Paper.ranks
+#print axioms SpechtRankSeparation.Paper.ranks
+#print "CHECK SpechtRankSeparation.Paper.unequal"
+#check @SpechtRankSeparation.Paper.unequal
+#print "BODY SpechtRankSeparation.Paper.unequal"
+#print SpechtRankSeparation.Paper.unequal
+#print axioms SpechtRankSeparation.Paper.unequal
+#print "CHECK SpechtRankSeparation.Paper.Rosas"
+#check @SpechtRankSeparation.Paper.Rosas
+#print "BODY SpechtRankSeparation.Paper.Rosas"
+#print SpechtRankSeparation.Paper.Rosas
+#print axioms SpechtRankSeparation.Paper.Rosas
+#print "CHECK SpechtRankSeparation.Paper.Rosas.length"
+#check @SpechtRankSeparation.Paper.Rosas.length
+#print "BODY SpechtRankSeparation.Paper.Rosas.length"
+#print SpechtRankSeparation.Paper.Rosas.length
+#print axioms SpechtRankSeparation.Paper.Rosas.length
+#print "CHECK SpechtRankSeparation.Paper.Rosas.stable"
+#check @SpechtRankSeparation.Paper.Rosas.stable
+#print "BODY SpechtRankSeparation.Paper.Rosas.stable"
+#print SpechtRankSeparation.Paper.Rosas.stable
+#print axioms SpechtRankSeparation.Paper.Rosas.stable
+#print "CHECK SpechtRankSeparation.Paper.Sets"
+#check @SpechtRankSeparation.Paper.Sets
+#print "BODY SpechtRankSeparation.Paper.Sets"
+#print SpechtRankSeparation.Paper.Sets
+#print axioms SpechtRankSeparation.Paper.Sets
+#print "CHECK SpechtRankSeparation.Paper.unsigned"
+#check @SpechtRankSeparation.Paper.unsigned
+#print "BODY SpechtRankSeparation.Paper.unsigned"
+#print SpechtRankSeparation.Paper.unsigned
+#print axioms SpechtRankSeparation.Paper.unsigned
+#print "CHECK SpechtRankSeparation.Paper.LiuSites"
+#check @SpechtRankSeparation.Paper.LiuSites
+#print "BODY SpechtRankSeparation.Paper.LiuSites"
+#print SpechtRankSeparation.Paper.LiuSites
+#print axioms SpechtRankSeparation.Paper.LiuSites
+#print "CHECK SpechtRankSeparation.Paper.unit"
+#check @SpechtRankSeparation.Paper.unit
+#print "BODY SpechtRankSeparation.Paper.unit"
+#print SpechtRankSeparation.Paper.unit
+#print axioms SpechtRankSeparation.Paper.unit
+#print "CHECK SpechtRankSeparation.Paper.unsigned_eq"
+#check @SpechtRankSeparation.Paper.unsigned_eq
+#print "BODY SpechtRankSeparation.Paper.unsigned_eq"
+#print SpechtRankSeparation.Paper.unsigned_eq
+#print axioms SpechtRankSeparation.Paper.unsigned_eq
+#print "CHECK SpechtRankSeparation.Paper.LiuSites.toLiu"
+#check @SpechtRankSeparation.Paper.LiuSites.toLiu
+#print "BODY SpechtRankSeparation.Paper.LiuSites.toLiu"
+#print SpechtRankSeparation.Paper.LiuSites.toLiu
+#print axioms SpechtRankSeparation.Paper.LiuSites.toLiu
+#print "CHECK SpechtRankSeparation.Paper.LiuSites.price"
+#check @SpechtRankSeparation.Paper.LiuSites.price
+#print "BODY SpechtRankSeparation.Paper.LiuSites.price"
+#print SpechtRankSeparation.Paper.LiuSites.price
+#print axioms SpechtRankSeparation.Paper.LiuSites.price
 #print "CHECK SpechtRankSeparation.Entry.space"
 #check @SpechtRankSeparation.Entry.space
 #print "BODY SpechtRankSeparation.Entry.space"
@@ -4171,6 +5271,381 @@ set_option pp.maxSteps 1000000
 #print "BODY SpechtRankSeparation.Sharp.first_exponent"
 #print SpechtRankSeparation.Sharp.first_exponent
 #print axioms SpechtRankSeparation.Sharp.first_exponent
+#print "CHECK SpechtRankSeparation.Point"
+#check @SpechtRankSeparation.Point
+#print "BODY SpechtRankSeparation.Point"
+#print SpechtRankSeparation.Point
+#print axioms SpechtRankSeparation.Point
+#print "CHECK SpechtRankSeparation.Point.AtLeast"
+#check @SpechtRankSeparation.Point.AtLeast
+#print "BODY SpechtRankSeparation.Point.AtLeast"
+#print SpechtRankSeparation.Point.AtLeast
+#print axioms SpechtRankSeparation.Point.AtLeast
+#print "CHECK SpechtRankSeparation.Point.AtMost"
+#check @SpechtRankSeparation.Point.AtMost
+#print "BODY SpechtRankSeparation.Point.AtMost"
+#print SpechtRankSeparation.Point.AtMost
+#print axioms SpechtRankSeparation.Point.AtMost
+#print "CHECK SpechtRankSeparation.Point.AtLeast.le"
+#check @SpechtRankSeparation.Point.AtLeast.le
+#print "BODY SpechtRankSeparation.Point.AtLeast.le"
+#print SpechtRankSeparation.Point.AtLeast.le
+#print axioms SpechtRankSeparation.Point.AtLeast.le
+#print "CHECK SpechtRankSeparation.Point.AtLeast.mono"
+#check @SpechtRankSeparation.Point.AtLeast.mono
+#print "BODY SpechtRankSeparation.Point.AtLeast.mono"
+#print SpechtRankSeparation.Point.AtLeast.mono
+#print axioms SpechtRankSeparation.Point.AtLeast.mono
+#print "CHECK SpechtRankSeparation.Point.AtMost.mono"
+#check @SpechtRankSeparation.Point.AtMost.mono
+#print "BODY SpechtRankSeparation.Point.AtMost.mono"
+#print SpechtRankSeparation.Point.AtMost.mono
+#print axioms SpechtRankSeparation.Point.AtMost.mono
+#print "CHECK SpechtRankSeparation.Point.AtLeast.restrict"
+#check @SpechtRankSeparation.Point.AtLeast.restrict
+#print "BODY SpechtRankSeparation.Point.AtLeast.restrict"
+#print SpechtRankSeparation.Point.AtLeast.restrict
+#print axioms SpechtRankSeparation.Point.AtLeast.restrict
+#print "CHECK SpechtRankSeparation.Point.select"
+#check @SpechtRankSeparation.Point.select
+#print "BODY SpechtRankSeparation.Point.select"
+#print SpechtRankSeparation.Point.select
+#print axioms SpechtRankSeparation.Point.select
+#print "CHECK SpechtRankSeparation.Point.restrict"
+#check @SpechtRankSeparation.Point.restrict
+#print "BODY SpechtRankSeparation.Point.restrict"
+#print SpechtRankSeparation.Point.restrict
+#print axioms SpechtRankSeparation.Point.restrict
+#print "CHECK SpechtRankSeparation.Point.lower"
+#check @SpechtRankSeparation.Point.lower
+#print "BODY SpechtRankSeparation.Point.lower"
+#print SpechtRankSeparation.Point.lower
+#print axioms SpechtRankSeparation.Point.lower
+#print "CHECK SpechtRankSeparation.Point.upper"
+#check @SpechtRankSeparation.Point.upper
+#print "BODY SpechtRankSeparation.Point.upper"
+#print SpechtRankSeparation.Point.upper
+#print axioms SpechtRankSeparation.Point.upper
+#print "CHECK SpechtRankSeparation.Point.scale"
+#check @SpechtRankSeparation.Point.scale
+#print "BODY SpechtRankSeparation.Point.scale"
+#print SpechtRankSeparation.Point.scale
+#print axioms SpechtRankSeparation.Point.scale
+#print "CHECK SpechtRankSeparation.Point.AtMost.smul"
+#check @SpechtRankSeparation.Point.AtMost.smul
+#print "BODY SpechtRankSeparation.Point.AtMost.smul"
+#print SpechtRankSeparation.Point.AtMost.smul
+#print axioms SpechtRankSeparation.Point.AtMost.smul
+#print "CHECK SpechtRankSeparation.Point.AtLeast.smul"
+#check @SpechtRankSeparation.Point.AtLeast.smul
+#print "BODY SpechtRankSeparation.Point.AtLeast.smul"
+#print SpechtRankSeparation.Point.AtLeast.smul
+#print axioms SpechtRankSeparation.Point.AtLeast.smul
+#print "CHECK SpechtRankSeparation.Point.AtLeast.sub"
+#check @SpechtRankSeparation.Point.AtLeast.sub
+#print "BODY SpechtRankSeparation.Point.AtLeast.sub"
+#print SpechtRankSeparation.Point.AtLeast.sub
+#print axioms SpechtRankSeparation.Point.AtLeast.sub
+#print "CHECK SpechtRankSeparation.Point.AtLeast.mul"
+#check @SpechtRankSeparation.Point.AtLeast.mul
+#print "BODY SpechtRankSeparation.Point.AtLeast.mul"
+#print SpechtRankSeparation.Point.AtLeast.mul
+#print axioms SpechtRankSeparation.Point.AtLeast.mul
+#print "CHECK SpechtRankSeparation.Point.unit"
+#check @SpechtRankSeparation.Point.unit
+#print "BODY SpechtRankSeparation.Point.unit"
+#print SpechtRankSeparation.Point.unit
+#print axioms SpechtRankSeparation.Point.unit
+#print "CHECK SpechtRankSeparation.Point.nonzero"
+#check @SpechtRankSeparation.Point.nonzero
+#print "BODY SpechtRankSeparation.Point.nonzero"
+#print SpechtRankSeparation.Point.nonzero
+#print axioms SpechtRankSeparation.Point.nonzero
+#print "CHECK SpechtRankSeparation.Point.sum_le"
+#check @SpechtRankSeparation.Point.sum_le
+#print "BODY SpechtRankSeparation.Point.sum_le"
+#print SpechtRankSeparation.Point.sum_le
+#print axioms SpechtRankSeparation.Point.sum_le
+#print "CHECK SpechtRankSeparation.Point.AtLeast.some_le"
+#check @SpechtRankSeparation.Point.AtLeast.some_le
+#print "BODY SpechtRankSeparation.Point.AtLeast.some_le"
+#print SpechtRankSeparation.Point.AtLeast.some_le
+#print axioms SpechtRankSeparation.Point.AtLeast.some_le
+#print "CHECK SpechtRankSeparation.Point.decomposes"
+#check @SpechtRankSeparation.Point.decomposes
+#print "BODY SpechtRankSeparation.Point.decomposes"
+#print SpechtRankSeparation.Point.decomposes
+#print axioms SpechtRankSeparation.Point.decomposes
+#print "CHECK SpechtRankSeparation.Point.expand"
+#check @SpechtRankSeparation.Point.expand
+#print "BODY SpechtRankSeparation.Point.expand"
+#print SpechtRankSeparation.Point.expand
+#print axioms SpechtRankSeparation.Point.expand
+#print "CHECK SpechtRankSeparation.Point.basis_upper"
+#check @SpechtRankSeparation.Point.basis_upper
+#print "BODY SpechtRankSeparation.Point.basis_upper"
+#print SpechtRankSeparation.Point.basis_upper
+#print axioms SpechtRankSeparation.Point.basis_upper
+#print "CHECK SpechtRankSeparation.Point.price"
+#check @SpechtRankSeparation.Point.price
+#print "BODY SpechtRankSeparation.Point.price"
+#print SpechtRankSeparation.Point.price
+#print axioms SpechtRankSeparation.Point.price
+#print "CHECK SpechtRankSeparation.Point.realizes"
+#check @SpechtRankSeparation.Point.realizes
+#print "BODY SpechtRankSeparation.Point.realizes"
+#print SpechtRankSeparation.Point.realizes
+#print axioms SpechtRankSeparation.Point.realizes
+#print "CHECK SpechtRankSeparation.Point.price_upper"
+#check @SpechtRankSeparation.Point.price_upper
+#print "BODY SpechtRankSeparation.Point.price_upper"
+#print SpechtRankSeparation.Point.price_upper
+#print axioms SpechtRankSeparation.Point.price_upper
+#print "CHECK SpechtRankSeparation.Point.price_basis"
+#check @SpechtRankSeparation.Point.price_basis
+#print "BODY SpechtRankSeparation.Point.price_basis"
+#print SpechtRankSeparation.Point.price_basis
+#print axioms SpechtRankSeparation.Point.price_basis
+#print "CHECK SpechtRankSeparation.Point.value"
+#check @SpechtRankSeparation.Point.value
+#print "BODY SpechtRankSeparation.Point.value"
+#print SpechtRankSeparation.Point.value
+#print axioms SpechtRankSeparation.Point.value
+#print "CHECK SpechtRankSeparation.Point.powArray"
+#check @SpechtRankSeparation.Point.powArray
+#print "BODY SpechtRankSeparation.Point.powArray"
+#print SpechtRankSeparation.Point.powArray
+#print axioms SpechtRankSeparation.Point.powArray
+#print "CHECK SpechtRankSeparation.Point.reindex"
+#check @SpechtRankSeparation.Point.reindex
+#print "BODY SpechtRankSeparation.Point.reindex"
+#print SpechtRankSeparation.Point.reindex
+#print axioms SpechtRankSeparation.Point.reindex
+#print "CHECK SpechtRankSeparation.Point.pow_val"
+#check @SpechtRankSeparation.Point.pow_val
+#print "BODY SpechtRankSeparation.Point.pow_val"
+#print SpechtRankSeparation.Point.pow_val
+#print axioms SpechtRankSeparation.Point.pow_val
+#print "CHECK SpechtRankSeparation.Point.pow_bound"
+#check @SpechtRankSeparation.Point.pow_bound
+#print "BODY SpechtRankSeparation.Point.pow_bound"
+#print SpechtRankSeparation.Point.pow_bound
+#print axioms SpechtRankSeparation.Point.pow_bound
+#print "CHECK SpechtRankSeparation.Point.arank_bound"
+#check @SpechtRankSeparation.Point.arank_bound
+#print "BODY SpechtRankSeparation.Point.arank_bound"
+#print SpechtRankSeparation.Point.arank_bound
+#print axioms SpechtRankSeparation.Point.arank_bound
+#print "CHECK SpechtRankSeparation.Point.outside_bound"
+#check @SpechtRankSeparation.Point.outside_bound
+#print "BODY SpechtRankSeparation.Point.outside_bound"
+#print SpechtRankSeparation.Point.outside_bound
+#print axioms SpechtRankSeparation.Point.outside_bound
+#print "CHECK SpechtRankSeparation.Pivot.fractions"
+#check @SpechtRankSeparation.Pivot.fractions
+#print "BODY SpechtRankSeparation.Pivot.fractions"
+#print SpechtRankSeparation.Pivot.fractions
+#print axioms SpechtRankSeparation.Pivot.fractions
+#print "CHECK SpechtRankSeparation.Point.image"
+#check @SpechtRankSeparation.Point.image
+#print "BODY SpechtRankSeparation.Point.image"
+#print SpechtRankSeparation.Point.image
+#print axioms SpechtRankSeparation.Point.image
+#print "CHECK SpechtRankSeparation.Point.Simultaneous"
+#check @SpechtRankSeparation.Point.Simultaneous
+#print "BODY SpechtRankSeparation.Point.Simultaneous"
+#print SpechtRankSeparation.Point.Simultaneous
+#print axioms SpechtRankSeparation.Point.Simultaneous
+#print "CHECK SpechtRankSeparation.Point.simultaneous"
+#check @SpechtRankSeparation.Point.simultaneous
+#print "BODY SpechtRankSeparation.Point.simultaneous"
+#print SpechtRankSeparation.Point.simultaneous
+#print axioms SpechtRankSeparation.Point.simultaneous
+#print "CHECK SpechtRankSeparation.Point.active"
+#check @SpechtRankSeparation.Point.active
+#print "BODY SpechtRankSeparation.Point.active"
+#print SpechtRankSeparation.Point.active
+#print axioms SpechtRankSeparation.Point.active
+#print "CHECK SpechtRankSeparation.Point.copies_bound"
+#check @SpechtRankSeparation.Point.copies_bound
+#print "BODY SpechtRankSeparation.Point.copies_bound"
+#print SpechtRankSeparation.Point.copies_bound
+#print axioms SpechtRankSeparation.Point.copies_bound
+#print "CHECK SpechtRankSeparation.Point.credit"
+#check @SpechtRankSeparation.Point.credit
+#print "BODY SpechtRankSeparation.Point.credit"
+#print SpechtRankSeparation.Point.credit
+#print axioms SpechtRankSeparation.Point.credit
+#print "CHECK SpechtRankSeparation.Point.matrixPoint"
+#check @SpechtRankSeparation.Point.matrixPoint
+#print "BODY SpechtRankSeparation.Point.matrixPoint"
+#print SpechtRankSeparation.Point.matrixPoint
+#print axioms SpechtRankSeparation.Point.matrixPoint
+#print "CHECK SpechtRankSeparation.Point.fixed"
+#check @SpechtRankSeparation.Point.fixed
+#print "BODY SpechtRankSeparation.Point.fixed"
+#print SpechtRankSeparation.Point.fixed
+#print axioms SpechtRankSeparation.Point.fixed
+#print "CHECK SpechtRankSeparation.Point.monotone"
+#check @SpechtRankSeparation.Point.monotone
+#print "BODY SpechtRankSeparation.Point.monotone"
+#print SpechtRankSeparation.Point.monotone
+#print axioms SpechtRankSeparation.Point.monotone
+#print "CHECK SpechtRankSeparation.Point.orderPoint"
+#check @SpechtRankSeparation.Point.orderPoint
+#print "BODY SpechtRankSeparation.Point.orderPoint"
+#print SpechtRankSeparation.Point.orderPoint
+#print axioms SpechtRankSeparation.Point.orderPoint
+#print "CHECK SpechtRankSeparation.Point.outside"
+#check @SpechtRankSeparation.Point.outside
+#print "BODY SpechtRankSeparation.Point.outside"
+#print SpechtRankSeparation.Point.outside
+#print axioms SpechtRankSeparation.Point.outside
+#print "CHECK SpechtRankSeparation.Point.multiplicative"
+#check @SpechtRankSeparation.Point.multiplicative
+#print "BODY SpechtRankSeparation.Point.multiplicative"
+#print SpechtRankSeparation.Point.multiplicative
+#print axioms SpechtRankSeparation.Point.multiplicative
+#print "CHECK SpechtRankSeparation.Point.interpolation"
+#check @SpechtRankSeparation.Point.interpolation
+#print "BODY SpechtRankSeparation.Point.interpolation"
+#print SpechtRankSeparation.Point.interpolation
+#print axioms SpechtRankSeparation.Point.interpolation
+#print "CHECK SpechtRankSeparation.Point.evaluate"
+#check @SpechtRankSeparation.Point.evaluate
+#print "BODY SpechtRankSeparation.Point.evaluate"
+#print SpechtRankSeparation.Point.evaluate
+#print axioms SpechtRankSeparation.Point.evaluate
+#print "CHECK SpechtRankSeparation.Point.interpolation_price"
+#check @SpechtRankSeparation.Point.interpolation_price
+#print "BODY SpechtRankSeparation.Point.interpolation_price"
+#print SpechtRankSeparation.Point.interpolation_price
+#print axioms SpechtRankSeparation.Point.interpolation_price
+#print "CHECK SpechtRankSeparation.Point.limit_price"
+#check @SpechtRankSeparation.Point.limit_price
+#print "BODY SpechtRankSeparation.Point.limit_price"
+#print SpechtRankSeparation.Point.limit_price
+#print axioms SpechtRankSeparation.Point.limit_price
+#print "CHECK SpechtRankSeparation.Point.degeneration"
+#check @SpechtRankSeparation.Point.degeneration
+#print "BODY SpechtRankSeparation.Point.degeneration"
+#print SpechtRankSeparation.Point.degeneration
+#print axioms SpechtRankSeparation.Point.degeneration
+#print "CHECK SpechtRankSeparation.Point.mm"
+#check @SpechtRankSeparation.Point.mm
+#print "BODY SpechtRankSeparation.Point.mm"
+#print SpechtRankSeparation.Point.mm
+#print axioms SpechtRankSeparation.Point.mm
+#print "CHECK SpechtRankSeparation.Point.matrix_mono'"
+#check @SpechtRankSeparation.Point.matrix_mono'
+#print "BODY SpechtRankSeparation.Point.matrix_mono'"
+#print SpechtRankSeparation.Point.matrix_mono'
+#print axioms SpechtRankSeparation.Point.matrix_mono'
+#print "CHECK SpechtRankSeparation.Point.matrix_card"
+#check @SpechtRankSeparation.Point.matrix_card
+#print "BODY SpechtRankSeparation.Point.matrix_card"
+#print SpechtRankSeparation.Point.matrix_card
+#print axioms SpechtRankSeparation.Point.matrix_card
+#print "CHECK SpechtRankSeparation.Point.mm_mono"
+#check @SpechtRankSeparation.Point.mm_mono
+#print "BODY SpechtRankSeparation.Point.mm_mono"
+#print SpechtRankSeparation.Point.mm_mono
+#print axioms SpechtRankSeparation.Point.mm_mono
+#print "CHECK SpechtRankSeparation.Point.matrix_mul"
+#check @SpechtRankSeparation.Point.matrix_mul
+#print "BODY SpechtRankSeparation.Point.matrix_mul"
+#print SpechtRankSeparation.Point.matrix_mul
+#print axioms SpechtRankSeparation.Point.matrix_mul
+#print "CHECK SpechtRankSeparation.Point.mm_mul"
+#check @SpechtRankSeparation.Point.mm_mul
+#print "BODY SpechtRankSeparation.Point.mm_mul"
+#print SpechtRankSeparation.Point.mm_mul
+#print axioms SpechtRankSeparation.Point.mm_mul
+#print "CHECK SpechtRankSeparation.Point.mm_one"
+#check @SpechtRankSeparation.Point.mm_one
+#print "BODY SpechtRankSeparation.Point.mm_one"
+#print SpechtRankSeparation.Point.mm_one
+#print axioms SpechtRankSeparation.Point.mm_one
+#print "CHECK SpechtRankSeparation.Point.mm_pow"
+#check @SpechtRankSeparation.Point.mm_pow
+#print "BODY SpechtRankSeparation.Point.mm_pow"
+#print SpechtRankSeparation.Point.mm_pow
+#print axioms SpechtRankSeparation.Point.mm_pow
+#print "CHECK SpechtRankSeparation.Point.mm_pos"
+#check @SpechtRankSeparation.Point.mm_pos
+#print "BODY SpechtRankSeparation.Point.mm_pos"
+#print SpechtRankSeparation.Point.mm_pos
+#print axioms SpechtRankSeparation.Point.mm_pos
+#print "CHECK SpechtRankSeparation.Point.mm_squeeze"
+#check @SpechtRankSeparation.Point.mm_squeeze
+#print "BODY SpechtRankSeparation.Point.mm_squeeze"
+#print SpechtRankSeparation.Point.mm_squeeze
+#print axioms SpechtRankSeparation.Point.mm_squeeze
+#print "CHECK SpechtRankSeparation.Point.mm_formula"
+#check @SpechtRankSeparation.Point.mm_formula
+#print "BODY SpechtRankSeparation.Point.mm_formula"
+#print SpechtRankSeparation.Point.mm_formula
+#print axioms SpechtRankSeparation.Point.mm_formula
+#print "CHECK SpechtRankSeparation.Point.MatrixTwo"
+#check @SpechtRankSeparation.Point.MatrixTwo
+#print "BODY SpechtRankSeparation.Point.MatrixTwo"
+#print SpechtRankSeparation.Point.MatrixTwo
+#print axioms SpechtRankSeparation.Point.MatrixTwo
+#print "CHECK SpechtRankSeparation.Point.exponent"
+#check @SpechtRankSeparation.Point.exponent
+#print "BODY SpechtRankSeparation.Point.exponent"
+#print SpechtRankSeparation.Point.exponent
+#print axioms SpechtRankSeparation.Point.exponent
+#print "CHECK SpechtRankSeparation.Point.minor_bound"
+#check @SpechtRankSeparation.Point.minor_bound
+#print "BODY SpechtRankSeparation.Point.minor_bound"
+#print SpechtRankSeparation.Point.minor_bound
+#print axioms SpechtRankSeparation.Point.minor_bound
+#print "CHECK SpechtRankSeparation.Bidir.full"
+#check @SpechtRankSeparation.Bidir.full
+#print "BODY SpechtRankSeparation.Bidir.full"
+#print SpechtRankSeparation.Bidir.full
+#print axioms SpechtRankSeparation.Bidir.full
+#print "CHECK SpechtRankSeparation.Bidir.full_minor"
+#check @SpechtRankSeparation.Bidir.full_minor
+#print "BODY SpechtRankSeparation.Bidir.full_minor"
+#print SpechtRankSeparation.Bidir.full_minor
+#print axioms SpechtRankSeparation.Bidir.full_minor
+#print "CHECK SpechtRankSeparation.Bidir.blockbound"
+#check @SpechtRankSeparation.Bidir.blockbound
+#print "BODY SpechtRankSeparation.Bidir.blockbound"
+#print SpechtRankSeparation.Bidir.blockbound
+#print axioms SpechtRankSeparation.Bidir.blockbound
+#print "CHECK SpechtRankSeparation.Point.symbol"
+#check @SpechtRankSeparation.Point.symbol
+#print "BODY SpechtRankSeparation.Point.symbol"
+#print SpechtRankSeparation.Point.symbol
+#print axioms SpechtRankSeparation.Point.symbol
+#print "CHECK SpechtRankSeparation.Point.symbol_zero"
+#check @SpechtRankSeparation.Point.symbol_zero
+#print "BODY SpechtRankSeparation.Point.symbol_zero"
+#print SpechtRankSeparation.Point.symbol_zero
+#print axioms SpechtRankSeparation.Point.symbol_zero
+#print "CHECK SpechtRankSeparation.Point.symbol_eval"
+#check @SpechtRankSeparation.Point.symbol_eval
+#print "BODY SpechtRankSeparation.Point.symbol_eval"
+#print SpechtRankSeparation.Point.symbol_eval
+#print axioms SpechtRankSeparation.Point.symbol_eval
+#print "CHECK SpechtRankSeparation.Point.weighted"
+#check @SpechtRankSeparation.Point.weighted
+#print "BODY SpechtRankSeparation.Point.weighted"
+#print SpechtRankSeparation.Point.weighted
+#print axioms SpechtRankSeparation.Point.weighted
+#print "CHECK SpechtRankSeparation.Point.stacked"
+#check @SpechtRankSeparation.Point.stacked
+#print "BODY SpechtRankSeparation.Point.stacked"
+#print SpechtRankSeparation.Point.stacked
+#print axioms SpechtRankSeparation.Point.stacked
+#print "CHECK SpechtRankSeparation.Point.copies"
+#check @SpechtRankSeparation.Point.copies
+#print "BODY SpechtRankSeparation.Point.copies"
+#print SpechtRankSeparation.Point.copies
+#print axioms SpechtRankSeparation.Point.copies
 #print "CHECK SpechtRankSeparation.Strong.rich"
 #check @SpechtRankSeparation.Strong.rich
 #print "BODY SpechtRankSeparation.Strong.rich"

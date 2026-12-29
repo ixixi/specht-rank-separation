@@ -42,7 +42,12 @@ structure Allocation (b : ℕ) (a : ℝ) (j r l : ℕ) : Prop extends Row b a wh
 
 variable {a : ℝ} {b j r l : ℕ}
 
-theorem choose (h : Row b a) (hj : 100 ≤ j) : ∃ r l, Allocation b a j r l := by
+def paperR (b j : ℕ) : ℕ := if b=3 then 3*((j-2*H b j)/6) else j/2-11
+
+def paperL (b j : ℕ) (a : ℝ) : ℕ := ⌊(paperR b j:ℝ)/(3*a*b/2)⌋₊
+
+theorem choose_exact (h : Row b a) (hj : 100 ≤ j) :
+    Allocation b a j (paperR b j) (paperL b j a) := by
   have hub := H_ub b hj
   have hlb := H_lb b hj
   let r := if b=3 then 3*((j-2*H b j)/6) else j/2-11
@@ -96,9 +101,13 @@ theorem choose (h : Row b a) (hj : 100 ≤ j) : ∃ r l, Allocation b a j r l :=
     refine ⟨by omega,le_trans ?_ (Nat.mul_le_mul_right _ hk)⟩
     omega
   have hh : b ≠ 3 → H b j = 11 := fun h => by rw [H,ite_eq_right h]
-  refine ⟨r,l,h,hr,by unfold r; split <;> omega,by unfold r; split <;> omega,haux.2,
+  change Allocation b a j r l
+  refine ⟨h,hr,by unfold r; split <;> omega,by unfold r; split <;> omega,haux.2,
     by intro; unfold r; split <;> omega,hl,hlr,haux.1,?_,hlo,hhi.le⟩
   nlinarith [mul_le_mul_of_nonneg_left h₂ (Nat.cast_nonneg (α:=ℝ) l)]
+
+theorem choose (h : Row b a) (hj : 100 ≤ j) : ∃ r l, Allocation b a j r l := by
+  exact ⟨_, _, choose_exact h hj⟩
 
 def size (b l r j : ℕ) := 3*(2*l*b+4*H b j)+6*(j-(2*r+2*H b j))
 

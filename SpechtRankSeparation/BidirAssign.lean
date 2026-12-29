@@ -27,8 +27,16 @@ theorem word_ext {m : ℕ} {u v : Fin (m^K)} (h : ∀ i, word m K u i = word m K
 abbrev Sender (P Q d : ℕ) := Fin P × Fin Q × Fin d × Fin d
 abbrev Receiver (P Q d : ℕ) := Fin P × Fin Q × Fin d
 
-theorem assigned (hn : 4*r ≤ p*b) (L : Layout p l P Q) (K : ℕ) :
-    Nonempty (Family (K*(p*b)+8*r) (r*(K+2)) (P^K) (Q^K) ((blockCount b l r)^K)) := by
+open scoped Classical in
+theorem assigned_full (hn : 4*r ≤ p*b) (L : Layout p l P Q) (K : ℕ) :
+    ∃ (G : Family (K*(p*b)+8*r) (r*(K+2)) (P^K) (Q^K) ((blockCount b l r)^K))
+      (S : Sender (P^K) (Q^K) ((blockCount b l r)^K) → Fin K → Points (p*b) (2*r))
+      (U V : Receiver (P^K) (Q^K) ((blockCount b l r)^K) → Fin K → Points (p*b) r),
+      ∀ a b c i j k u v w z,
+        total ((G.localMap a).X i u v).val ((G.localMap b).Y j w).val
+          ((G.localMap c).Z k z).val =
+        if ∀ g, compatible (S (a,i,u,v) g).val (U (b,j,w) g).val (V (c,k,z) g).val
+        then 1 else 0 := by
   obtain ⟨U,V,hL,_,ho⟩ := L
   let E := word P K
   let I := word Q K
@@ -69,7 +77,10 @@ theorem assigned (hn : 4*r ≤ p*b) (L : Layout p l P Q) (K : ℕ) :
         exact ⟨rfl,hd g (a,j,u,v)⟩
     simp only [iff]
   refine ⟨⟨fun a => ⟨fun j u v => X (a,j,u,v), fun j w => Y (a,j,w), fun j z => Z (a,j,z),
-    ?_,?_,on a⟩,?_⟩⟩
+    ?_,?_,on a⟩,?_⟩,
+    fun a i => ⟨Sf i a, mem_powersetCard.mpr ⟨subset_univ _,hs i a⟩⟩,
+    fun a i => ⟨Lf i a, mem_powersetCard.mpr ⟨subset_univ _,occupy_card _ _⟩⟩,
+    fun a i => ⟨Rf i a, mem_powersetCard.mpr ⟨subset_univ _,occupy_card _ _⟩⟩,?_⟩
   · intro j k l u v w z
     exact noTriple_of_degree (X _).property.1 (Y _).property.1 (Z _).property.1
   · intro j k l u v w z hne
@@ -79,5 +90,11 @@ theorem assigned (hn : 4*r ≤ p*b) (L : Layout p l P Q) (K : ℕ) :
     dsimp only
     rw [h]
     exact ite_eq_right fun H => hne ⟨(key _ _ _ _ _ _ _ _ _ _ H).1,(key _ _ _ _ _ _ _ _ _ _ H).2.1⟩
+  · exact fun _ _ _ _ _ _ _ _ _ _ => h _ _ _
+
+theorem assigned (hn : 4*r ≤ p*b) (L : Layout p l P Q) (K : ℕ) :
+    Nonempty (Family (K*(p*b)+8*r) (r*(K+2)) (P^K) (Q^K) ((blockCount b l r)^K)) := by
+  obtain ⟨G,_⟩ := assigned_full hn L K
+  exact ⟨G⟩
 
 end SpechtRankSeparation.Bidir

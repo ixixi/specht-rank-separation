@@ -339,8 +339,9 @@ For this fixed set of sites, $H(X;e)/w$ in Liu's notation is the
 logarithm of a single normalized spectral point. Use the price
 inequality in \cite[Theorem~3.2 and end of its proof]{Liu} with $r=3$, $b=m$ and the
 unsigned choice $c_+=0$. Division by $w$ gives
-$3(m-\log\binom{m+2}{2})$ as a lower bound, proving \eqref{eq:liu}
-for this same point at every $m$. The numerical bound on asymptotic
+$3(m-\log\binom{m+2}{2})$ as a lower bound. Since
+$\binom{m+2}{2}\le(m+1)^2$, this proves \eqref{eq:liu}
+for the same point at every $m$. The numerical bound on asymptotic
 rank alone would allow the point to vary. We do not identify $\spt$
 with $\spm$.
 
@@ -860,8 +861,9 @@ $2z^{23}/(23(1-z^2))$ there. The resulting rational differences
 exceed $0.0000635$ at all nineteen positive ends, in natural
 units. Use the last row with $\kappa=49/50$ and expand both positive
 entropy terms in \eqref{eq:rate} using logarithms of reciprocals.
-The explicit certificates in \code{StrongTable.lean} use the
-lower-bound proof in \code{NumBounds.lean}. Concavity gives the
+The witnesses in \code{StrongTable.lean} use
+\code{NumBounds.lean}. The rational margins are checked in
+\code{EndpointMargins.lean}. Concavity gives the
 result, including strict positivity inside the first interval.
 \end{proof}
 
@@ -906,7 +908,7 @@ and use its multiplicativity and \eqref{eq:main}.
 \end{proof}
 
 \begin{corollary}\label{cor:bounded}
-For any sequence in the theorem, boundedness of any one of
+For any sequence in Theorem~\ref{thm:main}, boundedness of any one of
 $\arank(T)/d$, $R(T)/d$, $\srank(T)/d$ is equivalent to boundedness
 of $L$. Each ratio tends to infinity exactly when $L$ does.
 \end{corollary}
@@ -1038,23 +1040,24 @@ sizes $u_i$ on the corresponding harmonic spaces. We claim
 \begin{equation}\label{eq:unequal}
  R(Q)\le \sum_{j\le s/2}\binom nj \le 2^{n h(s/(2n))}.
 \end{equation}
-Use one local linear functional per ground point on the eight squarefree
-monomials in three variables. Its value is one on the constant and
-singletons and zero on the others. Taking the product of these
-functionals on the three input polynomials gives $Q$. By translation
-invariance we may subtract one in each variable. The resulting
-singleton, pair and triple moments are $0,-1,2$. Thus $Q$ is a
-combination of forms $E_z$ having no singleton and $z$ triple points.
-Their pair counts are $(u_i+u_j-u_k-z)/2$ for distinct $i,j,k$.
-Only nonnegative integer counts are allowed.
+In $G_j$ use the three respective degrees. Each triple of sets with
+union of size $r$ contributes its input monomial times
+$v^r(1+v)^{n-r}$ to $\sum_j G_jv^j$, by summing over supersets.
+Divide by $(1+v)^{n-s}$ before evaluating at $v=-1$. The terms with
+$r<s$ vanish, and those with $r=s$ give $(-1)^sQ$.
 
-The same centered Bernoulli calculation as in \eqref{eq:Bernoulli},
-now with the three respective degrees in the definition of $G_j$, gives
+Now compute the same quotient by the centered Bernoulli argument of
+\eqref{eq:Bernoulli}. Let $E_z$ sum over triples with no singletons
+and exactly $z$ triple points. The pair counts are
+$(u_i+u_j-u_k-z)/2$ for distinct $i,j,k$, so only nonnegative
+integer counts are allowed. The identity becomes
 \[
  \sum_j G_j v^j=(1+v)^{n-s}\sum_z E_z v^{(s-z)/2}(1-v)^z.
 \]
 The lowest powers on the right are distinct and at most $s/2$.
-Triangular elimination gives the first inequality of \eqref{eq:unequal}.
+Triangular elimination expresses $Q$ in the span of the $G_j$ for
+$j\le s/2$. Each subset gives one product of three linear forms,
+proving the first inequality of \eqref{eq:unequal}.
 For the second use the binomial distribution with parameter
 $p=s/(2n)\le1/2$. For $j\le np$ the weight $p^j(1-p)^{n-j}$ is at least
 $2^{-nh(p)}$, with the case $p=0$ immediate.
@@ -1072,8 +1075,8 @@ adding $3\log(m+1)$ to the loss in \eqref{eq:liu}. Thus for some $d_1,d_2,d_3$
  \qquad \log\spt(C)\ge3m-9\log(m+1).
 \]
 Writing $D_0=\sum d_i$ and $u_i=m-d_i$, one has $C=D_0!\,Q$.
-Indeed, the factors $d_i!$ from raising cancel the denominator in
-the multinomial count for distributing the remaining points.
+Indeed, each raising step can use any point still free, and the
+number of such choices drops from $D_0$ to one.
 By \eqref{eq:unequal} and $1-h(1/2-v)\ge2v^2/\ln2$, obtained by
 integrating the second derivative, $D_0\le\sqrt{54m\ln(m+1)}$.
 
@@ -1104,7 +1107,9 @@ is what gives this logarithmic loss.
 \paragraph{Two operations with the same last two maps.}
 For $t\ge1$ set $P_t(q)=\sum_j q^{t-2j}F_j^{3t,t}$. Its local moments on the
 constant, singletons, pairs and triple are $1,0,1,q$ respectively.
-By the centered moments $0,-1,2$ above,
+Evaluating the centered identity at $v=-1$ gives pair and triple
+moments $-1,2$ after distributing the sign $(-1)^{3t}$.
+Thus
 $W_t=\mathrm i^{3t}P_t(2\mathrm i)$, where $\mathrm i^2=-1$.
 To match the top flag coefficients of $P_t(2\mathrm i)$,
 we combine restrictions by varying only the first-leg map.
@@ -1415,17 +1420,18 @@ When $m\le2J/a$ the construction on $m$ points admits
 \end{equation}
 \end{lemma}
 \begin{proof}
-In each sender region reserve $4H$ points. The head and tail construction
-of Proposition~\ref{prop:bidir} without middle layers gives normalized
-harmonic inputs of degrees $(2H,H,H)$ there. On the $n$ remaining
+In each sender region reserve $4H$ points. Use only the head and
+tail from the proof of Proposition~\ref{prop:bidir}, with $H$ head
+triples and $H$ tail points. This gives normalized harmonic inputs
+of degrees $(2H,H,H)$. On the $n$ remaining
 points, order sets by the sum of distinct powers of two assigned to
 the points in a chosen order. Scan for pivots as in
 Lemma~\ref{lem:common}, forward on $H_{n,2r}$ for the sender,
 backward on $\ker D^{2H+1}$ in degree $r$ for each receiver.
 Here the $D$ in the kernel denotes the completion operator.
 Use normalized triangular vectors at pivots, and zero elsewhere.
-The receiver vectors become harmonic using \eqref{eq:correction}
-towards the reserve with $s=2H$. Any positive correction is impossible
+For the receivers apply \eqref{eq:correction} towards the reserve
+with $s=4H-2H=2H$. Any positive correction is impossible
 in a contributing term. Indeed the sender set equals the disjoint union
 of the two receiver sets in this region, and the sender uses exactly
 $2H$ reserve points.
@@ -1462,9 +1468,11 @@ The diagonal contributes at least $\binom{N-m}{t-2J}/25$,
 proving \eqref{eq:order}.
 \end{proof}
 
+\clearpage
 \begin{lemma}\label{lem:effective-round}
 Suppose $J\ge100$, $.001\le a\le1/3$. Choose a positive $b$ from
-Table~\ref{tab:certificate}, now using \emph{all} blocks even for $b=3$.
+a row of Table~\ref{tab:certificate} containing $a$, now using
+\emph{all} blocks even for $b=3$.
 Put $\mu=3ab/2$, $\ell=\fl{r/\mu}$, $n=2\ell b$, where
 \[
  \begin{array}{lll}
@@ -1545,55 +1553,52 @@ give $G_*\ge J\lambda/17-689$. Since $689<1000\ln2$, division
 by $\ln2$ gives \eqref{eq:effective}.
 \end{proof}
 
+\clearpage
 \section*{Verification and scope}\label{sec:formal}
 The Lean project is identified by
 \url{https://github.com/ixixi/specht-rank-separation}.
 The following names are relative to \code{SpechtRankSeparation}.
 The formalization uses natural logarithms internally.
 
-\code{Strong.separation} proves \eqref{eq:main} starting from
-\eqref{eq:T}. Its input \code{Strong.Fixed} supplies the spectral
-properties used here. These are additivity on identical copies,
-the matrix lower bound in \eqref{eq:pairs}, monotonicity for the
-weighted degenerations used in the proof, and domination by
-asymptotic rank. The uniform lower estimate precedes the choice of
-point. The formal argument evaluates the combined degeneration on
-the original input directly. Only the separate evaluation of the
-active part, \code{Strong.isolated}, adds \code{ArrayMonotone} for
-finite arrays. The main proof checks the harmonic corrections,
-the vacant block selection, the Fourier maps, the entropy bounds
-and the rational witnesses. \code{Strong.ratio\_scales} and
-\code{Strong.slow\_all} give the sequence statements.
-\code{Strong.mixed} adds consistency under choice of basis,
-multiplicativity and domination by decomposition length.
+See \code{Paper.lean} and \code{PaperCases.lean}. Starting from
+\eqref{eq:T}, \code{Paper.separation} proves \eqref{eq:main} with
+one constant chosen before the point. \code{Paper.mixed} gives the
+same constant for mixed products. The sequence statements follow
+in \code{Paper.ranks} and \code{Paper.slow}.
 
-\code{Effective.lower} proves the separate bound
-\eqref{eq:effective}. Its input \code{Order.Point} allows local vectors
-and weights to depend on the copy and supplies the weighted inequality
-between finite arrays for the second degeneration. Both follow from
-the same spectral point by interpolation.
+A \code{Point} satisfies general laws for finite arrays of arbitrary
+shape. These include monotonicity under linear substitutions, the
+diagonal values, subadditivity and multiplicativity. The only
+extra numerical input for \eqref{eq:main} is the lower bound on
+$\spm(\MM_2)$. Lean proves \eqref{eq:pairs}, the polynomial
+interpolation argument and domination by asymptotic rank.
+\code{Point.active} chooses the three maps before the point.
+\code{Bidir.blockbound} and \code{Point.credit} retain the
+intermediate values in \eqref{eq:blockbound} and \eqref{eq:credit}.
+\code{Paper.effective} uses the same point with vectors and weights
+that may vary across copies.
 
-\code{Operator.classification} and \code{Operator.optimal} check
-Theorem~\ref{thm:words} for polynomial operators. Functionals may be
-extended linearly to the whole polynomial ring. Only their values on
-the stated degree range enter the classification.
-The tensor realization of the operators and the transfer from
-\eqref{eq:liu} to Lemma~\ref{lem:corner} are paper arguments.
-\code{BoundaryInput} supplies the resulting fixed-point lower
-bound and domination by asymptotic rank to \code{Sharp.last}
-and \code{Outside.separation}. The latter also takes
-\code{Outside.Matrix} for the matrix argument on the extended range.
-\code{Outside.ratio\_scales} checks the two criteria there.
+For the sharp bound, \code{Paper.LiuSites} takes the estimate of
+Section~\ref{sec:prices} on the unsigned partition array at one
+fixed point. Lean derives \eqref{eq:liu} and proves
+Lemma~\ref{lem:corner}. This includes the unequal-degree estimate,
+the harmonic projections and lifts, and the recursion for $W_b$.
+\code{Operator.classification}, \code{Operator.exact\_length} and
+\code{Operator.optimal} check Theorem~\ref{thm:words}.
+The tensor realization uses the same last two maps for every word
+of a given length. \code{BoundaryWork.input} packages the resulting
+bound as \code{BoundaryInput}. \code{Paper.sharp} uses only the
+partition point. \code{Paper.extended} and \code{Paper.extended\_scales}
+use both points.
 
-The variants named \code{separation\_invariant} in \code{Strong},
-\code{Effective} and \code{Outside} additionally take the dimension
-from Rosas's formula. Lean checks independence of the specified
-coordinates and the triangular cube expansion. \code{Outside.relations}
-and \code{Outside.divisible} check the characterization of the
-relations and \eqref{eq:divisible} using the same dimension input.
-Neither the identification with the Specht module nor the existence
-of the spectral points is formalized. We leave $C$ and $C'$ unspecified
-and make no optimality claim for the coefficients in the separation bounds.
+For arbitrary invariant forms, the additional input
+\code{Paper.Rosas} is the equal-shape multiplicity formula.
+Lean checks the length of the basis, its stable specialization,
+the triangular cube expansion and the relations in
+\eqref{eq:divisible}. The identification with the Specht module
+and the existence of the spectral points are external.
+The constants $C,C'$ remain unspecified. We make no optimality
+claim for the coefficients in the separation bounds.
 
 \paragraph{AI assistance.}
 ChatGPT provided review material with alternative proofs and checks.

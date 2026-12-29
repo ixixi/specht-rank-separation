@@ -7,3 +7,4 @@ public import SpechtRankSeparation.Effective
 public import SpechtRankSeparation.BlockStandalone
 public import SpechtRankSeparation.StrongStandalone
 public import SpechtRankSeparation.OutsideRelations
+public import SpechtRankSeparation.PaperCases

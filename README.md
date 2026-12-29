@@ -27,12 +27,12 @@ The common point also gives bounds on products of different forms.
 
 | Result | Main Lean declarations | Inputs |
 | --- | --- | --- |
-| Uniform comparison at slope $5/72$ | [Strong.separation, Strong.ratio_scales, Strong.slow_all](SpechtRankSeparation/StrongMain.lean) | Strong.Fixed supplies the matrix point estimates and domination by asymptotic rank |
-| Products of different forms | [Strong.mixed](SpechtRankSeparation/StrongMixed.lean) | The same matrix estimate with basis consistency, multiplicativity and domination by decomposition length |
-| Explicit $L/17-1000$ lower bound | [Effective.lower](SpechtRankSeparation/Effective.lean) | [Order.Point](SpechtRankSeparation/OrderPoint.lean) also allows weights and vectors to vary with the copy, and comparisons between finite arrays |
+| Uniform comparison at slope $5/72$ | [Paper.separation, Paper.slow](SpechtRankSeparation/Paper.lean), [Paper.ranks](SpechtRankSeparation/PaperCases.lean) | A [Point](SpechtRankSeparation/Spectral.lean) with $\phi(\mathrm{MM}_2)\ge 2^{9/4}$ |
+| Products of different forms | [Paper.mixed](SpechtRankSeparation/Paper.lean) | The same point and the same constant |
+| Explicit $L/17-1000$ lower bound | [Paper.effective](SpechtRankSeparation/Paper.lean) | The same matrix point |
 | Two polynomial operators | [Operator.classification](SpechtRankSeparation/OperatorRows.lean), [Operator.exact_length, Operator.optimal](SpechtRankSeparation/OperatorOptimal.lean) | Linear algebra over the complex numbers |
-| Extreme exponents at $t=N/3$ | [Sharp.first_exponent, Sharp.last_exponent](SpechtRankSeparation/Sharp.lean) | Only the last layer uses BoundaryInput |
-| Uniform $L/17-O(1)$ lower bound through $t/N=17/50$ | [Outside.separation, Outside.ratio_scales](SpechtRankSeparation/OutsideUniform.lean) | [Outside.Matrix](SpechtRankSeparation/OutsideMinor.lean) and BoundaryInput, possibly from different points |
+| Extreme exponents at $t=N/3$ | [Sharp.first_exponent](SpechtRankSeparation/Sharp.lean), [Paper.sharp](SpechtRankSeparation/Paper.lean) | The last layer uses [Liu's fixed-site partition estimate](SpechtRankSeparation/PaperInputs.lean) |
+| Uniform $L/17-O(1)$ lower bound through $t/N=17/50$ | [Paper.extended, Paper.extended_scales](SpechtRankSeparation/Paper.lean) | The two points may differ |
 
 The constant $1000$ applies at slope $1/17$ in the stable range.
 The constants for $5/72$ and for the extension above $1/3$ are unspecified.
@@ -42,23 +42,30 @@ $\lfloor t/2\rfloor-\max(0,\lceil(3t-N)/2\rceil)$.
 [OutsideRelations](SpechtRankSeparation/OutsideRelations.lean) characterizes
 all relations by divisibility of the coefficient polynomial.
 
-The comparisons start with the coefficient expansion. The versions named
-`separation_invariant` also take the dimension of the invariant space from
-Rosas's formula. This dimension and the identification with the Specht
-module are external. The Lean proofs establish implications from the
-stated spectral inputs. The paper explains how matrix multiplication and
-spectral duality supply a point and proves the transfer from Liu's
-partition estimate to [BoundaryInput](SpechtRankSeparation/Main.lean).
-That transfer, including the tensor realization of the polynomial operators,
-is outside Lean. The main comparison uses neither the partition bound
-nor a local limit theorem.
+The comparisons start with a coefficient expansion. The versions
+`Paper.separation_invariant`, `Paper.effective_invariant` and
+`Paper.extended_invariant` also take [Rosas's equal-shape multiplicity
+formula](SpechtRankSeparation/PaperInputs.lean). The identification
+with the Specht module and the existence of the spectral points are
+external.
+
+Lean derives the matrix values from the two-by-two case, proves
+monotonicity under the polynomial degenerations by interpolation and
+compares the chosen point with asymptotic rank. The main comparison
+and the effective estimate are independent of the partition point.
+For the sharp endpoint and the extension, Lean derives
+[BoundaryInput](SpechtRankSeparation/BoundaryConclusion.lean) from the
+unsigned partition estimate at one fixed point. This includes the
+harmonic projection, restoration of the degrees, realization of the
+polynomial operators and the error estimate for mixed coefficients.
 
 ## Proof components
 
 - [RankOrbit](SpechtRankSeparation/RankOrbit.lean), [FlagBernoulli](SpechtRankSeparation/FlagBernoulli.lean) and [Rank](SpechtRankSeparation/Rank.lean) give orbit spanning, the triangular change of basis and the rank bounds.
 - [BidirMinor](SpechtRankSeparation/BidirMinor.lean) uses opposite harmonic corrections. [VacantSelect](SpechtRankSeparation/VacantSelect.lean) selects the occupied blocks. [StrongToeplitz](SpechtRankSeparation/StrongToeplitz.lean) supplies an elementary coefficient bound.
 - [StrongTable](SpechtRankSeparation/StrongTable.lean) checks nineteen positive endpoints. [StrongNum](SpechtRankSeparation/StrongNum.lean) covers all densities. At density $1/3$ the construction uses exactly $6J$ points.
-- [StrongStandalone](SpechtRankSeparation/StrongStandalone.lean) proves the isolated estimate with an extra hypothesis, `ArrayMonotone`. The main argument combines the active construction and the residual diagonal before applying the spectral bound.
+- [SpectralCredit](SpechtRankSeparation/SpectralCredit.lean) supplies the same active maps for all eligible points. [SpectralPartition](SpechtRankSeparation/SpectralPartition.lean) prices the full partition array before harmonic restriction.
+- [EndpointMargins](SpechtRankSeparation/EndpointMargins.lean) checks the nineteen rational margins. [Appendix](SpechtRankSeparation/Appendix.lean) checks both row choices at shared endpoints and the loss of 676 in natural units.
 - [OrderPrice](SpechtRankSeparation/OrderPrice.lean) and [EffectiveSparse](SpechtRankSeparation/EffectiveSparse.lean) give the separate finite estimate.
 
 ## Reproduction
