@@ -4,7 +4,7 @@
 
 Two invariant trilinear forms on the **same complex Specht module** can have tensor ranks differing by an exponential factor. Every one-leg flattening of either form has exactly the same rank, the dimension $d$ of the module. Which feature of the form detects the gap?
 
-For $1\le t\le N/3$, realize $[N-t,t]$ as harmonic functions on the $t$-subsets of $\{1,\ldots,N\}$. The basis form $F_j$ sums $x_A y_B z_C$ over triples in which $t-2j$ points belong to all three sets and $j$ points belong to each specified pair alone. Every nonzero invariant has a unique expansion $T=\sum_{j=0}^J c_j F_j$ with $c_J\ne0$. Given $N$ and $t$, only **the last nonzero index** is needed to decide whether rank divided by $d$ stays bounded along a sequence.
+For $1\le t\le N/3$, realize $[N-t,t]$ as harmonic functions on the $t$-subsets of $\lbrace 1,\ldots,N\rbrace$. The basis form $F_j$ sums $x_A y_B z_C$ over triples in which $t-2j$ points belong to all three sets and $j$ points belong to each specified pair alone. Every nonzero invariant has a unique expansion $T=\sum_{j=0}^J c_j F_j$ with $c_J\ne0$. Given $N$ and $t$, only **the last nonzero index** is needed to decide whether rank divided by $d$ stays bounded along a sequence.
 
 Put $L=J\log_2(N/t)$. For every normalized spectral point $\phi$ with $\phi(\mathrm{MM}_2)\ge 2^{9/4}$, one absolute constant works for every size and all coefficients.
 
