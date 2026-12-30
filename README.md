@@ -2,26 +2,21 @@
 
 [Preprint PDF](paper/main.pdf) · [LaTeX source](paper/main.tex)
 
-All nonzero invariant trilinear forms on the complex Specht module
-$[N-t,t]$ have three flattening ranks equal to the dimension $d$.
-Which sequences have tensor rank larger than every constant multiple of $d$?
+Two invariant trilinear forms on the **same complex Specht module** can have tensor ranks differing by an exponential factor. Every one-leg flattening of either form has exactly the same rank, the dimension $d$ of the module. Which feature of the form detects the gap?
 
-For $1\le t\le N/3$, take the intersection basis $F_j$ in the paper.
-Let $J$ be the last nonzero index of $T=\sum_{j=0}^J c_j F_j$ and put
-$L=J\log_2(N/t)$. One constant works for every size, all coefficients
-and every normalized spectral point $\phi$ satisfying
-$\phi(\mathrm{MM}_2)\ge 2^{9/4}$.
+For $1\le t\le N/3$, realize $[N-t,t]$ as harmonic functions on the $t$-subsets of $\{1,\ldots,N\}$. The basis form $F_j$ sums $x_A y_B z_C$ over triples in which $t-2j$ points belong to all three sets and $j$ points belong to each specified pair alone. Every nonzero invariant has a unique expansion $T=\sum_{j=0}^J c_j F_j$ with $c_J\ne0$. Given $N$ and $t$, only **the last nonzero index** is needed to decide whether rank divided by $d$ stays bounded along a sequence.
+
+Put $L=J\log_2(N/t)$. For every normalized spectral point $\phi$ with $\phi(\mathrm{MM}_2)\ge 2^{9/4}$, one absolute constant works for every size and all coefficients.
 
 $$
-5L/72-C\le\log_2(\phi(T)/d)
-\le\log_2(\widetilde R(T)/d)\le\log_2(R(T)/d)
-\le\log_2(R_{\mathrm{sym}}(T)/d)\le L+1 .
+\frac{5L}{72}-C\le\log_2\frac{\phi(T)}{d}
+\le\log_2\frac{\widetilde R(T)}{d}\le\log_2\frac{R(T)}{d}
+\le\log_2\frac{R_{\mathrm{sym}}(T)}{d}\le L+1 .
 $$
 
-Each rank ratio stays bounded exactly when $L$ does, and tends to
-infinity exactly when $L$ does. At any limiting density in $(0,1/3]$,
-the three ratios can diverge arbitrarily slowly along the same sequence.
-The common point also gives bounds on products of different forms.
+Thus each of the asymptotic, ordinary and symmetric rank ratios stays bounded exactly when $L$ does, and tends to infinity exactly when $L$ does. At any limiting density in $(0,1/3]$ all three can diverge arbitrarily slowly along the same sequence. The common point also gives bounds on products of different forms.
+
+For the exponential gap, take $N=6J$ and $t=2J$. The first form $F_0$ has $\log_2 R(F_0)=Nh(1/3)+O(\log N)$, where $h$ is binary entropy. Using an additional balanced partition estimate, the paper shows that **every** combination with $c_J\ne0$ has $\log_2 R(T)$ between $N-O(\sqrt{N\log N})$ and $N$. Both endpoint estimates also hold for the other two ranks.
 
 ## Results and hypotheses
 
