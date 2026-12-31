@@ -24,6 +24,13 @@ ratio divided by $N$. The two ranks may be chosen independently.
 
 ## Proof guide
 
+The Lean 4 proofs of the rank bounds and the exponential gap assume no
+unproved external theorems. They use the [included libraries](vendor/README.md)
+to construct the required spectral points. Only an [earlier argument](#which-spectral-inputs-are-used)
+assumes a general local limit theorem. The [axiom checks](checks/Verify.lean)
+show that each proof uses at most the three standard axioms `propext`,
+`Classical.choice` and `Quot.sound`.
+
 | Result | Main Lean declarations | Scope |
 | --- | --- | --- |
 | Two-row Specht module | [TwoRow.specht_eq](SpechtRankSeparation/Polytabloid.lean) | Equality of the polytabloid span and the harmonic kernel |
@@ -204,8 +211,8 @@ libraries in a fresh directory. A full replay always runs the declaration
 checks, including the axiom reports, even if it reuses every module.
 
 The final `verify.log` records types, proof terms and transitive axiom
-dependencies. The script checks the list of declarations and accepts
-only subsets of `propext`, `Classical.choice` and `Quot.sound`.
+dependencies. The script checks the list of declarations and rejects
+any axiom outside the three listed in the [proof guide](#proof-guide).
 Lower `--jobs` to limit memory use. Each Lean process uses two threads
 by default.
 
