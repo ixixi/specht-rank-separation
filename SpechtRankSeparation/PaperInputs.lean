@@ -1,10 +1,12 @@
 module
 public import SpechtRankSeparation.BoundaryConclusion
+public import SpechtRankSeparation.Polytabloid
+public import SpechtRankSeparation.EqualShapes
+public import SpechtRankSeparation.OutsideRelations
 public import SpechtRankSeparation.SpectralInterfaces
 public import SpechtRankSeparation.SpectralCredit
 
-/-! Known equal-shape multiplicities and the known fixed-site bound for
-unsigned partitions. The remaining spectral input is the value on MM₂. -/
+/-! The invariant basis and the fixed-site estimate for unsigned partitions. -/
 @[expose] public section
 noncomputable section
 open Real Module Finset
@@ -15,6 +17,10 @@ def Rosas : Prop :=
   ∀ N t : ℕ, 2*t ≤ N → Module.rank ℂ (Invariants N t) =
     (((t+2)/2 - ((3*t-N+1)/2) : ℕ) : Cardinal)
 
+theorem equal_multiplicity : Rosas := by
+  intro N t hn
+  rw [OrbitFlag.equal_shape hn,Outside.length,show (t+2)/2=t/2+1 by omega]
+
 theorem Rosas.length (h : Rosas) {N t : ℕ} (hn : 2*t ≤ N) :
     Module.rank ℂ (Invariants N t) = Outside.length N t := by
   rw [h N t hn,Outside.length,show (t+2)/2=t/2+1 by omega]
@@ -24,6 +30,26 @@ theorem Rosas.stable (h : Rosas) {N t : ℕ} (hn : 3*t ≤ N) :
   have hd := h.length (N := N) (t := t) (by omega)
   rw [Outside.stable hn] at hd
   simpa [finrank] using congrArg Cardinal.toNat hd
+
+theorem stable_basis {N t : ℕ} (hn : 3*t ≤ N) :
+    LinearIndependent ℂ (invariantF N t) ∧
+    Submodule.span ℂ (Set.range (invariantF N t)) = ⊤ :=
+  ⟨flag_independent hn,flag_complete hn (equal_multiplicity.stable hn)⟩
+
+theorem reduced_basis {N t : ℕ} (hn : 2*t ≤ N) :
+    LinearIndependent ℂ (Outside.basisTerm N t) ∧
+    Submodule.span ℂ (Set.range (Outside.basisTerm N t)) = ⊤ :=
+  ⟨Outside.flag_independent,Outside.flag_complete (OrbitFlag.equal_shape hn)⟩
+
+open Polynomial Outside in
+theorem relations {N t : ℕ} (hn : 2*t ≤ N) (L : Dual ℂ ℂ[X]) :
+    (∀ x y z : Harmonic N t, L (series x y z) = 0) ↔
+    ∀ i < length N t, L (factor ((3*t-N+1)/2) * X^(t-2*((3*t-N+1)/2)-2*i)) = 0 :=
+  Outside.relations (OrbitFlag.equal_shape hn) L
+
+theorem divisible {N t : ℕ} (hn : 2*t ≤ N) (x y z : Harmonic N t) :
+    Outside.factor ((3*t-N+1)/2) ∣ Outside.series x y z :=
+  Outside.divisible (OrbitFlag.equal_shape hn) x y z
 
 abbrev Sets (m : ℕ) := Bidir.Points (3*m) m
 

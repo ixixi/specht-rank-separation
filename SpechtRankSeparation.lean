@@ -1,10 +1,18 @@
-module
-public import SpechtRankSeparation.StrongMixed
-public import SpechtRankSeparation.OutsideUniform
-public import SpechtRankSeparation.OperatorOptimal
-public import SpechtRankSeparation.Sharp
-public import SpechtRankSeparation.Effective
-public import SpechtRankSeparation.BlockStandalone
-public import SpechtRankSeparation.StrongStandalone
-public import SpechtRankSeparation.OutsideRelations
-public import SpechtRankSeparation.PaperCases
+import SpechtRankSeparation.StrongMixed
+import SpechtRankSeparation.OutsideUniform
+import SpechtRankSeparation.OperatorOptimal
+import SpechtRankSeparation.Sharp
+import SpechtRankSeparation.Effective
+import SpechtRankSeparation.BlockStandalone
+import SpechtRankSeparation.StrongStandalone
+import SpechtRankSeparation.OutsideRelations
+import SpechtRankSeparation.PaperCases
+import SpechtRankSeparation.Flattenings
+import SpechtRankSeparation.PowerCoordinates
+import SpechtRankSeparation.MatrixCoordinates
+import SpechtRankSeparation.Sites.Square
+import SpechtRankSeparation.MatrixResults
+import SpechtRankSeparation.Gap
+import SpechtRankSeparation.Separation
+import SpechtRankSeparation.Pairs
+import SpechtRankSeparation.EndpointResults

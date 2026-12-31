@@ -1,5 +1,6 @@
 module
 public import SpechtRankSeparation.Paper
+public import SpechtRankSeparation.LayerIdentity
 
 /-! The scalar harmonic space, all three rank choices, and the entropy
 estimate at the exact fractional parameter in the unequal-degree case. -/
@@ -26,12 +27,53 @@ theorem dimension {N t : ℕ} (hn : 2*t ≤ N) : finrank ℂ (Harmonic N t) = d 
     simp [d]
   exact finrank_harmonic ht hn
 
-theorem flag (hd : Rosas) {N t : ℕ} (hn : 3*t ≤ N) (f : Invariants N t) (hf : f ≠ 0) :
+theorem flag {N t : ℕ} (hn : 2*t ≤ N) (f : Invariants N t) (hf : f ≠ 0) :
     ThreeInjective f.val := by
-  obtain ⟨j,c,hj,hc,he⟩ := Outside.expand (hd.length (by omega)) f hf
+  obtain ⟨j,c,hj,hc,he⟩ := Outside.expand (OrbitFlag.equal_shape hn) f hf
   rw [← he]
-  exact threeInjective (flagInput_of_orbit hn (Outside.length_iff.mp hj).1 hc
-    (orbit_spanning N t))
+  apply threeInjective
+  refine ⟨orbit_spanning _ _, Outside.nonzero hj hc,?_,?_⟩
+  · intro g hg x y z
+    exact sum_congr rfl (fun i _ => congrArg (c i * ·) (F_permutation i hg x y z))
+  · intro x y z
+    exact sum_congr rfl (fun i _ => congrArg (c i * ·) (F_cyclic i x y z))
+
+theorem padded {N t J : ℕ} (hj : J < Outside.length N t) (c : ℕ → ℂ) :
+    (∑ i, (if i.val ≤ J then c i.val else 0) •
+      Outside.basisTerm N t (i : Fin (Outside.length N t))).val = T N t J c := by
+  rw [Submodule.coe_sum]
+  simp only [Submodule.coe_smul_of_tower,Outside.basisTerm,invariantF]
+  funext x y z
+  simp only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,ite_mul,zero_mul]
+  rw [Fin.sum_univ_eq_sum_range (fun i => if i ≤ J then c i * F N t i x y z else 0)]
+  rw [← sum_filter]
+  have he : (range (Outside.length N t)).filter (fun i => i ≤ J) = range (J+1) := by
+    ext i; simp only [mem_filter,mem_range];omega
+  rw [he]
+  rfl
+
+/-- No choice of expansion changes the final index or any retained coefficient. -/
+theorem unique_index {N t J K : ℕ} {c d : ℕ → ℂ}
+    (hj : J < Outside.length N t) (hk : K < Outside.length N t)
+    (hc : c J ≠ 0) (hd : d K ≠ 0) (he : T N t J c = T N t K d) :
+    J = K ∧ ∀ i ≤ J, c i = d i := by
+  let a (i : Fin (Outside.length N t)) := if i.val ≤ J then c i.val else 0
+  let b (i : Fin (Outside.length N t)) := if i.val ≤ K then d i.val else 0
+  have ha : ∑ i, a i • Outside.basisTerm N t i = ∑ i, b i • Outside.basisTerm N t i := by
+    apply Subtype.ext
+    exact (padded hj c).trans (he.trans (padded hk d).symm)
+  have hz : ∑ i, (a i - b i) • Outside.basisTerm N t i = 0 := by
+    rw [← sub_eq_zero,← sum_sub_distrib] at ha
+    exact (sum_congr rfl fun i _ => sub_smul (a i) (b i) (Outside.basisTerm N t i)).trans ha
+  have hab (i) : a i = b i :=
+    sub_eq_zero.mp (Fintype.linearIndependent_iff.mp Outside.flag_independent _ hz i)
+  have hJK : J = K := by
+    rcases lt_trichotomy J K with h|h|h
+    · exact False.elim (hd (by simpa [a,b,h.not_ge] using (hab ⟨K,hk⟩).symm))
+    · exact h
+    exact False.elim (hc (by simpa [a,b,h.not_ge] using hab ⟨J,hj⟩))
+  subst K
+  exact ⟨rfl,fun i hi => by simpa [a,b,hi] using hab ⟨i,by omega⟩⟩
 
 theorem ranks {φ : Point} (h : φ.MatrixTwo)
     (R : Entry → ℝ) (hr : R = arank ∨ R = rank ∨ R = symRank) (x : ℕ → Entry) :

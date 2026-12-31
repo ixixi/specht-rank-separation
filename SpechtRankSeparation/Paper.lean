@@ -4,8 +4,7 @@ public import SpechtRankSeparation.Appendix
 public import SpechtRankSeparation.EndpointMargins
 public import SpechtRankSeparation.LabelBounds
 
-/-! The conclusions as applied to general spectral points. Only the
-expansion of an arbitrary invariant needs the external dimension formula. -/
+/-! The conclusions for general spectral points and arbitrary invariant forms. -/
 @[expose] public section
 noncomputable section
 open Real Filter Topology
@@ -52,7 +51,7 @@ theorem mixed :
     (sub_le_sub_left (mul_le_mul_of_nonneg_right (le_max_right C D) (Nat.cast_nonneg _)) _))
     (mul_nonneg (by positivity) hd)
 
-theorem separation_invariant (hd : Rosas) :
+theorem separation_invariant :
     ∃ C : ℝ, ∀ φ : Point, φ.MatrixTwo → ∀ {N t : ℕ}, 1 ≤ t → 3*t ≤ N →
     ∀ f : Invariants N t, f ≠ 0 → ∃ e : Entry,
       e.N = N ∧ e.t = t ∧ T N t e.J e.c = f.val ∧ ThreeInjective f.val ∧
@@ -62,7 +61,7 @@ theorem separation_invariant (hd : Rosas) :
       logb 2 (rank e / e.dim) ≤ logb 2 (symRank e / e.dim) ∧
       logb 2 (symRank e / e.dim) ≤ scale₂ e + 1 := by
   obtain ⟨C,hC⟩ := Strong.separation_invariant
-  exact ⟨C,fun _ h _ _ ht hn => hC _ (Point.fixed h) ht hn (hd.stable hn)⟩
+  exact ⟨C,fun _ h _ _ ht hn => hC _ (Point.fixed h) ht hn (equal_multiplicity.stable hn)⟩
 
 theorem ratio_scales (h : φ.MatrixTwo)
     (R : Entry → ℝ) (hr : ∀ e, φ.value e ≤ R e ∧ R e ≤ symRank e) (x : ℕ → Entry) :
@@ -89,7 +88,7 @@ theorem effective (h : φ.MatrixTwo) (e : Entry) :
     Bounds φ (scale₂ e / 17 - 1000) e :=
   Effective.separation (Point.orderPoint h) φ.arank_bound e
 
-theorem effective_invariant (hd : Rosas) (h : φ.MatrixTwo)
+theorem effective_invariant (h : φ.MatrixTwo)
     {N t : ℕ} (ht : 1 ≤ t) (hn : 3*t ≤ N) (f : Invariants N t) (hf : f ≠ 0) :
     ∃ e : Entry, e.N = N ∧ e.t = t ∧ T N t e.J e.c = f.val ∧ ThreeInjective f.val ∧
     scale₂ e / 17 - 1000 ≤ logb 2 (φ.value e / e.dim) ∧
@@ -97,7 +96,7 @@ theorem effective_invariant (hd : Rosas) (h : φ.MatrixTwo)
     logb 2 (arank e / e.dim) ≤ logb 2 (rank e / e.dim) ∧
     logb 2 (rank e / e.dim) ≤ logb 2 (symRank e / e.dim) ∧
     logb 2 (symRank e / e.dim) ≤ scale₂ e + 1 :=
-  Effective.separation_invariant (Point.orderPoint h) φ.arank_bound ht hn (hd.stable hn) f hf
+  Effective.separation_invariant (Point.orderPoint h) φ.arank_bound ht hn (equal_multiplicity.stable hn) f hf
 
 theorem sharp (hl : LiuSites ψ) :
     ∃ C : ℝ, ∀ e : Entry, e.N = 6*e.J →
@@ -148,7 +147,7 @@ theorem extended (h : φ.MatrixTwo) (hl : LiuSites ψ) :
       logb 2 (Outside.symRank e / e.dim) ≤ Outside.scale₂ e + logb 2 (33/16) :=
   Outside.separation (Point.outside h) (BoundaryWork.input hl.toLiu)
 
-theorem extended_invariant (hd : Rosas) (h : φ.MatrixTwo) (hl : LiuSites ψ) :
+theorem extended_invariant (h : φ.MatrixTwo) (hl : LiuSites ψ) :
     ∃ C : ℝ, ∀ {N t : ℕ}, 1 ≤ t → 50*t ≤ 17*N →
       ∀ f : Invariants N t, f ≠ 0 →
       ∃ e : Outside.Data, e.N = N ∧ e.t = t ∧ T N t e.J e.c = f.val ∧ ThreeInjective f.val ∧
@@ -159,7 +158,7 @@ theorem extended_invariant (hd : Rosas) (h : φ.MatrixTwo) (hl : LiuSites ψ) :
   obtain ⟨C,hC⟩ := Outside.separation_invariant (Point.outside h) (BoundaryWork.input hl.toLiu)
   refine ⟨C,?_⟩
   intro N t ht hn
-  exact hC ht hn (hd.length (by omega))
+  exact hC ht hn (equal_multiplicity.length (by omega))
 
 theorem extended_scales (h : φ.MatrixTwo) (hl : LiuSites ψ) (R : Outside.Data → ℝ)
     (hr : R = Outside.arank ∨ R = Outside.rank ∨ R = Outside.symRank) (x : ℕ → Outside.Data) :

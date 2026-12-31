@@ -9,7 +9,7 @@
 \usepackage[colorlinks,allcolors=ink]{hyperref}
 
 \newcommand{\PaperTitle}{Tensor Rank along the Invariant Flag of Two-Row Specht Modules}
-\newcommand{\VersionDate}{30 December 2026}
+\newcommand{\VersionDate}{31 December 2026}
 \hypersetup{pdftitle={\PaperTitle},pdfauthor={YURI ODAGIRI},pdfsubject={Preprint}}
 \title{\bfseries Tensor Rank along the Invariant Flag\\of Two-Row Specht Modules}
 \author{\href{https://orcid.org/0009-0001-2250-1784}{YURI ODAGIRI}}
@@ -153,11 +153,13 @@ characterize a worst-case exponent by maximizing ordinary rank over
 invariant Specht tensors with a fixed bound on the number of rows.
 We fix three equal two-row shapes at each size and compare each form
 with its own flattening rank. The dimension of the invariant space
-follows from the two-row Kronecker coefficient formula of
-Rosas~\cite[Corollary~5]{Rosas}.
+is the equal-shape case of the two-row Kronecker coefficient formula
+of Rosas~\cite[Corollary~5]{Rosas}. We give a direct proof using
+completion sums and complementary subsets.
 
-For $t=2$ the inputs are symmetric zero-diagonal matrices with zero
-row sums. The cyclic sum $\operatorname{tr}(XYZ)$ gives $F_1$, and
+For $t=2$ write $X_{ij}=x_{\{i,j\}}$ for $i\ne j$ and $X_{ii}=0$.
+The completion equations are exactly the zero row sums of this
+symmetric matrix. The cyclic sum $\operatorname{tr}(XYZ)$ gives $F_1$, and
 $\sum_{\alpha\ne\beta}X_{\alpha\beta}Y_{\alpha\beta}Z_{\alpha\beta}$
 gives $2F_0$. Both contractions occur in the replicon interaction of
 Pimentel, Temesv\'ari and De~Dominicis~\cite[Eqs.~(26) and~(38)]{PTD}.
@@ -202,16 +204,13 @@ $\|Ux\|^2=\|Dx\|^2+(n-2k)\|x\|^2$.
 \end{proof}
 
 It follows that $D_t$ is onto for $1\le t\le n/2$, giving $d(n,t)$.
-In the multiplicity-free decomposition of $M_{n,t}$ the constituents
-are $[n-i,i]$ for $0\le i\le t$ (Young's rule, see
-\cite[\S9.1]{FM}). The equivariant surjection removes exactly the
-constituents with $i<t$. This proves the identification used above.
+The usual identification of this kernel by Young's rule
+(see \cite[\S9.1]{FM}) also follows from the orbit argument below.
 Products of harmonic functions on disjoint sets define harmonic functions
 at the sum of their degrees by extension by zero outside the prescribed
 sizes. Every completion sum is zero or reduces to one local completion sum.
 
-We give an elementary proof of the part of irreducibility needed for
-the rank estimates. It requires only the completion equations.
+The completion equations also give the following form of irreducibility.
 
 \begin{lemma}\label{lem:orbit}
 The orbit of any nonzero $x\in H_{N,t}$ spans $H_{N,t}$.
@@ -236,6 +235,45 @@ fixed as well and thus a multiple of $X$. This contradicts
 $\overline{Y}\cdot Y>0$.
 \end{proof}
 
+\paragraph{Identification with the Specht module.}
+Identify a tabloid with its bottom row, a $t$-set. In a tableau of
+shape $(N-t,t)$ write $a_i,b_i$ for the bottom and top entries in the
+$i$th two-box column. The polytabloid has coefficient
+\[
+ \prod_{i=1}^t(\mathbf 1_{a_i\in S}-\mathbf 1_{b_i\in S})
+\]
+at a $t$-set $S$. Indeed the column alternation chooses one entry
+in each pair, with a minus sign for each swap. Every $(t-1)$-set misses
+a pair. Only the two completions in that pair can contribute, and
+they cancel. The polytabloid is therefore harmonic, and its coefficient
+at the original bottom row is one. Since the Specht module is the
+span of the polytabloids, Lemma~\ref{lem:orbit} gives equality with
+$H_{N,t}$ for $2t\le N$, including the empty product when $t=0$.
+
+\paragraph{Spanning by intersection forms.}
+We first show that the full list in \eqref{eq:F} spans the invariant
+space at every size. Extend an invariant form to the permutation module
+by any linear retraction onto $H_{N,t}$ in each argument. Expand in
+coordinates and average over simultaneous permutations. On restriction
+to $H_{N,t}$ this recovers the original form, so it suffices to consider
+the orbit sums
+\[
+ W(A,B,C)=\sum_{\sigma\in S_N} x_{\sigma A}y_{\sigma B}z_{\sigma C}.
+\]
+Suppose $i\in A\setminus(B\cup C)$ and put $A'=A\setminus\{i\}$.
+The completion sum gives
+$\sum_{j\notin A'}W(A'\cup\{j\},B,C)=0$.
+Each $j$ outside $A'\cup B\cup C$ gives the original summand by
+transposing $i,j$. There is at least one such $j$. Every other
+summand has a strictly smaller union. The same argument applies to
+the other two sets.
+
+Induction leaves triples with no point in just one set. The three
+pair-only regions then have equal size $j$ and the common region
+has size $t-2j$. Any two quadruples of disjoint regions with those
+sizes are related by a permutation, by matching the regions separately.
+Thus each surviving orbit sum is a multiple of $F_j$.
+
 \begin{proposition}\label{prop:flag}
 When $3t\le N$, the forms $F_j$ in \eqref{eq:F} form a basis of all
 invariant trilinear forms. Their span through $J$ equals the span of
@@ -255,10 +293,8 @@ $t-2J$ disjoint triples and put $(1,1,-2)$ in all legs on each triple.
 These use $3t$ points. Take products. On each two-point set a surviving
 term must use the same point twice, and on each triple it must use the
 same point three times. Thus only $F_J$ contributes and its value is
-$2^{3J}(-6)^{t-2J}$. By \cite[Corollary~5]{Rosas} with all three
-second parts equal to $t$ and $3t\le N$, the endpoints
-in the multiplicity formula are $x=0$ and $y=\lceil(t+1)/2\rceil$.
-Thus the invariant dimension is $\fl{t/2}+1$. This proves the basis assertion. The kernel of contraction
+$2^{3J}(-6)^{t-2J}$. Together with spanning, this gives dimension
+$\fl{t/2}+1$ and proves the basis assertion. The kernel of contraction
 in each leg is invariant and proper, hence zero by Lemma~\ref{lem:orbit}.
 
 For $x\in H_{N,t}$ set $P_x(X)=\sum_A x_A\prod_{i\in A}X_i$.
@@ -313,7 +349,13 @@ is polynomial.
 \paragraph{Matrix multiplication input.}
 Let $\MM_q$ denote the trace product $\operatorname{tr}(XYZ)$ on
 $q$-by-$q$ matrices. We use $\arank(\MM_2)\ge 2^{9/4}$ over $\C$,
-the lower direction of \cite[Corollary~1.2]{MM}. Duality supplies
+the lower direction of \cite[Corollary~1.2]{MM}. To see the
+connection with the circuit exponent, index rows and columns by
+binary words of length $k$. Then $\MM_2^{\bs k}$ is $\MM_{2^k}$
+with the third edge transposed to read the output position. A
+decomposition of length less than $(2^k)^{9/4}$ for any $k\ge1$
+would give an exponent strictly below $9/4$ by recursive block
+multiplication. Duality supplies
 a point with $\spm(\MM_2)\ge2^{9/4}$. Fix any such point and put
 $\omega_{\spm}=\log\spm(\MM_2)$. Since $\MM_u\bs\MM_v=\MM_{uv}$
 up to reindexing and smaller matrices embed in larger ones, sandwiching
@@ -344,6 +386,20 @@ $\binom{m+2}{2}\le(m+1)^2$, this proves \eqref{eq:liu}
 for the same point at every $m$. The numerical bound on asymptotic
 rank alone would allow the point to vary. We do not identify $\spt$
 with $\spm$.
+
+Here is a useful way to obtain the same bound from a cyclically
+invariant point. Let $E$ be the array on three bits supported, with
+value one, at $100,010,001$. Suppose that cyclic permutation of the
+legs preserves $\spt$ and that $\spt(E)\ge2$. The full array of ordered
+partitions of $m$ elements then has value at least $2^m$, by taking
+$m$ copies of $E$. Split this array by the three Hamming weights $(a,b,c)$ with $a+b+c=m$. By subadditivity one
+of the $\binom{m+2}2$ parts has value at least
+$2^m/\binom{m+2}2$. This part is a restriction of the partition array on
+$m$ elements with part sizes $a,b,c$. Take its product with the two
+cyclic permutations. This is a restriction of $B_m$ to prescribed
+part sizes on three successive blocks of $m$ elements. Thus
+$\spt(B_m)\ge(2^m/\binom{m+2}2)^3$, as required. Appendix~\ref{sec:sites}
+constructs such a point from a spectral plane.
 
 We recall the finite separation lemma of
 OpenAI~\cite[Proposition~3.1]{Finite}. We give its Fourier proof to
@@ -945,8 +1001,7 @@ and the upper bound in \eqref{eq:main} makes them all at most $B_N$.
 \section{The sharp exponent at the last layer}\label{sec:corner}
 
 \begin{theorem}\label{thm:sharp}
-With the additional balanced partition estimate \eqref{eq:liu},
-let $N=6J$ and $t=2J$. For every $T$ with $c_J\ne0$,
+Let $N=6J$ and $t=2J$ with $J\ge1$. For every $T$ with $c_J\ne0$,
 \[
  6J-O(\sqrt{J\log(J+1)})\le\log\arank(T)
  \le\log R(T)\le\log\srank(T)\le6J .
@@ -954,8 +1009,15 @@ let $N=6J$ and $t=2J$. For every $T$ with $c_J\ne0$,
 For $F_0$ all three logarithms are $6J h(1/3)+O(\log(J+1))$.
 \end{theorem}
 
-The lower bound here uses the point $\spt$ and is independent of
-\eqref{eq:pairs}. First we explain which coefficients the two
+Choose $R_1$ and $R_2$ independently from
+$\arank,R,\srank$. Subtracting the two logarithmic estimates gives
+\begin{equation}\label{eq:gap}
+ \lim_{J\to\infty}\frac1{6J}\log
+ \frac{R_1(F_J^{6J,2J})}{R_2(F_0^{6J,2J})}=1-h(1/3)>0 .
+\end{equation}
+The lower bound at the last layer uses the point $\spt$
+from \eqref{eq:liu} and is independent of \eqref{eq:pairs}.
+First we explain which coefficients the two
 restrictions used in its proof can access.
 
 \subsection{Two operators and the shortest uniform length}
@@ -1210,9 +1272,18 @@ full list of coefficients are given by
 \end{equation}
 \end{proposition}
 \begin{proof}
-The endpoints in \cite[Corollary~5]{Rosas} are $x=e$ and
-$y=\lceil(t+1)/2\rceil$, giving dimension $\max(0,D_*+1)$.
-For independence observe that $J\le D_*$ is equivalent to
+The full list spans by Section~\ref{sec:flag}. The triangular change of
+basis there remains valid at the origin by clearing the denominator
+in \eqref{eq:Bernoulli}. Thus $G_{t+j}$ for $0\le j\le\fl{t/2}$
+also span. Translation invariance of $P_x$ gives
+$\ell_{S^c}(x)=P_x(\mathbf1-\mathbf1_S)=(-1)^t\ell_S(x)$, so
+\[
+ G_{N-s}=(-1)^tG_s .
+\]
+Terms with $s<t$ vanish. For $2s=N$ and $t$ odd the middle term
+also vanishes. Hence only the indices $s=t+J$ satisfying
+\eqref{eq:admissible} below are needed. This gives dimension at most
+$\max(0,D_*+1)$, including the empty flag. Indeed $J\le D_*$ is equivalent to
 \begin{equation}\label{eq:admissible}
  2J\le t,\quad 2t+2J\le N,\quad
  2t+2J=N\ \Longrightarrow\ t\ \text{even}.
@@ -1229,6 +1300,8 @@ empty product. Now reserve $6J$ points for the two-point pairings of
 Proposition~\ref{prop:flag}. On the remainder $(m,s)=(N-6J,t-2J)$
 the diagonal test works by \eqref{eq:admissible}. Thus any proposed
 relation with last index $J\le D_*$ gives a nonzero evaluation.
+This proves equality in the dimension bound, in agreement with
+\cite[Corollary~5]{Rosas} at $x=e$ and $y=\lceil(t+1)/2\rceil$.
 
 To describe all relations, assume $D_*\ge0$, as otherwise every
 coefficient is zero. Direct evaluation on the quartet above gives
@@ -1287,8 +1360,8 @@ at least half the sets.
 \subsection{Uniform separation with the reduced index}
 
 \begin{theorem}\label{thm:extended}
-Assume \eqref{eq:pairs} and \eqref{eq:liu}. For $1\le t\le17N/50$
-and any nonzero invariant trilinear form, define $J$ using
+For $1\le t\le17N/50$ and any nonzero invariant trilinear form,
+define $J$ using
 Proposition~\ref{prop:reduced} and $L=J\log(N/t)$. Then for an
 absolute $C'$,
 \[
@@ -1300,6 +1373,7 @@ All three flattenings have rank $d$. Corollary~\ref{cor:bounded}
 holds throughout this range.
 \end{theorem}
 \begin{proof}
+Fix points as in \eqref{eq:pairs} and \eqref{eq:liu}.
 The argument for Lemma~\ref{lem:orbit} applies when $2t\le N$.
 The triangular comparison in \eqref{eq:Bernoulli} still works at
 the origin because $(1+u)^{N-3t}$ has constant term one.
@@ -1558,33 +1632,160 @@ by $\ln2$ gives \eqref{eq:effective}.
 \end{proof}
 
 \clearpage
+\section{One point for all balanced partitions}\label{sec:sites}
+
+We describe the route used in the formalization of \eqref{eq:liu}.
+It uses a spectral plane over $\C$. In particular, we give the step
+that makes a single point cyclically invariant without assuming symmetry
+of the given plane.
+
+\paragraph{Planar prices.}
+Write $H(T;p)$ for the price of a tensor $T$ with its legs at a tuple
+$p$ of sites. We use the spectral placement laws of \cite{Geometry}
+and the corresponding formal results in \cite{Books}. On a fixed set
+of distinct sites the price of a nonzero tensor is the logarithm of a
+normalized spectral point multiplied by the price of a common binary
+label. The price of a binary wire is its length. Placing several legs
+at the same site groups them together. We use joint convexity of
+prices, including convexity along configurations in which every site
+moves by the same fraction of its geodesic. A compatible system on the
+plane exists by \cite[Theorem~1.1]{Geometry}. Its Lean construction
+uses the non-tree wire metric of \cite{Books}.
+
+Prices are invariant under simultaneous translation. Indeed, compare
+$p+t$ with the placement of all legs at $t$, whose price is zero.
+The cost of moving the legs gives the uniform upper bound
+$\sum_i\|p_i\|\log\dim V_i$ for leg spaces $V_i$. A convex function
+on a line bounded above is constant.
+
+\paragraph{Reflecting a triangle.}
+The grid construction in \cite{Books} gives two isometric copies
+$b,c$ of $[-2,2]^2$ in a common price space with price $Q$. The
+copies agree on $[-1,1]^2$. Write $d$ for the distance in the
+ambient space. For any tuple $X$ in the larger square, any tensor $T$
+on these sites, $e=(1,0)$ and $p=(1,t)$ with $|t|\le1$, we use
+\[
+ \begin{aligned}
+ Q(T;b\circ X)&=Q(T;c\circ X)=2H(T;X/2),\\
+ d\bigl(b(p+re),c(p+se)\bigr)&=r+s\qquad(0\le r,s\le1).
+ \end{aligned}
+\]
+For the first identity, on each finite grid place $T$ on its specified
+sites and add one-dimensional legs at the unused sites. The formula
+for a single copy in the doubled grid sums three prices. In two
+placements the sites are $X/2$, and in the third they all coincide.
+Passing to the metric limit preserves the identity by the movement
+bound. The second identity is the case of matching outward normals
+in the facet comparison for doubled cubes. The corresponding declarations are
+\code{Sites.grid\_private}, \code{Sites.limit\_private} and
+\code{Sites.chart\_across}.
+
+Take sites $x_i=(u_i,v_i)$ with $|u_i|\le1/16$, $|v_i|\le1/2$, and
+$y_i=(-u_i,v_i)$. Put $X_i(a)=2x_i+(1+a)e$ and
+$Y_i(a)=2y_i+(1+a)e$. In the three configurations
+\[
+ B=b\circ X(1/2),\qquad M=b\circ X(1/4),\qquad D=c\circ Y(1/2)
+\]
+the three successive distances $B_iM_i,M_iD_i,B_iD_i$ are respectively
+$1/4,3/4,1$. Convexity therefore gives
+\[
+ 2H(T;x)=Q(T;M)\le\tfrac34Q(T;B)+\tfrac14Q(T;D)
+          =\tfrac32 H(T;x)+\tfrac12H(T;y).
+\]
+Reflecting twice gives equality. Apply this to the three vertices
+$(1/16,0),(-1/16,0),(0,\sqrt3/16)$. The reflection exchanges the
+first two vertices. Applying the same argument to prices pulled back
+by the rotation cycling these vertices gives another transposition.
+The normalized point at this triangle is consequently invariant under
+cyclic permutation of the legs.
+
+\newpage
+\paragraph{Price of the three-bit tensor.}
+For $E$ as in Section~\ref{sec:prices}, let $h(x,y,z)=H(E;x,y,z)$
+and write $a=d(x,y)$, $b=d(y,z)$, $c=d(z,x)$, $L=(a+b+c)/2$.
+We have $c\le h(x,y,z)\le L$. The wire from $x$ to $z$ is a
+restriction. In the other direction $E$ is a degeneration of a common
+binary label, whose price is at most the half-perimeter.
+
+For clarity, the four-site inequality of \cite[Lemma~3.1]{Liu} used here is
+\[
+ h(x,j,k)+d(i,j)\le h(x,i,j)+h(i,j,k).
+\]
+Here is the coefficient calculation. On the product of the two copies
+of $E$ on the right, apply $|0\rangle\mapsto|0\rangle$,
+$|1\rangle\mapsto t|1\rangle$ at $x,k$, for $t\ne0$. On the two
+interior legs use the following images of the four basis vectors,
+in the order $00,01,10,11$ with the first bit from the first copy.
+\[
+ \begin{array}{c|cccc}
+  i & |0\rangle & t^{-1}|1\rangle & t^{-1}|1\rangle & 0\\
+  j & |01\rangle & t^{-1}|00\rangle &
+       t|11\rangle-t^{-1}|00\rangle & |10\rangle .
+ \end{array}
+\]
+The output is polynomial with only a constant term and a term of
+degree two. In the constant term, the bit at $i$ and the second
+bit at $j$ agree. For either value of this bit the remaining tensor
+on $x,j,k$ is $E$, except for a minus sign on $001$ when the common
+bit is zero. Copy the bit to $k$ and correct the sign there. The price
+increase is at most the cost of a common bit at $i,j,k$ less $d(i,j)$,
+by the label copying inequality of \cite{Books}. The common bit remains
+in the output. Cancelling its price proves the inequality.
+
+Set $u_n=x+n(z-x)$ and $w_n=y+n(z-x)$. Apply the inequality to
+$(x,u_n,w_n,u_{n+1})$ and $(x,w_n,u_{n+1},w_{n+1})$. By translation
+the first small triangle has price $h(x,y,z)$ and the second has price
+at most $L$. Starting with $h(x,x,y)\le a$ gives
+\[
+ nc-a\le d(x,w_n)\le h(x,u_n,w_n)
+ \le a+n\bigl(h(x,y,z)+L-a-b\bigr).
+\]
+Thus $n(L-h(x,y,z))\le 2a$ for every $n$, proving equality with $L$.
+The common binary label has the same price. In particular, at the
+fixed triangle the normalized point assigns at least $2$ to $E$.
+The three-block argument of Section~\ref{sec:prices} now applies
+simultaneously for all $m$.
+
+\clearpage
 \section*{Verification and scope}\label{sec:formal}
 The Lean project is identified by
 \url{https://github.com/ixixi/specht-rank-separation}.
 The following names are relative to \code{SpechtRankSeparation}.
 The formalization uses natural logarithms internally.
 
-See \code{Paper.lean} and \code{PaperCases.lean}. Starting from
-\eqref{eq:T}, \code{Paper.separation} proves \eqref{eq:main} with
-one constant chosen before the point. \code{Paper.mixed} gives the
-same constant for mixed products. The sequence statements follow
-in \code{Paper.ranks} and \code{Paper.slow}.
+The declaration \code{ArrayDuality.maximum} proves the maximum
+formula for arbitrary finite arrays, with direct sum additivity
+required of the maximizing point. The module \code{PowerCoordinates}
+extends a decomposition on basis tuples to multilinear maps.
+Its \code{duality} and \code{limit} give the two formulas for $\arank$
+in the definitions used here.
 
-A \code{Point} satisfies general laws for finite arrays of arbitrary
-shape. These include monotonicity under linear substitutions, the
-diagonal values, subadditivity and multiplicativity. The only
-extra numerical input for \eqref{eq:main} is the lower bound on
-$\spm(\MM_2)$. Lean proves \eqref{eq:pairs}, the polynomial
-interpolation argument and domination by asymptotic rank.
+In \code{MatrixCoordinates.rankLE} the third edge is transposed to
+obtain the coefficient equations of matrix multiplication.
+The \code{OAI.LinearAlgebra.MatrixExponent} modules give the lower bound
+of \cite{MM} and the finite rank criterion. The proof in
+\code{Paper.matrix\_point} then constructs the required point.
+In \code{Paper.separation} one constant works for every eligible point.
+The declaration \code{Paper.uniform} uses the same constant for products,
+and \code{Paper.uniform\_invariant} includes the effective estimate
+for all nonzero invariant forms in the stable range.
+The rank criteria and slow divergence are \code{Paper.rank\_scales}
+and \code{Paper.slow\_ranks}.
+
+A \code{Point} satisfies monotonicity, the diagonal laws,
+subadditivity and multiplicativity. These suffice for \eqref{eq:pairs},
+interpolation and domination by asymptotic rank.
+The declaration \code{Fourier.finite\_separation} gives the polynomial
+family of Lemma~\ref{lem:labels} for arbitrary rectangular arrays.
 \code{Point.active} chooses the three maps before the point.
 \code{Bidir.blockbound} and \code{Point.credit} retain the
 intermediate values in \eqref{eq:blockbound} and \eqref{eq:credit}.
-\code{Paper.effective} uses the same point with vectors and weights
-that may vary across copies.
 
-For the sharp bound, \code{Paper.LiuSites} takes the estimate of
-Section~\ref{sec:prices} on the unsigned partition array at one
-fixed point. Lean derives \eqref{eq:liu} and proves
+The declaration \code{Paper.partition\_point} supplies one point for
+all balanced partitions. It uses the non-tree metric over $\C$ from
+\code{SpectralBooks.EveryField}, the reflection argument in
+\code{Sites.Square} and the three-block estimate in \code{Sites.Balance}.
+Lean derives \eqref{eq:liu} and proves
 Lemma~\ref{lem:corner}. This includes the unequal-degree estimate,
 the harmonic projections and lifts, and the recursion for $W_b$.
 \code{Operator.classification}, \code{Operator.exact\_length} and
@@ -1593,18 +1794,23 @@ All words of a given length use the same last two maps.
 
 \code{BoundaryWork.relative\_recovery} bounds $R(E)$ from above
 and $\spt(S)$ from below by $\spt(W_{t'})/2$. \code{BoundaryWork.input}
-packages the bound as \code{BoundaryInput}. \code{Paper.sharp} uses only the
-partition point. In Theorem~\ref{thm:extended}, \code{Paper.middle}
-retains the matrix point value for $1/3\le t/N\le17/50$ and $6J/N\le47/50$
-once $J$ is sufficiently large. \code{Paper.extended} and
-\code{Paper.extended\_scales} use both points.
+packages the bound as \code{BoundaryInput}. The declarations
+\code{Paper.endpoint} and \code{Paper.exponential\_gap} use only the
+partition point. The declaration \code{Paper.middle} retains the
+matrix point value when $1/3\le t/N\le17/50$, $6J/N\le47/50$
+and $J$ is sufficiently large.
+Both points enter \code{Paper.extension\_invariant}
+for arbitrary invariant forms and \code{Paper.extension\_scales}
+for the rank criteria.
 
-For arbitrary invariant forms, the additional input
-\code{Paper.Rosas} is the equal-shape multiplicity formula.
-Lean checks the length of the basis, its stable specialization,
-the triangular cube expansion and the relations in
-\eqref{eq:divisible}. The identification with the Specht module
-and the existence of the spectral points are external.
+The identification with the Specht module is \code{TwoRow.specht\_eq}.
+The orbit sums and the complement identity give
+\code{OrbitFlag.equal\_shape}, which proves \code{Paper.Rosas}.
+The declarations \code{Paper.stable\_basis} and \code{Paper.reduced\_basis}
+cover all invariant forms. All three flattening ranks
+are in \code{Paper.flattening\_ranks}. The declaration \code{Paper.unique\_index}
+checks uniqueness of the expansion, and \code{Paper.relations} and \code{Paper.divisible}
+give \eqref{eq:divisible} and completeness of the relations.
 The constants $C,C'$ remain unspecified. We make no optimality
 claim for the coefficients in the separation bounds.
 
@@ -1646,8 +1852,18 @@ permanent and determinant},
 \href{https://hexagonmath.org/pdf/2611.00994v2}{Hexagon 2611.00994v2},
 26 November 2026.
 
+\bibitem{Geometry}
+OpenAI (with community contributions),
+\href{https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}{\emph{Euclidean geometry in the asymptotic spectrum of tensors}},
+preprint, 10 December 2026.
+
+\bibitem{Books}
+OpenAI, \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/LinearAlgebra/SpectralBooks}{\emph{SpectralBooks}},
+Lean sources for spectral placement prices, grid extension,
+and label copying, revision \code{0364b3e0}.
+
 \bibitem{Finite}
-OpenAI, \href{https://raw.githubusercontent.com/openai/math/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/build/paper.tex}{\emph{An upper bound of $9/4$ for the matrix multiplication exponent}},
+OpenAI, \href{https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/build/paper.tex}{\emph{An upper bound of $9/4$ for the matrix multiplication exponent}},
 preprint, 2 October 2026.
 
 \bibitem{MM}
