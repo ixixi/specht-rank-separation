@@ -1640,8 +1640,9 @@ that makes a single point cyclically invariant without assuming symmetry
 of the given plane.
 
 \paragraph{Planar prices.}
-Write $H(T;p)$ for the price of a tensor $T$ with its legs at a tuple
-$p$ of sites. We use the spectral placement laws of \cite{Geometry}
+Write $H(T;p)$ for the price of a nonzero tensor $T$ with its legs
+at a tuple $p$ of sites. The zero tensor has spectral value zero at
+every placement. We use the spectral placement laws of \cite{Geometry}
 and the corresponding formal results in \cite{Books}. On a fixed set
 of distinct sites the price of a nonzero tensor is the logarithm of a
 normalized spectral point multiplied by the price of a common binary
@@ -1662,8 +1663,8 @@ on a line bounded above is constant.
 The grid construction in \cite{Books} gives two isometric copies
 $b,c$ of $[-2,2]^2$ in a common price space with price $Q$. The
 copies agree on $[-1,1]^2$. Write $d$ for the distance in the
-ambient space. For any tuple $X$ in the larger square, any tensor $T$
-on these sites, $e=(1,0)$ and $p=(1,t)$ with $|t|\le1$, we use
+ambient space. For any tuple $X$ in the larger square, any nonzero
+tensor $T$ on these sites, $e=(1,0)$ and $p=(1,t)$ with $|t|\le1$, we use
 \[
  \begin{aligned}
  Q(T;b\circ X)&=Q(T;c\circ X)=2H(T;X/2),\\
@@ -1680,7 +1681,7 @@ in the facet comparison for doubled cubes. The corresponding declarations are
 \code{Sites.grid\_private}, \code{Sites.limit\_private} and
 \code{Sites.chart\_across}.
 
-Take sites $x_i=(u_i,v_i)$ with $|u_i|\le1/16$, $|v_i|\le1/2$, and
+Take three sites $x_i=(u_i,v_i)$ with $|u_i|\le1/16$, $|v_i|\le1/2$, and
 $y_i=(-u_i,v_i)$. Put $X_i(a)=2x_i+(1+a)e$ and
 $Y_i(a)=2y_i+(1+a)e$. In the three configurations
 \[
@@ -1707,7 +1708,7 @@ We have $c\le h(x,y,z)\le L$. The wire from $x$ to $z$ is a
 restriction. In the other direction $E$ is a degeneration of a common
 binary label, whose price is at most the half-perimeter.
 
-For clarity, the four-site inequality of \cite[Lemma~3.1]{Liu} used here is
+We adapt the uncrossing step in \cite[proof of Lemma~3.1, Eq.~(4)]{Liu} to four sites.
 \[
  h(x,j,k)+d(i,j)\le h(x,i,j)+h(i,j,k).
 \]
