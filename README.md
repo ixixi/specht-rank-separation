@@ -4,6 +4,8 @@
 
 Two invariant trilinear forms on the **same complex Specht module** can have tensor ranks differing by an exponential factor. Every one-leg flattening of either form has exactly the same rank, the dimension $d$ of the module. Which feature of the form detects the gap?
 
+**Lean 4 formalization.** Every theorem, lemma, proposition and corollary in this paper has a Lean proof under its stated hypotheses. The proofs assume no unproved external theorems. The [axiom checks](checks/Verify.lean) report no transitive axiom dependencies beyond `propext`, `Classical.choice` and `Quot.sound`.
+
 For $1\le t\le N/3$, realize $[N-t,t]$ as harmonic functions on the $t$-subsets of $\lbrace 1,\ldots,N\rbrace$. The basis form $F_j$ sums $x_A y_B z_C$ over triples in which $t-2j$ points belong to all three sets and $j$ points belong to each specified pair alone. Every nonzero invariant has a unique expansion $T=\sum_{j=0}^J c_j F_j$ with $c_J\ne0$. Given $N$ and $t$, only **the last nonzero index** is needed to decide whether rank divided by $d$ stays bounded along a sequence.
 
 Put $L=J\log_2(N/t)$. Spectral duality and the lower bound for matrix multiplication give a normalized spectral point $\phi$ with $\phi(\mathrm{MM}_2)\ge 2^{9/4}$. One absolute constant works for every such point, every size and all coefficients.
@@ -24,12 +26,10 @@ ratio divided by $N$. The two ranks may be chosen independently.
 
 ## Proof guide
 
-The Lean 4 proofs of the rank bounds and the exponential gap assume no
-unproved external theorems. They use the [included libraries](vendor/README.md)
-to construct the required spectral points. Only an [earlier argument](#which-spectral-inputs-are-used)
-assumes a general local limit theorem. The [axiom checks](checks/Verify.lean)
-show that each proof uses at most the three standard axioms `propext`,
-`Classical.choice` and `Quot.sound`.
+The [included libraries](vendor/README.md) supply the results used to
+construct spectral points for matrix multiplication and for balanced partitions.
+The two points may differ. The [earlier argument](#which-spectral-inputs-are-used)
+that assumes a general local limit theorem is separate from the paper’s proofs.
 
 | Result | Main Lean declarations | Scope |
 | --- | --- | --- |
@@ -85,8 +85,7 @@ proves the required symmetry by reflection in the spectral plane.
 [Strip](SpechtRankSeparation/Sites/TrianglePrices/Strip.lean) proves
 the half-perimeter formula for the three-bit tensor.
 [Balance](SpechtRankSeparation/Sites/Balance.lean) derives the uniform
-estimate for balanced partitions from these two properties. This
-point may differ from the one used for matrix multiplication.
+estimate for balanced partitions from these two properties.
 
 Lean derives
 [BoundaryInput](SpechtRankSeparation/BoundaryConclusion.lean) from the
@@ -212,7 +211,8 @@ checks, including the axiom reports, even if it reuses every module.
 
 The final `verify.log` records types, proof terms and transitive axiom
 dependencies. The script checks the list of declarations and rejects
-any axiom outside the three listed in the [proof guide](#proof-guide).
+any axiom outside the three listed above. The [proof guide](#proof-guide)
+matches the main declarations to the results in the paper.
 Lower `--jobs` to limit memory use. Each Lean process uses two threads
 by default.
 
