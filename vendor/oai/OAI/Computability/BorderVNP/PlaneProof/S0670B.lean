@@ -1,0 +1,355 @@
+/- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
+import OAI.Lean435GroupedPrivate
+import OAI.Computability.BorderVNP.PlaneProof.S0663
+import OAI.Computability.BorderVNP.PlaneProof.S0646B
+import OAI.Computability.BorderVNP.PlaneProof.S0602B
+import OAI.Computability.BorderVNP.PlaneProof.S0662B
+import OAI.Computability.BorderVNP.PlaneProof.S0662
+import OAI.Computability.BorderVNP.PlaneProof.S0656B
+import OAI.Computability.BorderVNP.PlaneProof.S0636
+import OAI.Computability.BorderVNP.PlaneProof.S0625
+import OAI.Computability.BorderVNP.PlaneProof.S0571
+
+/- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
+   Independent files share the import list. Each file has its own section. -/
+
+section
+-- Source: OAI.Computability.BorderVNP.DiagonalCalendarNativeWriterOnOriginal
+
+/-! # The resident report's writer on its original calendar field -/
+
+namespace OAI
+namespace Computability
+namespace BorderVNP
+
+namespace Diagonal
+
+open Lean Meta TeamContraction
+openGroupedPrivate OAI.Computability.BorderVNP.PlaneProof.S0655B (argument atHead argumentsOf applyNamed)
+
+set_option maxRecDepth 16000
+set_option maxHeartbeats 3200000
+
+/-- Use the original selector, field and scan from the already observed writer.
+The resident coordinates are taken at that field's own history. -/
+private def residentWriterTerm : MetaM Expr := do
+  let .defnInfo shape ← getConstInfo ``SignedCalendarAt.OriginalWriterAtFrameEntries
+    | throwError "expected the original writer on the actual calendar entries"
+  forallTelescope shape.value fun args _ => do
+    let some values ← args.findIdxM? (fun x => return (← x.fvarId!.getDecl).userName == `values)
+      | throwError "expected the calendar's input matrices"
+    let field := args.back!
+    let hist := mkProj ``Sigma 0 (mkProj ``Sigma 1 field)
+    let coordinates := mkAppN (← mkConstWithLevelParams ``SignedCalendarAt.frozenRegisteredResidentCoordinates)
+      ((args.extract 0 (values+1)).push hist)
+    let owners := mkProj ``And 0 coordinates
+    let labels := mkProj ``And 1 coordinates
+    let ownerEq ← atHead (← inferType owners) ``Eq
+    let labelEq ← atHead (← inferType labels) ``Eq
+    let physical := mkAppN (← mkConstWithLevelParams ``SignedCalendarAt.frozenObservedWriterOnOriginal) args
+    let observed ← atHead (← inferType (mkProj ``And 0 physical)) ``PreparationFrame.OwnedRouteOn
+    let nativeArgs ← argumentsOf observed
+    let scanEq ← atHead (← inferType (mkProj ``And 1 physical)) ``Eq
+    let fixed ← applyNamed ``PreparationFrame.originalWriterAndWords
+      (#[ (`teams,← argument nativeArgs `t), (`registered,ownerEq.getAppArgs[1]!), (`resident,ownerEq.getAppArgs[2]!),
+          (`packetLabel,labelEq.getAppArgs[1]!), (`residentLabel,labelEq.getAppArgs[2]!),
+          (`scan,scanEq.getAppArgs[2]!), (`after,scanEq.getAppArgs[1]!),
+          (`physical,physical), (`names,owners), (`labels,labels) ] ++ nativeArgs)
+    mkLambdaFVars args fixed
+
+local elab "residentOriginalWriter%" : term => do inferType (← residentWriterTerm)
+
+/-- The original registered field retained at the native report's owner coordinates. -/
+abbrev SignedCalendarAt.NativeOriginalWriterStatement : Prop := residentOriginalWriter%
+
+/-- Recover the full native transmission and physical owner scan while preserving
+the registered selector, its complete payload and all its owner words. -/
+theorem SignedCalendarAt.frozenNativeWriterOnOriginal : SignedCalendarAt.NativeOriginalWriterStatement := by
+  run_tac
+    (← Lean.Elab.Tactic.getMainGoal).assign (← residentWriterTerm)
+    Lean.Elab.Tactic.replaceMainGoal []
+
+end Diagonal
+
+end BorderVNP
+end Computability
+end OAI
+
+end
+
+section
+-- Source: OAI.Computability.BorderVNP.DiagonalSelectedLookupFrameFields
+
+/-! # The frame and wire extent of the selected lookup -/
+
+namespace OAI
+namespace Computability
+namespace BorderVNP
+
+namespace TeamContraction
+
+open Lean Elab Term
+openGroupedPrivate OAI.Computability.BorderVNP.PlaneProof.S0662B (reachedLookupProjection)
+
+/-- Read the installed frame with the same parameters and finite enumerations
+as the selected lookup. -/
+elab (name := originalLookupFrame) "originalLookupFrame% " source:term : term =>
+  reachedLookupProjection source ``PreparationFrame.SelectedLookupSites.installedFrame
+
+/-- Read the stored equality of header extents from the original wire. -/
+elab (name := originalLookupHeader) "originalLookupHeader% " source:term : term =>
+  reachedLookupProjection source ``PreparationFrame.SelectedLookupSites.installedHeader
+
+end TeamContraction
+
+end BorderVNP
+end Computability
+end OAI
+
+end
+
+section
+-- Source: OAI.Computability.BorderVNP.DiagonalCalendarReportTaskImage
+
+/-! # The complete original report geometry on the physically returned calendar packet -/
+
+namespace OAI
+namespace Computability
+namespace BorderVNP
+
+namespace Diagonal
+
+open Diagonal.ExternalSew Cover Packing Packing.DeckGrid Crossing Branch Epoch PackedHistoryCircuit
+open PackedHistoryCircuit.Normalized SelectedSchedule EnrichedOuter TeamScales TeamContraction ProcessorSlots
+open VPVNP ParseBatch ParseBatchVerifier Prewire VPVNP.ParseGrammar
+open FieldProcessor RoutingISA RoutingISA.Evaluator RoutingISA.Transmission
+open GeometryAdvice GeometryFrameEncoding RoutingISA.Pins VPVNP.BurstRAM RoutingISA.CompactMachine TeamSite
+open DiagonalResidueRAM ResidueEntryInput ResidueRates ResiduePins
+open scoped Classical BorderVNP.Epoch.Cube
+
+set_option maxRecDepth 7000
+set_option maxHeartbeats 1900000
+
+variable {D m : ℕ} [NeZero D] {F K : Type} [Field F] [Field K] {paid : PaidIdentity F D m}
+    {S : SiteSchedule paid} {cube : FixedCube K} {extra E p Q breadth sourcePower : ℕ}
+    {scales : EpochScales S (cube.pred+1) extra}
+    {b : JointSchedule.{0} scales (E+1) (max (5*(E+2)) p) Q 3076 (breadth+10) (sourcePower+1)}
+    {φ : K →+* F} {q : ℕ} {hm : 0 < «m»} {header C A₀ a B₀ b₀ J j coeff addr power cut : ℕ}
+    {adv : ℕ → ℕ} {c charge factor l : ℕ}
+    (cal : SignedCalendarAt cube b φ q hm header C A₀ a B₀ b₀ J j coeff addr power cut adv c charge factor (l+1))
+
+local notation "n₁" => l+1
+local notation "r₁" => stretch b.ρ (l+1)
+local notation "size₁" => stretch b.σ (l+1)
+local notation "R₁" => b.physical.teamsPred (l+1)
+local notation "w₁" => b.physical.word (l+1)
+local notation "ξ₁" => (scales.τ:ℝ)/5
+local notation "ℓ₁" => TeamScales.link (ξ₁) (R₁+1) (l+1)
+local notation "ec₁" => Wires.sortExponent (block (ξ₁) (l+1))
+local notation "budget₁" => adv (adviceScale b.σ b.ρ (l+1))
+local notation "pins₁" => (pairedTableParameters (l+1) (size₁)+2)*(budget₁+6)
+local notation "d₁" => CoverScale.initialDepth (Cube D) (r₁) (l+1)-1
+local notation "axes" => Fintype.card (Cube D)
+local notation "tiles" => GridHosts.tileCount axes (d₁)
+local notation3 (prettyPrint := false) "order₁" => (Fintype.equivFin (Fin axes → Deck (d₁+2))).symm
+local notation3 (prettyPrint := false) "geo₁" => cal.sites.choose
+local notation3 (prettyPrint := false) "prog₁" => cube.signedSiteProgram paid
+local notation "a₁" => FieldProcessor.freeWidth (prog₁) scales.α 32 64 (r₁) (w₁) (l+1)
+local notation "extra₁" => setupWidth (w₁+1) (l+1)+(prefixCapacity (r₁) 32 64 (w₁) (l+1)+1+a₁)
+local notation3 (prettyPrint := false) "tape₁" => tapeTemplate (R:=R₁) (r:=r₁) (link:=ℓ₁) (regs:=64) (w:=w₁)
+  (e:=ec₁) (width:=w₁+1) (k:=l) (a:=extra₁) (prog₁) (geo₁).fits (pins₁)
+
+variable (grid : LocatedSignedGridAt cube b header (l+1)) (qpos : 1 ≤ Q)
+    (position : (Fin (Fintype.card (Cube D)) → Deck (CoverScale.initialDepth (Cube D)
+      (stretch b.ρ (l+1)) (l+1)-1+2)) → {v : EuclideanSpace ℝ (Fin D) // ‖v‖ ≤ 1})
+local notation "T₁" => epochs scales.τ (l+1)
+local notation "copies₁" => TeamScales.width (l+1) scales.α
+local notation "J₁" => (fan S)^T₁*tiles
+local notation "description" => seedDescriptionWidth (l+1) (r₁) axes (d₁) (header*logWidth (r₁) (l+1))
+  (BottomGridBank.bodyBudget (seedBoxCapacity (l+1) (r₁) axes (d₁) (Fintype.card (Direction axes))))
+local notation "cap₁" => SeedPlan.profileReserve (r₁) (l+1)
+local notation "ceiling₁" => geometryGateCeiling (8*(11920000+1500000+16008100*coeff+37)) (4*(E+2)) (r₁) (l+1)
+local notation3 (prettyPrint := false) "dir₁" => freeDirectory (R₁) (r₁)
+  ((tape₁).program.length+(cutWidth (l+1)+extra₁)) (ℓ₁) tiles (GridHosts.inputBlockWidth (r₁) (l+1) axes (d₁)) J₁ description
+
+
+open Packing.Inherited Packing.Inherited.FrozenTape Shortening.PublicCapacity BorderVNP.Epoch.Round Cover
+open EnrichedOuter
+
+attribute [local instance] portFintype
+local notation3 (prettyPrint := false) "plan₁" => cal.seed.choose
+
+variable {ord : Fin (l+1) × Bool ≃ Fin (2*(l+1))}
+    {common : CommonField paid (φ ∘ cube.table) q l (stretch b.σ (l+1)) ord}
+    (chart : AdvisedBranch common) [Fact common.p.Prime] [Algebra (ZMod common.p) chart.E]
+    (reader : ChosenReader chart (b.physical.teamsPred (l+1)+1) (stretch b.ρ (l+1))
+      (b.physical.multBits (l+1)) (b.physical.tally (l+1)) (b.physical.word (l+1))
+      (adv (adviceScale b.σ b.ρ (l+1))+6))
+    (chargeFit : reader.charge ≤ c*(adv (adviceScale b.σ b.ρ (l+1))+1)^charge)
+
+
+local notation3 (prettyPrint := false) "layout₁" => cal.frozenLayout chart reader chargeFit
+local notation3 (prettyPrint := false) "initial₁" => reader.startupArenaWith (n:=l+1) (reg:=64)
+  (prog₁) (a₁) (ℓ₁) (layout₁).header
+local notation3 (prettyPrint := false) "located₁" => cal.locatedGateTable grid qpos position (initial₁)
+
+
+local notation3 (prettyPrint := false) "physical₁" => cal.frozenSites grid qpos position chart reader chargeFit
+local notation3 (prettyPrint := false) "program₁" => (withStartup (signedBody (cube.cubeID paid))).program
+local notation3 (prettyPrint := false) "wired₁" => wiringWith (prog₁) (program₁) physical₁ (pins₁) (ℓ₁) (l+1) ec₁ (geo₁).fits
+local notation3 (prettyPrint := false) "names₁" => (cal.frozenWitness).routedFine position
+local notation3 (prettyPrint := false) "sites₁" => (Fintype.equivFin (names₁).Site).toEmbedding
+local notation3 (prettyPrint := false) "edges₁" => (Fintype.equivFin (names₁).Edge).toEmbedding
+local notation3 (prettyPrint := false) "ports₁" => (Fintype.equivFin (Fin (r₁) × Fin (publicWidth (tape₁)))).toEmbedding
+local notation3 (prettyPrint := false) "tag₁" => ParseTable.signedLiteralCode (s:=size₁) ord
+local notation3 (prettyPrint := false) "x₁" => fun _ : Unit => false
+local notation3 (prettyPrint := false) "widths₁" => fun i => Fintype.card (Machine.Guess S (d₁+1)
+  (fun _ _ => 60*logWidth (r₁) (l+1)) i)
+local notation3 (prettyPrint := false) "slots₁" => fun i => Fintype.equivFin (Machine.Guess S (d₁+1)
+  (fun _ _ => 60*logWidth (r₁) (l+1)) i)
+local notation3 (prettyPrint := false) "fit₁" => (plan₁).profile_order_fits widths₁ slots₁
+local notation3 (prettyPrint := false) "seed₁" v => (plan₁).frozenLeaf (tape₁) (order₁) position cal.frozenWitness tag₁
+  sites₁ edges₁ ports₁ v x₁
+local notation3 (prettyPrint := false) "geoSeed" => ((plan₁).execute (tape₁) (order₁) position Unit).choose
+local notation3 (prettyPrint := false) "code₁" v => (plan₁).compiled.machine.nativeCode (seed₁ v) geoSeed x₁ rfl widths₁ slots₁ fit₁
+
+local notation3 (prettyPrint := false) "selectedTask" => cal.frozenTask grid qpos position chart reader chargeFit
+local notation3 (prettyPrint := false) "table₁" => (located₁).raw.reserve ceiling₁
+local notation "outside₁" => TeamScales.exterior (ξ₁) (r₁) (l+1)
+local notation3 (prettyPrint := false) "directory₁" => freeDirectory R₁ r₁ (initial₁).literal ℓ₁ tiles
+  (GridHosts.inputBlockWidth r₁ (l+1) axes d₁) J₁ description
+local notation3 (prettyPrint := false) "fresh₁" => (initial₁).next+7*(directory₁).candidates
+local notation3 (prettyPrint := false) "origin₁" =>
+  Allocation.dest fresh₁ cap₁ (table₁).size (located₁).outputs w₁
+local notation3 (prettyPrint := false) "route₁" => routingExtension (signedBudgetWords w₁ outside₁)
+  directory₁ origin₁ (selectedTask).cube.cables (selectedTask).cube.cells
+local notation3 (prettyPrint := false) "placed₁" u => reader.frozenTaskPlacement selectedTask initial₁ u route₁
+local notation3 (prettyPrint := false) "pin₁" u => CubeHeaderInstall.pinFields (placed₁ u).extension
+  (Allocation.stop fresh₁ cap₁ (table₁).size (located₁).outputs w₁ w₁) (selectedTask).cube.header.d
+  ((selectedTask).cube.n+1) ((selectedTask).cube.h*(selectedTask).cube.b) (selectedTask).cube.header.blocks cap₁
+  (BorderVNP.Cube.Physical.declarationCap (selectedTask).cube.n (selectedTask).cube.header.d
+    (selectedTask).cube.header.blocks (selectedTask).cube.b (selectedTask).cube.h (selectedTask).cube.s)
+local notation3 (prettyPrint := false) "stripe₁" => GeometryAdviceRate.stripeWidth
+  (GeometryOutput.packetCount cap₁ (table₁).size (located₁).outputs w₁*w₁) r₁
+local notation3 (prettyPrint := false) "fields₁" u => Allocation.fields (pin₁ u) fresh₁ cap₁ (table₁).size
+  (located₁).outputs w₁ ((initial₁).literal/4) stripe₁
+
+
+open CellMacro.Generator RoutingISA.CompactMachine
+openGroupedPrivate OAI.Computability.BorderVNP.PlaneProof.S0372 (profilePaths_eq)
+
+local notation3 (prettyPrint := false) "registers₁" => (physical₁).registers
+local notation3 (prettyPrint := false) "mac₁" => TeamSiteEvents.macros (w:=w₁) (siteLibrary SparseExterior.driver) (nativeClock (l+1))
+local notation3 (prettyPrint := false) "blank₁" => TimedProcessor.scaleData (signedProgram (cube.cubeID paid)).program
+  (siteLibrary SparseExterior.driver) (fun _ : Fin 8 => some false) (geo₁) (fun _ _ => 0) (fun _ _ => 0)
+  (fun _ _ => false) (fun _ _ _ => false)
+local notation3 (prettyPrint := false) "board₁" => Fintype.card (Board.Physical (pairedTableParameters (l+1) (size₁))
+  (budget₁+6) w₁ (paid.Entry ⊕ _root_.OAI.Computability.BorderVNP.Cube.TableEntry cube.pred cube.b cube.h cube.copies cube.width))
+local notation3 (prettyPrint := false) "guessBoard" => Fintype.card (Guess (Fin (pairedTableParameters (l+1) (size₁)))
+  reader.gridRank (Nat.clog 2 common.p+1) (Nat.clog 2 common.p))
+local notation3 (prettyPrint := false) "ordinary₁" => SignedTaskArena.withOrdinary blank₁ (fun _ => selectedTask) initial₁
+  (fun _ => origin₁) (fun _ => 0) (fun _ => board₁) (fun _ => guessBoard) (fun _ => reader.gates)
+local notation3 (prettyPrint := false) "loc₁" => fun j : Fin (R₁+1) => ReaderPlacement.inArena initial₁
+  (placed₁ j).valuation (placed₁ j).entry (placed₁ j).totals (fields₁ j)
+local notation3 (prettyPrint := false) "headers₁" => JointHeader.PositiveFields cap₁ (selectedTask).cube.n
+  (selectedTask).cube.header.d (selectedTask).cube.header.cap (R₁+1) (selectedTask).dim (b.physical.tally (l+1))
+
+local notation3 (prettyPrint := false) "installedBase" =>
+  Allocation.dest ((initial₁).next+7*(dir₁).candidates) cap₁ ceiling₁ (located₁).outputs w₁
+local notation3 (prettyPrint := false) "argsAt" u =>
+  reader.siteOperandsWith prog₁ program₁ ordinary₁ loc₁ (geo₁).fits (layout₁).header u
+local notation3 (prettyPrint := false) "memAt(" u "," pin "," wire ")" =>
+  processorMemory ((wired₁).processorFields u pin wire (argsAt u).layout.ibase
+    (argsAt u).layout.hbase (argsAt u).layout.starbase) w₁
+
+local notation3 (prettyPrint := false) "landmarks" ram => (located₁).directories.MarkerBounds
+  (Fintype.card (Cube D → Deck (EnrichedOuter.depth S (d₁+1) T₁+1))) ram
+
+
+set_option maxHeartbeats 7200000 in
+private theorem reportTaskImage_of_fields (ram : ℕ → ℕ)
+    (source : landmarks ram)
+    (work : ram ((initial₁).frame+30)=w₁ ∧ ram ((initial₁).frame+14)=(selectedTask).before.limit ∧
+      ram ((initial₁).frame+89)=((selectedTask).tasks 0 0 0 0).tasks) :
+    SignedPrep.ReportTaskImage selectedTask (directory₁).entries ((directory₁).teams*(directory₁).sites)
+      (initial₁).frame origin₁ w₁ ram := by
+  have room := cal.frozenReportMarkerRoom grid qpos position chart reader chargeFit
+  have directories : directory₁=dir₁ := (cal.frozenSourceRoom grid qpos position chart reader chargeFit).1
+  have dest : origin₁=installedBase := by
+    rw [directories,(located₁).reserved_size]
+  have count : (selectedTask).cube.cells=Fintype.card (Cube D → Deck (EnrichedOuter.depth S (d₁+1) T₁+1)) := by
+    change CoverScale.sites (Cube D) (EnrichedOuter.depth S (CoverScale.initialDepth (Cube D) r₁ (l+1)) T₁)=_
+    rw [grid.depth_eq]
+    simp only [CoverScale.sites]
+  refine ⟨?_,?_,work⟩
+  · refine ⟨(initial₁).next+7*(dir₁).candidates,cap₁,ceiling₁,(located₁).outputs,w₁,_,dest,room.1,room.2.1,
+      room.2.2.1,room.2.2.2.1,?_⟩
+    rw [dest]
+    exact room.2.2.2.2.1
+  · exact (congrArg (fun cells => (located₁).directories.MarkerBounds cells ram) count).mpr source
+
+
+set_option cleanup.letToHave false in
+set_option maxHeartbeats 9000000 in
+/-- On the selected length, every returned source packet has the real
+publication extents, marked descriptor ranks and all three original task
+operands needed by the native sparse report compiler. -/
+theorem SignedCalendarAt.frozenReturnedReportTaskImage
+    (routing : LocatedFrozenRoutingAt cube b φ q adv c charge (l+1))
+    (values : (seedBundle tape₁ axes d₁ order₁ position copies₁).Tables F)
+    (h : (packHistory (seed₁ values) (plan₁).compiled.machine.epoch T₁).Index)
+    (p : headers₁) (encoded : ((code₁ values) h).val=p.profile) (wire : HeaderExterior layout₁ p.bits)
+    (u : Fin (R₁+1)) (pin : Fin pins₁ → Bool)
+    (ret : Returns (withStartup pinGeometry) ((physical₁).publicWords u) mac₁ (registers₁ u)
+      (memAt(u,pin,wire.val))) :
+    SignedPrep.ReportTaskImage selectedTask (directory₁).entries ((directory₁).teams*(directory₁).sites)
+      (initial₁).frame origin₁ w₁ (readings ret.val.2.2) := by
+  have source := (cal.frozenIssuedFullReturnMarkers grid qpos position chart reader chargeFit values h p encoded wire u pin ret).2
+  have work := cal.frozenSites_returned_task_words grid qpos position chart reader chargeFit routing values h p encoded
+    wire u pin mac₁ (registers₁ u) ret
+  exact reportTaskImage_of_fields cal grid qpos position chart reader chargeFit _ source work
+
+end Diagonal
+
+end BorderVNP
+end Computability
+end OAI
+
+end
+
+section
+-- Source: OAI.Computability.BorderVNP.DiagonalReportTaskAtSite
+
+/-! # Transferring the returned source geometry to the original selected site -/
+
+namespace OAI
+namespace Computability
+namespace BorderVNP
+
+namespace RoutingISA.Evaluator.SignedPrep
+
+open Packing VPVNP.BurstRAM
+
+/-- Task, source directory, frame and original RAM determine the full packet
+read at the physical site of a retained lookup. -/
+theorem ReportTaskImage.atSite {w : ℕ} {task selected : SignedTaskArena.Layout}
+    {directory installed : Directory.Layout} {frame base origin : ℕ} {site physical : Memory w}
+    (same : task=selected) (dirs : directory=installed) (pointer : frame=base)
+    (retained : site=physical)
+    (packet : ReportTaskImage selected installed.entries (installed.teams*installed.sites)
+      base origin w (readings physical)) :
+    ReportTaskImage task directory.entries (directory.teams*directory.sites)
+      frame origin w (readings site) := by
+  cases same
+  cases dirs
+  cases pointer
+  cases retained
+  exact packet
+
+end RoutingISA.Evaluator.SignedPrep
+
+end BorderVNP
+end Computability
+end OAI
+
+end
