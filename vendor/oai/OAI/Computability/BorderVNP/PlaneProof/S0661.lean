@@ -2,6 +2,7 @@ module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
 public import OAI.Computability.BorderVNP.PlaneProof.S0652
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0652
 public import OAI.Computability.BorderVNP.PlaneProof.S0641
 public import OAI.Computability.BorderVNP.PlaneProof.S0652B
 public import OAI.Computability.BorderVNP.PlaneProof.S0642B

@@ -13,6 +13,7 @@ public import OAI.Computability.BorderVNP.PlaneProof.S0652
 public import OAI.Computability.BorderVNP.PlaneProof.S0680
 public import OAI.Computability.BorderVNP.PlaneProof.S0625B
 public import OAI.Computability.BorderVNP.PlaneProof.S0663B
+import all OAI.Computability.BorderVNP.PlaneProof.S0663B
 public import OAI.Computability.BorderVNP.PlaneProof.S0664
 public import OAI.Computability.BorderVNP.PlaneProof.S0595
 public import OAI.Computability.BorderVNP.PlaneProof.S0687B

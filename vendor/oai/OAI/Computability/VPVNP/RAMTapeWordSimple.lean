@@ -2,6 +2,7 @@ module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import OAI.Computability.VPVNP.RAMTapeWordScan
 public import OAI.Computability.VPVNP.RAMProgram
+import all Init.Data.Nat.Bitwise.Basic
 
 set_option backward.privateInPublic true
 set_option backward.privateInPublic.warn false

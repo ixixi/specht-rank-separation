@@ -645,7 +645,8 @@ theorem runs (s : Stacks (Port k)) (pub : Fin k → Word w) (tail : List Bool)
   have eq : loaded s (List.finRange k) pub tail = _ := show _ =
     (fun | .input => tail | .pub i => wordBits (pub i) | p => s p) from by
       funext p; cases p <;> simp [loaded, empty]
-  simpa only [program, List.length_finRange, eq] using h
+  simp only [program, List.length_finRange, eq] at h ⊢
+  exact h
 
 end TeamPublicWords
 

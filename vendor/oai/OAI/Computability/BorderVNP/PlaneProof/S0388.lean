@@ -929,7 +929,7 @@ variable {D m k b exp : ℕ} [NeZero D] {K I P E Team Param Gadget : Type}
       MvPolynomial.eval₂Hom (Int.castRingHom E) y f = 0) (pos : e.Entry → Gadget) (num : Gadget ↪ ℕ)
 
 /-- Child tags indexed by the same enumeration of original teams as the public replay. -/
-abbrev ReplayInput (n : ℕ) (x : A n) := by
+abbrev ReplayInput (n : ℕ) (x : A n) : Type := by
   letI : Fintype (Port k Team n) := Replay.batchFinite k Team n
   exact Tracked (Port k Team n) Param Gadget exp (view n x).pack.layout
 

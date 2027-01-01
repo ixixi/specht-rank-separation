@@ -547,7 +547,7 @@ theorem Start.matrixEquiv_recover (x : Hist) (i : Fin rows.length) :
   let c := (start.matrixEquiv mac s F fields).symm x
   have eq := (start.matrixEquiv_spec mac s F fields c).1.2.1
   simp only [c,Equiv.apply_symm_apply] at eq
-  rw [eq]
+  simp only [eq]
   exact TaskReadback.matrixEquiv_read ..
 
 end FiniteEvaluator.Reports

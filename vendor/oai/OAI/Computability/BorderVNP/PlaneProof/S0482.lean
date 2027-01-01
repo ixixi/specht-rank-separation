@@ -85,8 +85,7 @@ theorem report_factors_for (ticks burst clock : ℕ) (wide : 2*Fintype.card F<w)
   have bits (c : Values) : (matrixEquiv F reports.digits rows sized c).val=(E c).val.1.flatMap TeamRAM.Event.choices := by
     simpa only [E,Equiv.trans_apply,Equiv.apply_symm_apply] using (physical (E c)).1
   refine ⟨E,fun c i => ?_,?_⟩
-  · rw [← bits c]
-    exact matrixEquiv_read F reports.digits rows sized c i
+  · simpa only [bits c] using matrixEquiv_read F reports.digits rows sized c i
   · intro X done
     have choices : 1 ≤ clock := by
       have pos : N≠0 := by rintro rfl; norm_num [TeamScales.width,Real.zero_rpow] at oneWord

@@ -3,6 +3,7 @@ module
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
 public import OAI.Computability.BorderVNP.PlaneProof.S0695
 public import OAI.Computability.BorderVNP.PlaneProof.S0701
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0701
 public import OAI.Computability.BorderVNP.PlaneProof.S0699
 public import OAI.Computability.BorderVNP.PlaneProof.S0699B
 public import OAI.Computability.BorderVNP.PlaneProof.S0687B

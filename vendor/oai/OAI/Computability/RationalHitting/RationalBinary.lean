@@ -1,6 +1,7 @@
 module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import OAI.Computability.RationalHitting.SignedBinary
+public import OAI.Computability.RationalHitting.Model
 
 @[expose] public section
 
@@ -337,7 +338,7 @@ theorem eval_rationalEncode (s : Store (Fin 16)) (a b : ℤ) (hb : b≠0)
   have ev1 : Eval fractionSign s u1 t1 := by simpa [u1,hsg,h15] using e1
   have hs1 : fractionScratch (fun k => u1 (reduceReg k)) := by
     intro k hk0 hk5
-    have hv : (reduceReg (fractionArith k)).val<12 := by simp [reduceReg,fractionArith]
+    have hv : (reduceReg (fractionArith k)).val<12 := Nat.lt_trans k.isLt (by decide)
     have hn : reduceReg (fractionArith k) ≠ (15 : Fin 16) := by
       intro hh; have hh' := congrArg (fun x : Fin 16 => x.val) hh; change k.val=15 at hh'; omega
     have hn0 : reduceReg (fractionArith k) ≠ (0 : Fin 16) := by

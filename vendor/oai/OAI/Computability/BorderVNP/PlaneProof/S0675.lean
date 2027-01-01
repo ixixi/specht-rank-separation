@@ -2,6 +2,7 @@ module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
 public import OAI.Computability.BorderVNP.PlaneProof.S0668
+import all OAI.Computability.BorderVNP.PlaneProof.S0668
 public import OAI.Computability.BorderVNP.PlaneProof.S0661
 public import OAI.Computability.BorderVNP.PlaneProof.S0605
 public import OAI.Computability.BorderVNP.PlaneProof.S0597
@@ -43,7 +44,7 @@ private partial def receiverOf (structureName : Name) (index : Nat) (e : Expr) :
   if let .proj n i value := e then
     if n == structureName && i == index then return value
   let .const n levels := e.getAppFn | throwError "expected the installed {structureName} projection"
-  let info ← getConstInfo n
+  let info ← withoutExporting (getConstInfo n)
   let some value := info.value? (allowOpaque := true) | throwError "cannot read the installed projection {n}"
   receiverOf structureName index ((value.instantiateLevelParams info.levelParams levels).beta e.getAppArgs)
 

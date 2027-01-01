@@ -166,7 +166,7 @@ set_option maxHeartbeats 22000000
 private def defineStoredOperation (name : Name) (levelParams : List Name)
     (ty body : Expr) (doc : String) : TermElabM Unit := do
   let shared := ShareCommon.shareCommon' #[ty,body]
-  addDecl <| .defnDecl {
+  addDecl (forceExpose := true) <| .defnDecl {
     name := name
     levelParams := levelParams
     type := shared[0]!

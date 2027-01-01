@@ -258,6 +258,8 @@ namespace BorderVNP
 
 namespace Crossing.Signed.KernelFrame
 
+set_option synthInstance.maxSize 1024
+
 open Lemmata.FockCircuits Lemmata.FockCircuits.FiniteIdentity
 open Lemmata.FockCircuits.CrossingCircuit
 open VPVNP.VerifierNetwork (Frame)

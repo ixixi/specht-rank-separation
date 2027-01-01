@@ -13,6 +13,7 @@ public import OAI.Computability.BorderVNP.PlaneProof.S0615B
 public import OAI.Computability.BorderVNP.PlaneProof.S0598
 public import OAI.Computability.BorderVNP.PlaneProof.S0678B
 public import OAI.Computability.BorderVNP.PlaneProof.S0662B
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0662B
 public meta import Lean
 
 set_option compiler.relaxedMetaCheck true

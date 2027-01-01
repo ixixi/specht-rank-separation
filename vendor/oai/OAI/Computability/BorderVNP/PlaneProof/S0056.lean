@@ -981,7 +981,6 @@ noncomputable def weightEdge (j : J) : (layout c weighted).Edge :=
 theorem weightEdge_dst (j : J) :
     (layout c weighted).network.dst (weightEdge c weighted j) = weightSite c weighted j := by
   simp [weightEdge, weightSite, Layout.network]
-  rfl
 
 variable {R : Type*} [CommSemiring R] (weight : J → Bool → R)
 

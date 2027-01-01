@@ -4,6 +4,7 @@ module
 public import OAI.Computability.BorderVNP.PlaneProof.S0680
 public import OAI.Computability.BorderVNP.PlaneProof.S0675
 public import OAI.Computability.BorderVNP.PlaneProof.S0608
+import all OAI.Computability.BorderVNP.PlaneProof.S0608
 public import OAI.Computability.BorderVNP.PlaneProof.S0641
 public import OAI.Computability.BorderVNP.PlaneProof.S0632B
 public meta import Lean
@@ -206,7 +207,7 @@ private def nativeRunEquality (fam selected : Syntax) : TermElabM Expr := do
 open Lean Elab Term in
 /-- Build the registration congruence at the selected native continuation. -/
 local elab "nativeRunEquality% " fam:term:arg selected:term:arg : term =>
-  nativeRunEquality fam selected
+  Lean.withoutExporting (nativeRunEquality fam selected)
 
 set_option cleanup.letToHave false in
 private noncomputable def measuredRegisteredAgreement

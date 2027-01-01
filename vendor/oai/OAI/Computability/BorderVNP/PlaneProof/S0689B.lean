@@ -9,6 +9,7 @@ public import OAI.Computability.BorderVNP.PlaneProof.S0630
 public import OAI.Computability.BorderVNP.PlaneProof.S0586B
 public import OAI.Computability.BorderVNP.PlaneProof.S0635B
 public import OAI.Computability.BorderVNP.PlaneProof.S0662B
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0662B
 public meta import Lean
 
 set_option compiler.relaxedMetaCheck true

@@ -1,6 +1,6 @@
 module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
-public import OAI.Computability.RationalHitting.DenseDeterminant
+public import OAI.Computability.RationalHitting.SignedArithmetic
 
 @[expose] public section
 

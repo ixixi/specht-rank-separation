@@ -6,7 +6,7 @@ public import OAI.Computability.BorderVNP.PlaneProof.S0523
 public import Lean.Elab.Term
 public import OAI.Computability.BorderVNP.PlaneProof.S0526B
 public import OAI.Computability.BorderVNP.PlaneProof.S0521
-public import OAI.Computability.BorderVNP.PlaneProof.S0527B
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0527B
 public import OAI.Computability.BorderVNP.PlaneProof.S0355
 public import OAI.Computability.BorderVNP.PlaneProof.S0463B
 public import OAI.Computability.BorderVNP.PlaneProof.S0285

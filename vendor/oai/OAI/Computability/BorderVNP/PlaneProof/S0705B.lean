@@ -5,6 +5,7 @@ public import OAI.Lean435GroupedPrivate
 public import OAI.Computability.BorderVNP.PlaneProof.S0701
 public import OAI.Computability.BorderVNP.PlaneProof.S0676B
 public import OAI.Computability.BorderVNP.PlaneProof.S0687B
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0687B
 public import OAI.Computability.BorderVNP.PlaneProof.S0635
 public import OAI.Computability.BorderVNP.PlaneProof.S0396
 public import OAI.Computability.BorderVNP.PlaneProof.S0679

@@ -9,6 +9,7 @@ public import OAI.Computability.BorderVNP.PlaneProof.S0699
 public import OAI.Computability.BorderVNP.PlaneProof.S0676B
 public import OAI.Computability.BorderVNP.PlaneProof.S0701
 public import OAI.Computability.BorderVNP.PlaneProof.S0693
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0693
 
 set_option backward.privateInPublic true
 set_option backward.privateInPublic.warn false

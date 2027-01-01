@@ -6,6 +6,7 @@ public import OAI.Computability.BorderVNP.PlaneProof.S0676B
 public import OAI.Computability.BorderVNP.PlaneProof.S0701B
 public import OAI.Computability.BorderVNP.PlaneProof.S0701
 public import OAI.Computability.BorderVNP.PlaneProof.S0692
+public meta import OAI.Computability.BorderVNP.PlaneProof.S0692
 public import OAI.Computability.BorderVNP.PlaneProof.S0699
 public import OAI.Computability.BorderVNP.PlaneProof.S0655B
 public import OAI.Computability.BorderVNP.PlaneProof.S0610
@@ -380,7 +381,7 @@ run_cmd liftTermElabM do
   let name := `OAI.Computability.BorderVNP.Diagonal.SignedCalendarAt.fundedMarkersOnOriginalReports
   let signature := `OAI.Computability.BorderVNP.Diagonal.SignedCalendarAt.OriginalReportedMarkerStatement
   let fullType := ShareCommon.shareCommon type
-  addDecl (.defnDecl {name := signature, levelParams := prior.levelParams, type := .sort .zero, value := fullType, hints := .abbrev, safety := .safe})
+  addDecl (forceExpose := true) (.defnDecl {name := signature, levelParams := prior.levelParams, type := .sort .zero, value := fullType, hints := .abbrev, safety := .safe})
   let some _ := (← getEnv).toKernelEnv.find? signature | throwError "unregistered marker proposition"
   addDocStringCore signature "The issued marker packet on the returned geometry of each original field and receiving team."
   let target := Lean.mkConst signature (prior.levelParams.map Level.param)
@@ -492,7 +493,7 @@ run_cmd liftTermElabM do
   let statement := `OAI.Computability.BorderVNP.Diagonal.SignedCalendarAt.OriginalMarkerFundingStatement
   let result := `OAI.Computability.BorderVNP.Diagonal.SignedCalendarAt.fundedReadAtOriginalReportMarker
   let levels := source.levelParams
-  addDecl (.defnDecl {
+  addDecl (forceExpose := true) (.defnDecl {
     name := statement
     levelParams := levels
     type := .sort .zero

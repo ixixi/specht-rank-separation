@@ -2,6 +2,8 @@ module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import OAI.Computability.VPVNP.VerifierMachineDecodeFinish
 public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Linarith
 
 set_option backward.privateInPublic true
 set_option backward.privateInPublic.warn false
