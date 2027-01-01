@@ -1,5 +1,7 @@
 module
+/- Extracted for the spectral plane proof. Imported Mathlib.Algebra.Order.BigOperators.Group.Finset for Finset.single_le_sum. -/
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import OAI.Computability.BinPacking.CookLevin.ConfigIndex
 
 set_option backward.privateInPublic true

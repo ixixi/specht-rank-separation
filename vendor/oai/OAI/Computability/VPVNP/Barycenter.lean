@@ -7,6 +7,7 @@ public import Mathlib.Tactic.FunProp
 public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Positivity
 public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.BigOperators.Ring.Finset
 
 set_option backward.privateInPublic true
 set_option backward.privateInPublic.warn false

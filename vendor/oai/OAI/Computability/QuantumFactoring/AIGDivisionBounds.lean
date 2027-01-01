@@ -1,6 +1,7 @@
 module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import Mathlib
+import all Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Udiv
 public import OAI.Computability.QuantumFactoring.AIGBounds
 
 @[expose] public section

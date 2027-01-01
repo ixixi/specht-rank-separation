@@ -4,6 +4,7 @@ public import Mathlib.Algebra.Ring.Basic
 public import Mathlib.Order.Fin.Basic
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Tactic.Ring
+public import Mathlib.Data.Finset.Basic
 
 @[expose] public section
 

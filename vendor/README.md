@@ -12,12 +12,14 @@ the definitions that later files unfold. In the OAI files that access
 private helpers, Lean's `backward.privateInPublic` compatibility option
 keeps those helpers available under their original private names.
 The corresponding visibility warnings are disabled locally.
+In `BitStackListIndex`, `backward.proofsInPublic` preserves the
+elaboration of the original proof inside a public definition.
 Files that extend the Lean elaborator use explicit meta imports.
 In the grouped proofs, `compiler.relaxedMetaCheck` allows elaborators
 to call local helper definitions in the same file. These settings
-affect visibility and compilation. The mathematical statements and
-proofs are retained. The license notices and original source revisions
-below apply to the adapted files.
+affect visibility and compilation. The mathematical statements are unchanged.
+The source indexes and the list below describe the adaptations.
+The original licenses and source revisions apply to the adapted files.
 
 ## The restriction order and spectral points
 
@@ -34,9 +36,11 @@ needed by `OAI.LinearAlgebra.MatrixExponent.FieldFormula` and
 `OAI.LinearAlgebra.MatrixExponent.RankCriterion` at
 [openai/math, revision 0364b3e0](https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean).
 They are distributed under the [Apache License 2.0](oai/LICENSE).
-The source toolchain was Lean 4.34.1. Six proof files in
+The source toolchain was Lean 4.34.1. Seven proof files in
 `OAI/LinearAlgebra/MatrixExponent` contain local changes for Lean 4.35.0.
 
+* `Sphere/TableMotion.lean` gives the constant degree functions explicitly
+  in three applications of `poles_split`.
 * `Lookup/Scan.lean` removes two tactics after a conversion that now closes its goal.
 * `Coloring/Run.lean` raises the local heartbeat limit for `run_cheap`.
 * `Assembly/FreezeInput/Retain.lean` raises the local heartbeat limit for `local_read`.
@@ -58,17 +62,10 @@ These indexes give original and local file digests and list proof
 changes, including the subdivision of large imports. The shared
 matrix multiplication prerequisites occur only once.
 
-
-The shared sources include two more entry points for spectral geometry.
-Together they use eight modules outside the import closure of this
-paper. They were compiled separately with the other geometry files.
-To check them from source, run the following commands from the project
-root after the main replay.
-
-~~~sh
-lake env python3 checks/replay.py ../specht-replay --target OAI.LinearAlgebra.SpectralBooks.SpectralBookTheorem
-lake env python3 checks/replay.py ../specht-replay --target OAI.LinearAlgebra.SpectralBooks.PlacedLabelCopy
-~~~
+This distribution keeps the import closure of the paper library.
+The source indexes identify the extracts that omit unused arguments
+from the original modules. All results used to construct the spectral
+plane retain their original statements.
 
 The two extra commands in `OAI/Lean435OpenPrivate.lean` and
 `OAI/Lean435GroupedPrivate.lean` resolve private names in the Lean

@@ -4,6 +4,8 @@ public import Mathlib
 public import OAI.Computability.QuantumFactoring.BitStackListFold
 public import OAI.Computability.QuantumFactoring.BitStackDivision
 
+set_option backward.proofsInPublic true
+
 @[expose] public section
 
 namespace OAI

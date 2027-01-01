@@ -185,10 +185,13 @@ lake exe cache get
 lake env python3 checks/replay.py ../specht-replay --jobs 3
 ~~~
 
+The import closure of `SpechtRankSeparation` in this distribution
+contains 3,239 modules from this repository.
+
 The check of the [paper revision](https://github.com/ixixi/specht-rank-separation/tree/0d1f055ef0d0764b893aecee5316ed0bb5c37e0a) preceded the module changes in this distribution.
 That check used the same compiler and options in stages. The included OAI, FixedPointTheorems and Lemmata sources were checked with
 `lean -j2 -DautoImplicit=false` or `lean -j1 -DautoImplicit=false`.
-The distribution adds attribution comments to the locally adapted
+That revision added attribution comments to the locally adapted
 files for spectral geometry. We checked each source against the one
 used to compile it, allowing only that extra notice. We also checked
 each of the 385 files with a later notice by compiling the distributed
@@ -208,8 +211,9 @@ results alongside the 1,671 declarations from the paper's library.
 
 The proof of the plane theorem imports the BorderVNP development.
 For repeated checks, build those imports once in an isolated directory.
-The following command builds all three external libraries, including
-the eight modules outside this paper’s import closure. It also records
+The following command builds the three external libraries in this
+distribution. The source selection is restricted to the import closure
+of the paper library. The command also records
 the inputs and outputs in `.vendor-cache.json`. Run the second command
 only after a successful local build and keep the digest separately.
 

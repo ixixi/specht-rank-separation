@@ -3,6 +3,7 @@ module
 public import OAI.Computability.VPVNP.WireSpectrum
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import Mathlib.Data.Finset.CastCard
+public import Mathlib.Algebra.BigOperators.Field
 
 @[expose] public section
 

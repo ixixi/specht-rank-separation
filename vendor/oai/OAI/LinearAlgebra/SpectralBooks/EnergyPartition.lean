@@ -2,6 +2,7 @@ module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import OAI.LinearAlgebra.SpectralBooks.EnergyStates
 public import Mathlib.Analysis.SumIntegralComparisons
+public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 set_option backward.privateInPublic true
 set_option backward.privateInPublic.warn false

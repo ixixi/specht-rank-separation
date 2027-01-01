@@ -1,9 +1,8 @@
 module
+/- Extracted for the spectral plane proof. Retained the polynomial projections argument. Omitted the unused choice table and signed witness results. -/
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import OAI.LinearAlgebra.SpectralBooks.BorderCircuitProjection
 public import OAI.LinearAlgebra.SpectralBooks.ProjectionGrowth
-public import OAI.LinearAlgebra.SpectralBooks.SignedWitnessBorder
-public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.ChoiceTable
 public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetCompleteGraphs
 
 set_option backward.privateInPublic true
@@ -93,54 +92,6 @@ theorem hardSubcubicGrids_of_polynomial_projections {F : Type*} [Field F] {σ : 
   dsimp only [G]
   rw [dite_eq_left hp]
   exact_mod_cast hbnd.trans (Nat.mul_le_mul_left _ (Nat.le_add_left _ 1))
-
-/-- A table needs at most `51*u²` grid vertices when its block and option
-counts sum to at most the positive budget `u`. -/
-theorem ChoiceTable.gridProjection {R σ : Type*} [CommRing R] (t : ChoiceTable R σ) {u N : ℕ}
-    (hu : 0 < u) (ht : t.size ≤ u) (hN : 51*u^2 ≤ N) : Nonempty (GridProjection R σ t.polynomial N) := by
-  apply exists_gridProjection_of_choices t.conflict t.w
-  let q := Fintype.card (Sigma t.Option)
-  let d := Fintype.card t.Block
-  change q + d + 25*(q^2+q) ≤ N
-  change d + q ≤ u at ht
-  have hq : q ≤ u := by omega
-  have hs : q^2 ≤ u^2 := Nat.pow_le_pow_left hq 2
-  have hu2 : u ≤ u^2 := by nlinarith
-  omega
-
-/-- Flattening the local verifier to a grid squares its size bound. -/
-theorem HasPolynomialChoicePresentation.gridProjections {R : Type*} [CommRing R] {σ : ℕ → Type*}
-    {f : (n : ℕ) → MvPolynomial (σ n) R} (hp : HasPolynomialChoicePresentation R f) :
-    ∃ A k : ℕ, 0 < A ∧ 0 < k ∧ ∀ᶠ n : ℕ in atTop,
-      ∀ N : ℕ, A*n^k ≤ N → Nonempty (GridProjection R (σ n) (f n) N) := by
-  obtain ⟨C,b,hC,hb, hp⟩ := hp
-  refine ⟨51*C^2, 2*b, by positivity, by positivity, ?_⟩
-  filter_upwards [hp, eventually_ge_atTop 1] with n ht hn
-  obtain ⟨t,htf,ht⟩ := ht
-  intro N hN
-  rw [← htf]
-  apply t.gridProjection (u := C*n^b) (Nat.mul_pos hC (pow_pos (by omega) _)) ht
-  convert hN using 1
-  simp [mul_pow, ← pow_mul, Nat.mul_comm b 2, Nat.mul_assoc]
-
-theorem hardSubcubicGrids_of_choicePresentation {F : Type*} [Field F] {σ : ℕ → Type*}
-    (f : (n : ℕ) → MvPolynomial (σ n) F) (hp : HasPolynomialChoicePresentation F f)
-    {ε : ℝ} (hε : 0 < ε)
-    (hlower : ∀ᶠ n : ℕ in atTop, DegreeBorderSizeAtLeast n ((2:ℝ)^((n:ℝ)^ε)) (f n)) :
-    ∃ δ : ℝ, 0 < δ ∧ HardSubcubicGrids F δ := by
-  obtain ⟨A,k,hA,hk,hp⟩ := hp.gridProjections
-  have hkr : 0 < (k:ℝ) := by exact_mod_cast hk
-  have hpos : 0 < ε / k := div_pos hε hkr
-  exact ⟨(ε / k) / 2, by positivity, hardSubcubicGrids_of_polynomial_projections f hA hk hp
-    hε (by positivity) (by linarith) hlower⟩
-
-/-- The independent-set part of the Tree corollary from a local verifier for
-the signed universal polynomial and its degree-component lower bound. -/
-theorem hardSubcubicGrids_of_signedWitness {F : Type*} [Field F]
-    (hp : HasPolynomialChoicePresentation F (signedWitnessPolynomial F)) {ε : ℝ}
-    (hε : 0 < ε) (hard : SignedWitnessHardness F ε) :
-    ∃ δ : ℝ, 0 < δ ∧ HardSubcubicGrids F δ :=
-  hardSubcubicGrids_of_choicePresentation _ hp hε hard
 
 end IndependentSetGraph
 end

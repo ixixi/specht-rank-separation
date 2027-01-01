@@ -1,4 +1,5 @@
 module
+/- Extracted for the spectral plane proof. Retained the two axis extension results. -/
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import OAI.LinearAlgebra.SpectralBooks.CharacteristicAlternative
 public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtension
@@ -50,21 +51,6 @@ theorem hasSpectralAxisExtensions_of_shiftedCost (K : Type*) [Field K]
   apply P.catZero_of_shiftedCost hg P.sectorBusemann _ cost
   intro o
   exact (Book.blowupSpectralPrices CurvatureBlowup.ultrafilter CurvatureBlowup.scale_pos o P).sectorBusemann
-
-universe u
-
-/-- Reduction of the characteristic-wise conclusion to shifted crossing
-cost, the Student test for spectral flats, and border stretch for profiled
-shortenings. All finite-point extensions are constructed over the same field. -/
-theorem characteristicAlternative_of_shiftedCost (K : Type*) [Field K] (p : ℕ) [CharP K p]
-    (cost : ∀ (E : Type) [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E],
-      SpectralPlacementPrices K E → ShiftedCrossingCost E)
-    (flatTest : ∀ D : ℕ, 2 ≤ D → Nonempty (SpectralPlacementPrices K (EuclideanSpace ℝ (Fin D))) →
-      StudentMatrixTest K D)
-    (borderStretch : ∀ D : ℕ, 2 ≤ D → Crossing.HasProfileShortening K D →
-      ∃ ε : ℝ, 0 < ε ∧ SignedWitnessHardness K ε) : CharacteristicAlternative.{u} p :=
-  characteristicAlternative_of_spectral_extensions K p
-    (fun D _ => hasSpectralAxisExtensions_of_shiftedCost K cost D) flatTest borderStretch
 
 end SpectralBooks
 end LinearAlgebra

@@ -30,6 +30,7 @@ public import Mathlib.Algebra.Polynomial.BigOperators
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 
 set_option backward.privateInPublic true
 set_option backward.privateInPublic.warn false

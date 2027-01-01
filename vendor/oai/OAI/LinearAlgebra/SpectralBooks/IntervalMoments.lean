@@ -1,6 +1,7 @@
 module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import Mathlib.Probability.Moments.ComplexMGF
+public import Mathlib.Analysis.Analytic.Uniqueness
 
 @[expose] public section
 

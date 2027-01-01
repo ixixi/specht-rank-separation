@@ -1,6 +1,7 @@
 module
+/- Extracted for the spectral plane proof. Imported the stack language directly. -/
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
-public import OAI.Computability.RationalHitting.Compiler
+public import OAI.Computability.RationalHitting.StackLanguage
 
 @[expose] public section
 

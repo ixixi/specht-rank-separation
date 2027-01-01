@@ -1,6 +1,7 @@
 module
+/- Extracted for the spectral plane proof. Imported Mathlib directly as in the former transitive Model import. -/
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
-public import OAI.Computability.RationalHitting.Executable
+public import Mathlib
 
 @[expose] public section
 

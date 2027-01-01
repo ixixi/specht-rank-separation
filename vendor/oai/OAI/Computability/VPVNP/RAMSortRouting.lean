@@ -2,6 +2,7 @@ module
 /- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Data.Nat.Bitwise
+public import Batteries.Data.Nat.Bitwise
 public import Mathlib.Data.Nat.Choose.Basic
 
 set_option backward.privateInPublic true
