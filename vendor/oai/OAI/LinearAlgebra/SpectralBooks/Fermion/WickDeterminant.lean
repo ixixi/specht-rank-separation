@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickOrder
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Pascal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickOrder
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Pascal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The full contractions in the fermionic crossing identity
 

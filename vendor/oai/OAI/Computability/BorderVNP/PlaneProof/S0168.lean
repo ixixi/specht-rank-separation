@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0122
-import OAI.Computability.BorderVNP.PlaneProof.S0159
-import OAI.Computability.BorderVNP.PlaneProof.S0084
-import OAI.Computability.BorderVNP.PlaneProof.S0158
-import OAI.Computability.BorderVNP.PlaneProof.S0098
-import Mathlib.Data.Finset.Sort
-import OAI.Computability.BorderVNP.PlaneProof.S0102
-import OAI.Computability.BorderVNP.PlaneProof.S0156
-import OAI.Computability.BorderVNP.PlaneProof.S0114
-import OAI.Computability.BorderVNP.PlaneProof.S0053
-import OAI.Computability.BorderVNP.PlaneProof.S0076
-import OAI.Computability.BorderVNP.PlaneProof.S0148
-import OAI.Computability.BorderVNP.PlaneProof.S0130
-import OAI.Computability.BorderVNP.PlaneProof.S0108
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0122
+public import OAI.Computability.BorderVNP.PlaneProof.S0159
+public import OAI.Computability.BorderVNP.PlaneProof.S0084
+public import OAI.Computability.BorderVNP.PlaneProof.S0158
+public import OAI.Computability.BorderVNP.PlaneProof.S0098
+public import Mathlib.Data.Finset.Sort
+public import OAI.Computability.BorderVNP.PlaneProof.S0102
+public import OAI.Computability.BorderVNP.PlaneProof.S0156
+public import OAI.Computability.BorderVNP.PlaneProof.S0114
+public import OAI.Computability.BorderVNP.PlaneProof.S0053
+public import OAI.Computability.BorderVNP.PlaneProof.S0076
+public import OAI.Computability.BorderVNP.PlaneProof.S0148
+public import OAI.Computability.BorderVNP.PlaneProof.S0130
+public import OAI.Computability.BorderVNP.PlaneProof.S0108
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

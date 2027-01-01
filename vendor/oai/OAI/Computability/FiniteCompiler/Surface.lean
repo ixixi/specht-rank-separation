@@ -1,4 +1,8 @@
-import OAI.Computability.FiniteCompiler.Control
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.FiniteCompiler.Control
+
+@[expose] public section
 
 namespace OAI
 

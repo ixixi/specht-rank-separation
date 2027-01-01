@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
-import OAI.LinearAlgebra.MatrixExponent.Install.Products
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
-import OAI.LinearAlgebra.MatrixExponent.Routing.Fixed
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
+public import OAI.LinearAlgebra.MatrixExponent.Install.Products
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Fixed
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Binary presentations with named local ports

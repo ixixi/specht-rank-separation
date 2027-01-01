@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.AdviceCircuitCompiler
-import OAI.Computability.VPVNP.UniversalCountStackBounds
-import OAI.Computability.VPVNP.VerifierMachine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.AdviceCircuitCompiler
+public import OAI.Computability.VPVNP.UniversalCountStackBounds
+public import OAI.Computability.VPVNP.VerifierMachine
+
+@[expose] public section
 
 /-!
 # The circuit advice for the integer coefficient of the paired family

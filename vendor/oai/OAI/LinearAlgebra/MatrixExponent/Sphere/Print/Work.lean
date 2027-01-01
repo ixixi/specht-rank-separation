@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Shows
-import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
-import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! Build the next host graph from a rule reading only short per-host data. -/
 

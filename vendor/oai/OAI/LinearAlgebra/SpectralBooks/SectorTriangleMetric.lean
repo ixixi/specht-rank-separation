@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SectorTriangle
-import OAI.LinearAlgebra.SpectralBooks.SectorQuadratic
-import OAI.LinearAlgebra.SpectralBooks.NormPatch
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SectorTriangle
+public import OAI.LinearAlgebra.SpectralBooks.SectorQuadratic
+public import OAI.LinearAlgebra.SpectralBooks.NormPatch
+
+@[expose] public section
 
 /-! # The metric of a bounded Euclidean sector, including degenerate sectors -/
 

@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMWordBits
-import Mathlib.Data.Nat.Bitwise
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMWordBits
+public import Mathlib.Data.Nat.Bitwise
+
+@[expose] public section
 
 /-!
 # Little-endian bit scans for the word RAM

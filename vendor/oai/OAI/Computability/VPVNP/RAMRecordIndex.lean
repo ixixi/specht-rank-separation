@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMSortLayers
-import Mathlib.Data.List.OfFn
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortLayers
+public import Mathlib.Data.List.OfFn
+
+@[expose] public section
 
 /-!
 # Row-major indices for grouped transcript records

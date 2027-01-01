@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSortOneStageModel
-import OAI.Computability.VPVNP.RAMTapeSortLayerRows
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortOneStageModel
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRows
+
+@[expose] public section
 
 /-! # Executing one sorting stage of the transcript validator
 

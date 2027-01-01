@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.WireGeodesic
-import Mathlib.Analysis.Convex.Basic
-import Mathlib.Tactic.FunProp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireGeodesic
+public import Mathlib.Analysis.Convex.Basic
+public import Mathlib.Tactic.FunProp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Interpolation on a sector of the spectral wire geometry

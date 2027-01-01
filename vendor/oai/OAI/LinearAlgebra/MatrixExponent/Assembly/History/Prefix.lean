@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
-import Mathlib.Data.Nat.Log
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Dense
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Entry
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
+public import Mathlib.Data.Nat.Log
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Dense
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Entry
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Eliminating the private join variables of a routed wire -/
 

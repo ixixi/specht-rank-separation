@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.BorderCircuitTransport
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
-import OAI.LinearAlgebra.SpectralBooks.PlaneCompression
-import OAI.LinearAlgebra.SpectralBooks.PlaneSizeGap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BorderCircuitTransport
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
+public import OAI.LinearAlgebra.SpectralBooks.PlaneCompression
+public import OAI.LinearAlgebra.SpectralBooks.PlaneSizeGap
+
+@[expose] public section
 
 /-!
 # The circuit contradiction on independent-set grids

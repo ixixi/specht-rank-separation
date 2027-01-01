@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetChoices
-import Mathlib.Order.Filter.AtTopBot.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetChoices
+public import Mathlib.Order.Filter.AtTopBot.Basic
+
+@[expose] public section
 
 /-! # Polynomial-size local choices for a weighted verifier
 

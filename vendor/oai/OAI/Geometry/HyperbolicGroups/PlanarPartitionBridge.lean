@@ -1,7 +1,11 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.RelativePartition
-import OAI.Geometry.HyperbolicGroups.PictureVertexCut
-import OAI.Geometry.HyperbolicGroups.SeparatorCutoff
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.RelativePartition
+public import OAI.Geometry.HyperbolicGroups.PictureVertexCut
+public import OAI.Geometry.HyperbolicGroups.SeparatorCutoff
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
+
+@[expose] public section
 
 /-! # Cost of installing the smaller tagged-permutation calls -/
 

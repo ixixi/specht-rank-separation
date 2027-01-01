@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Update
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Restore
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Depth
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.Hub
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Update
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.Hub
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The finite alphabet of each ordinary key

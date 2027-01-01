@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubicPorts
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubicPorts
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The graph of degree at most three obtained by splitting every vertex -/
 

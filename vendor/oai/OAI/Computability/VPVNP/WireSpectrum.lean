@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.WireTensor
-import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Topology.MetricSpace.Pseudo.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireTensor
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Spectral points on finite multipartite tensors

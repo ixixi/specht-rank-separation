@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeWordShiftBorrow
-import OAI.Computability.VPVNP.RAMTapeWordShiftMove
-import OAI.Computability.VPVNP.RAMTapeWordShiftValue
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordShiftBorrow
+public import OAI.Computability.VPVNP.RAMTapeWordShiftMove
+public import OAI.Computability.VPVNP.RAMTapeWordShiftValue
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed-stack programs for variable word shifts

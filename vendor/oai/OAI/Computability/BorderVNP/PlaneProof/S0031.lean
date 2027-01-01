@@ -1,24 +1,31 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0020
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.Nullstellensatz
-import OAI.Computability.BorderVNP.PlaneProof.S0007
-import OAI.Computability.BorderVNP.PlaneProof.S0018
-import Mathlib.RingTheory.Polynomial.Ideal
-import OAI.Computability.BorderVNP.PlaneProof.S0013
-import OAI.Computability.BorderVNP.ModelGateExtension
-import OAI.Computability.VPVNP.GradedComponents
-import OAI.Computability.BorderVNP.PlaneProof.S0008
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import OAI.Computability.BorderVNP.PlaneProof.S0021
-import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
-import OAI.Computability.VPVNP.EffectiveNullstellensatz
-import OAI.Computability.VPVNP.MacaulayReduction
-import OAI.Computability.BorderVNP.PlaneProof.S0009
-import Mathlib.Logic.Equiv.Fin.Basic
-import OAI.Computability.VPVNP.Circuits
-import OAI.Computability.VPVNP.BalancedCoefficients
+public import OAI.Computability.BorderVNP.PlaneProof.S0020
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.Nullstellensatz
+public import OAI.Computability.BorderVNP.PlaneProof.S0007
+public import OAI.Computability.BorderVNP.PlaneProof.S0018
+public import Mathlib.RingTheory.Polynomial.Ideal
+public import OAI.Computability.BorderVNP.PlaneProof.S0013
+public import OAI.Computability.BorderVNP.ModelGateExtension
+public import OAI.Computability.VPVNP.GradedComponents
+public import OAI.Computability.BorderVNP.PlaneProof.S0008
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import OAI.Computability.BorderVNP.PlaneProof.S0021
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
+public import OAI.Computability.VPVNP.EffectiveNullstellensatz
+public import OAI.Computability.VPVNP.MacaulayReduction
+public import OAI.Computability.BorderVNP.PlaneProof.S0009
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import OAI.Computability.VPVNP.Circuits
+public import OAI.Computability.VPVNP.BalancedCoefficients
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

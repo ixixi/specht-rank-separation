@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.PrimedInputRAMOnce
-import OAI.Computability.VPVNP.PrimedInputRAMOpcodes
-import OAI.Computability.VPVNP.PrimedInputRAMDispatch
-import Mathlib.Data.ZMod.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedInputRAMOnce
+public import OAI.Computability.VPVNP.PrimedInputRAMOpcodes
+public import OAI.Computability.VPVNP.PrimedInputRAMDispatch
+public import Mathlib.Data.ZMod.Defs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Native word instructions for literals and header fields

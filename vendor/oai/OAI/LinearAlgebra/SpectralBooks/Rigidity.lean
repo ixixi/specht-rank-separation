@@ -1,9 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Dual
-import OAI.LinearAlgebra.SpectralBooks.Midpoint
-import OAI.LinearAlgebra.SpectralBooks.Norm
-import OAI.LinearAlgebra.SpectralBooks.NormPatch
-import OAI.LinearAlgebra.SpectralBooks.SectorRays
-import OAI.LinearAlgebra.SpectralBooks.Shorten
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Dual
+public import OAI.LinearAlgebra.SpectralBooks.Midpoint
+public import OAI.LinearAlgebra.SpectralBooks.Norm
+public import OAI.LinearAlgebra.SpectralBooks.NormPatch
+public import OAI.LinearAlgebra.SpectralBooks.SectorRays
+public import OAI.LinearAlgebra.SpectralBooks.Shorten
+
+@[expose] public section
 
 /-! # From shifted crossing costs to spectral curvature
 

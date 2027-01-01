@@ -1,6 +1,13 @@
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Fintype.Perm
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Fintype.Perm
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Extracting squarefree coefficients of parse products

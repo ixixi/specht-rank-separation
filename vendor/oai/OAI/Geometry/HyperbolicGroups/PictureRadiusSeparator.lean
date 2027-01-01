@@ -1,11 +1,15 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMap
-import OAI.Geometry.HyperbolicGroups.PictureCotreeTree
-import OAI.Geometry.HyperbolicGroups.PictureFaceCorners
-import OAI.Geometry.HyperbolicGroups.PictureOutsideColor
-import OAI.Geometry.HyperbolicGroups.TreePathHull
-import OAI.Geometry.HyperbolicGroups.TreeCentroidComponents
-import OAI.Geometry.HyperbolicGroups.FiniteMassTransfer
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMap
+public import OAI.Geometry.HyperbolicGroups.PictureCotreeTree
+public import OAI.Geometry.HyperbolicGroups.PictureFaceCorners
+public import OAI.Geometry.HyperbolicGroups.PictureOutsideColor
+public import OAI.Geometry.HyperbolicGroups.TreePathHull
+public import OAI.Geometry.HyperbolicGroups.TreeCentroidComponents
+public import OAI.Geometry.HyperbolicGroups.FiniteMassTransfer
+
+@[expose] public section
 
 namespace OAI
 

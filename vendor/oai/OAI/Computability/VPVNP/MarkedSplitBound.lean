@@ -1,4 +1,11 @@
-import OAI.Computability.VPVNP.MarkedSplitIdentity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MarkedSplitIdentity
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Cost of the two orders of a marked-index operator

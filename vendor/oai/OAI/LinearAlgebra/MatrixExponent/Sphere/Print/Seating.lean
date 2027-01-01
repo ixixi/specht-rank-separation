@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Coupled
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
-import Mathlib.Data.Fin.Tuple.Basic
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Coupled
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
+public import Mathlib.Data.Fin.Tuple.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Products with one shared rational parameter

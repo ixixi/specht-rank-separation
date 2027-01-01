@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Initial
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Ordering initial data by local keys

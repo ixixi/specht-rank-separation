@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeWordISA
-import OAI.Computability.VPVNP.RAMTapeWordISAClear
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordISA
+public import OAI.Computability.VPVNP.RAMTapeWordISAClear
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Register-level execution of the binary word instructions

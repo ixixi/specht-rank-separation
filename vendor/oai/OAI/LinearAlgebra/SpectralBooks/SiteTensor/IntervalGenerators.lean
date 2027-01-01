@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SpectralExtension
-import OAI.LinearAlgebra.SpectralBooks.ContractionPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpectralExtension
+public import OAI.LinearAlgebra.SpectralBooks.ContractionPrice
+
+@[expose] public section
 
 /-!
 # Price interpolation with two wires to a new site

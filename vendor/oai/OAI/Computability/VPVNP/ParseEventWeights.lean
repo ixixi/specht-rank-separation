@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.Classes
-import OAI.Computability.VPVNP.ParseEvents
-import OAI.Computability.VPVNP.ParseGrammar
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Classes
+public import OAI.Computability.VPVNP.ParseEvents
+public import OAI.Computability.VPVNP.ParseGrammar
+
+@[expose] public section
 
 /-! # Weights of the interval events in an ordered parse
 

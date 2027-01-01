@@ -1,0 +1,264 @@
+version: v0.4
+project:
+  name: Tensor Rank along the Invariant Flag of Two-Row Specht Modules
+  description: >-
+    Two invariant trilinear forms on the same complex two-row Specht module
+    can differ exponentially in tensor rank even though all their one-leg
+    flattenings have rank equal to the dimension d. Realize the module as
+    the harmonic functions on the t-subsets of an N-element set. For
+    1 ≤ t ≤ N/3, expand any nonzero invariant form in the intersection
+    basis and let J be its last nonzero index. With L = J log₂(N/t), each
+    of the asymptotic, ordinary and symmetric tensor ranks R satisfies
+    5L/72 − C ≤ log₂(R/d) ≤ L + 1. One constant works for every size and
+    choice of coefficients. An explicit alternative lower bound is
+    L/17 − 1000. We construct a normalized spectral point assigning at
+    least 2^(9/4) to two-by-two matrix multiplication. The lower bounds
+    hold at every such point. Each rank ratio stays bounded exactly when
+    L does, and tends to infinity exactly when L does. For N = 6J and
+    t = 2J, the binary logarithms of the ranks on the last layer lie
+    between N − O(√(N log N)) and N. On the first layer they equal
+    N h(1/3) + O(log N), with h the binary entropy. The limiting difference
+    per ground-set element is positive even when the two rank choices
+    are made independently.
+  authors: [YURI ODAGIRI]
+  responsible_maintainers: [YURI ODAGIRI]
+  license: Apache-2.0
+classification:
+  arxiv: [math.RA, math.RT, math.CO]
+  msc2020: [15A69, 20C30, 05E10]
+sources:
+  - title: Tensor Rank along the Invariant Flag of Two-Row Specht Modules
+    authors: [YURI ODAGIRI]
+    type: paper
+    id: https://hexagonmath.org/abs/2612.11439v2
+    location: Theorem 1.1, Sections 2–3, Corollary 8.2, Theorem 9.1, equation (21) and Appendices A–B
+    relationship: formalizes
+    license: CC-BY-4.0
+    note: >-
+      The paper and proofs were prepared together. The included PDF and
+      LaTeX source are those archived at https://doi.org/10.5281/zenodo.25847478.
+      Section 1 describes the author's block selection idea and earlier work.
+      The project fields identify the person responsible for the formalization.
+  - title: An upper bound of 9/4 for the matrix multiplication exponent
+    authors: [OpenAI]
+    type: paper
+    id: https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/build/paper.tex
+    location: Proposition 3.1
+    relationship: adapts
+    note: Section 3 adapts finite separation, with explicit tracking of the three shared labels.
+  - title: Universal points in the asymptotic spectrum of tensors
+    authors: [M. Christandl, P. Vrana, J. Zuiddam]
+    type: paper
+    id: https://arxiv.org/abs/1709.07851v3
+    location: Theorem 1.1 and Proposition 1.6
+    relationship: background
+    note: Section 3 uses spectral duality. The code proves the required duality for finite arrays.
+  - title: The matrix multiplication exponent is nine fourths
+    authors: [OpenAI]
+    type: paper
+    id: https://mathcommunity.github.io/oai-math-revised/papers/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf
+    location: Corollary 1.2
+    relationship: adapts
+    note: >-
+      The lower direction over the complex numbers gives a bound for every
+      tensor power of the two-by-two trace product. The proof uses the
+      included Lean development of the exponent and the finite rank criterion.
+  - title: Euclidean geometry in the asymptotic spectrum of tensors
+    authors: [OpenAI]
+    type: paper
+    id: https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf
+    relationship: adapts
+    note: Appendix B uses the spectral geometry of tensor prices and the accompanying Lean proofs.
+  - title: Sharp exponential circuit lower bounds for the noncommutative permanent and determinant
+    authors: [Yilin Liu]
+    type: paper
+    id: https://hexagonmath.org/abs/2611.00994v2
+    location: Section 2 and the proof of Theorem 3.2
+    relationship: adapts
+    note: >-
+      The fixed equilateral triangle and unsigned partition array motivate
+      the estimate in Appendix B. The Lean proof constructs the required
+      point for all balanced partitions.
+  - title: Harmonicity and invariance on slices of the Boolean cube
+    authors: [Y. Filmus, E. Mossel]
+    type: paper
+    id: https://arxiv.org/abs/1507.02713v5
+    location: Section 9.1
+    relationship: background
+    note: The library identifies the polytabloid span with the harmonic subspace used in the comparison.
+  - title: The Kronecker product of Schur functions indexed by two-row shapes or hook shapes
+    authors: [M. H. Rosas]
+    type: paper
+    id: https://arxiv.org/abs/math/0001084v1
+    location: Corollary 5
+    relationship: background
+    note: The library proves the required equal-shape multiplicity formula by orbit sums and complementation.
+related_formalizations:
+  - id: https://github.com/ixixi/specht-rank-separation/tree/0d1f055ef0d0764b893aecee5316ed0bb5c37e0a
+    relationship: builds-on
+    note: >-
+      The paper and original full proofs are included in the project.
+      This comparison adapts their module boundaries for Lean 4.35.0.
+  - id: https://github.com/ixixi/specht-rank-exponents/tree/da2c53db8093d19b63ad03ba98c715d0a6dda280
+    relationship: builds-on
+    note: Eight included duality modules supply comparison and the construction of spectral points.
+  - id: https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean
+    relationship: adapts
+    note: >-
+      The matrix exponent and spectral geometry proofs use selected sources
+      adapted to Lean 4.35.0, with regrouped proofs and module declarations.
+      The Apache License 2.0 and source indexes are included under vendor/oai.
+  - id: https://github.com/harfe/fixed-point-theorems-lean4/tree/770940ddf9878cf61952ed53d910b92bca841838
+    relationship: adapts
+    note: The spectral geometry imports use the selected fixed point results under the MIT license.
+  - id: https://github.com/ZIB-IOL/lemmata/tree/a2dd430f283febd755a6ee6932d0b0fdabfb330c/lean/Lemmata/FockCircuits
+    relationship: adapts
+    note: >-
+      Kirill Khoruzhii's Crossing Decomposition for Subquadratic Noncommutative
+      Circuits is used within the geometric argument. The selected files
+      retain CC BY 4.0. See vendor/lemmata/PLANE-SOURCES.md.
+  - id: https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679
+    relationship: builds-on
+    note: Finite sets, linear algebra, real analysis and entropy.
+status:
+  scope: >-
+    Eight compared statements cover the harmonic dimension, flattenings,
+    the uniform and explicit estimates, their application to the full
+    invariant space, growth of rank ratios and both extreme layers.
+    The counts exclude the eight intentional holes in PalomarA2.Challenge.
+    Priority is unknown.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: PalomarA2.dimension
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.flattenings_and_ranks
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.separation
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.invariant_forms
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.rank_growth
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.first_layer
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.last_layer
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarA2.exponential_gap
+      file: PalomarA2/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      models: [GPT-6]
+      tool_setup: >-
+        GPT-6 prepared the comparison and module port for Lean 4.35.0.
+        The paper credits OpenAI Codex for the development without
+        specifying a model version.
+    - method: other
+      framework: ChatGPT
+      tool_setup: Review material included alternative proofs and checks.
+  notes: >-
+    YURI ODAGIRI directed this project. AI systems generated most of
+    the work, including the Lean formalization. OpenAI Codex contributed
+    to proof development, numerical checks, writing, revision, review
+    and typesetting checks.
+review:
+  status: agent-reviewed
+  reviewers: [OpenAI Codex]
+  notes: >-
+    The human contributor checked and understood parts of the work.
+    Only AI agents reviewed the Lean code. The original reviews of the
+    paper and its proofs preceded this module port and comparison.
+fidelity:
+  divergences: >-
+    The statements use the harmonic model directly. The library proves
+    the Specht identification and the equal-shape multiplicity formula.
+    Point includes ordinary subadditivity. DirectSum is proved for the
+    matrix witness and is unnecessary for the estimates at every eligible
+    point. The last-layer bound uses a potentially different point from
+    the one for matrix multiplication. The first-layer inequality uses
+    natural logarithms. Products, slow divergence, operator classification
+    and the extension to density 17/50 are outside this comparison.
+    The general local limit hypothesis of a separate earlier argument
+    is unused here.
+acknowledgements: >-
+  The proofs use Lean and mathlib. The paper and LaTeX source are
+  licensed under CC BY 4.0. The dependency guide records the third-party
+  licenses, credits and modifications.
+alignment:
+  namespace: PalomarA2
+  statements:
+    - source: Section 2, following Lemma 2.1
+      lean: PalomarA2.dimension
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        If 2t ≤ N the dimension is binom(N,t) − binom(N,t−1), interpreted as one at t = 0.
+    - source: Proposition 2.3 and Lemma 2.4
+      lean: PalomarA2.flattenings_and_ranks
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        For 1 ≤ t, 3t ≤ N, 2J ≤ t and c_J ≠ 0, the three slices are injective and all three ranks lie in increasing order between d and 2d(N/t)^J.
+    - source: Theorems 1.1 and A.1, Section 3
+      lean: PalomarA2.separation
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        A direct-sum additive witness with the matrix bound exists. One C works for all eligible points and all expansions. The same inequality chain holds with L/17 − 1000.
+    - source: Theorem 1.1 and Proposition 2.3
+      lean: PalomarA2.invariant_forms
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        Every nonzero invariant trilinear form has such an expansion. Its three flattenings have rank d and the same point works for every form.
+    - source: Corollary 8.2
+      lean: PalomarA2.rank_growth
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        Along any sequence the boundedness and divergence criteria apply to each rank ratio, including sequences with varying coefficients.
+    - source: Theorem 9.1, first layer
+      lean: PalomarA2.first_layer
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        At N = 3t and J = 0 the finite logarithmic bounds apply to every nonzero multiple of the first form, including odd t.
+    - source: Theorem 9.1, last layer, and Appendix B
+      lean: PalomarA2.last_layer
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        At N = 6J the size constraints force t = 2J and J ≥ 1. The last-layer lower estimate is uniform in the other coefficients.
+    - source: Equation (21)
+      lean: PalomarA2.exponential_gap
+      module: PalomarA2.Solution
+      status: proved
+      note: >-
+        For J = n + 1 the two pure forms give a positive limiting logarithmic gap per element, for each of the nine rank pairs.

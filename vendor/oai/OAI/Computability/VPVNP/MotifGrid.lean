@@ -1,9 +1,16 @@
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Data.Rat.Floor
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Data.Rat.Floor
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Rational width grids for a fixed wire motif

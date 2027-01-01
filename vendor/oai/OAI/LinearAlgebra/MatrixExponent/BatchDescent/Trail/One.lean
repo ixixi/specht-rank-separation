@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Receiving origin labels from neighboring hosts

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Product
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.SumDef
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Product
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.SumDef
+
+@[expose] public section
 
 /-! # Direct sum of finite coefficient tensors -/
 

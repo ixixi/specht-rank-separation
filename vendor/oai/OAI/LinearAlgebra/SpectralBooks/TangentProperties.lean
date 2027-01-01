@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PatchPrice
-import OAI.LinearAlgebra.SpectralBooks.PlacementConvexity
-import OAI.LinearAlgebra.SpectralBooks.Increment
-import OAI.LinearAlgebra.SpectralBooks.TangentPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PatchPrice
+public import OAI.LinearAlgebra.SpectralBooks.PlacementConvexity
+public import OAI.LinearAlgebra.SpectralBooks.Increment
+public import OAI.LinearAlgebra.SpectralBooks.TangentPrice
+
+@[expose] public section
 
 /-! # Structural properties of tangent diagonal prices
 

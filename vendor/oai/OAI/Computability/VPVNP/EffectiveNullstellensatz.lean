@@ -1,9 +1,13 @@
-import OAI.Computability.VPVNP.GraphCertificateExtraction
-import OAI.Computability.VPVNP.LinearNormalization
-import OAI.Computability.VPVNP.MacaulayRelations
-import OAI.Computability.VPVNP.MonicGraphRelation
-import OAI.Computability.VPVNP.PerronBounds
-import OAI.Computability.VPVNP.PerronRelation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GraphCertificateExtraction
+public import OAI.Computability.VPVNP.LinearNormalization
+public import OAI.Computability.VPVNP.MacaulayRelations
+public import OAI.Computability.VPVNP.MonicGraphRelation
+public import OAI.Computability.VPVNP.PerronBounds
+public import OAI.Computability.VPVNP.PerronRelation
+
+@[expose] public section
 
 /-! # The effective weak Nullstellensatz bound for the evaluator
 

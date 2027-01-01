@@ -1,5 +1,9 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Updated imports for grouped proofs. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+
+@[expose] public section
 
 /-! # Extending a circuit while retaining its available operands -/
 

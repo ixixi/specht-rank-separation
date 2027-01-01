@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.TriangleSpan
-import OAI.LinearAlgebra.SpectralBooks.TriangleWidth
-import OAI.LinearAlgebra.SpectralBooks.PriceContinuity
-import OAI.LinearAlgebra.SpectralBooks.TriangleAdditivity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TriangleSpan
+public import OAI.LinearAlgebra.SpectralBooks.TriangleWidth
+public import OAI.LinearAlgebra.SpectralBooks.PriceContinuity
+public import OAI.LinearAlgebra.SpectralBooks.TriangleAdditivity
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # From triangle support density to the homogeneous flat diagonal law
 

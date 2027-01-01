@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PlanarPartitionBridge
-import OAI.Geometry.HyperbolicGroups.SeparatorGrouping
-import OAI.Geometry.HyperbolicGroups.SeparatorComponents
-import OAI.Geometry.HyperbolicGroups.PictureComponentGraph
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PlanarPartitionBridge
+public import OAI.Geometry.HyperbolicGroups.SeparatorGrouping
+public import OAI.Geometry.HyperbolicGroups.SeparatorComponents
+public import OAI.Geometry.HyperbolicGroups.PictureComponentGraph
+
+@[expose] public section
 
 namespace OAI
 

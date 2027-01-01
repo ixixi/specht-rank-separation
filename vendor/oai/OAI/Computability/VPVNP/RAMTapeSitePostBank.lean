@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSiteTerminal
-import OAI.Computability.VPVNP.RAMTapeSortStages
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSiteTerminal
+public import OAI.Computability.VPVNP.RAMTapeSortStages
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The shared bank for sorting and checking the predecessor records -/
 

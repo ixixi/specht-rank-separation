@@ -1,13 +1,20 @@
-import OAI.Computability.VPVNP.Barycenter
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Algebra.Order.Group.MinMax
-import Mathlib.Topology.MetricSpace.Pseudo.Defs
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Barycenter
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.Order.Group.MinMax
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Spectral wire geometry and compression estimates

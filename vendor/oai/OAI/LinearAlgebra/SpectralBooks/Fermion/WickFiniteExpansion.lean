@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFinite
-import OAI.LinearAlgebra.SpectralBooks.Fermion.CARWeighted
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickSkew
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFinite
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.CARWeighted
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickSkew
+
+@[expose] public section
 
 /-! # Wick expansion of the truncated differentiated fields -/
 

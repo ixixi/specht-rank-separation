@@ -1,7 +1,14 @@
-import Mathlib.Analysis.Convex.Cone.Extension
-import Mathlib.Topology.ContinuousMap.Compact
-import Mathlib.Topology.ContinuousMap.Ordered
-import Mathlib.Algebra.Order.Module.PositiveLinearMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Cone.Extension
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Topology.ContinuousMap.Ordered
+public import Mathlib.Algebra.Order.Module.PositiveLinearMap
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Decomposition of a real continuous functional into positive functionals -/
 

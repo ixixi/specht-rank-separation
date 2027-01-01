@@ -1,7 +1,11 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.MappedPicture
-import OAI.Geometry.HyperbolicGroups.PairingForest
-import OAI.Geometry.HyperbolicGroups.PictureDual
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.MappedPicture
+public import OAI.Geometry.HyperbolicGroups.PairingForest
+public import OAI.Geometry.HyperbolicGroups.PictureDual
+
+@[expose] public section
 
 namespace OAI
 

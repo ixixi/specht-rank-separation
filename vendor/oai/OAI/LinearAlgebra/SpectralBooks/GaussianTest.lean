@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.NormalTail
-import Mathlib.Probability.CDF
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.NormalTail
+public import Mathlib.Probability.CDF
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Quantile consequences of the Gaussian rectangular bound
 

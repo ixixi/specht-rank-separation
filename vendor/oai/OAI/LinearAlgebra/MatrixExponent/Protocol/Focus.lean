@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Frame
-import OAI.LinearAlgebra.MatrixExponent.Install.SumOut
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Alignment
-import OAI.LinearAlgebra.MatrixExponent.Routing.Uniform.System
-import OAI.LinearAlgebra.MatrixExponent.Routing.Packets
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
-import OAI.LinearAlgebra.MatrixExponent.Routing.Fixed
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Wired
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Install.SumOut
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Alignment
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Uniform.System
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Packets
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Fixed
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Wired
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Common binary local coordinates for finitely many tensor classes -/
 

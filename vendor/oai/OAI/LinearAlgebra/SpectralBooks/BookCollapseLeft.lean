@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.BookFiber
-import OAI.LinearAlgebra.SpectralBooks.GroupedProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookFiber
+public import OAI.LinearAlgebra.SpectralBooks.GroupedProduct
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Grouping the left private sites at the common site -/
 

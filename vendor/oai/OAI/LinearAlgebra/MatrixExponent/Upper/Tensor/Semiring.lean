@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Blocks
-import Mathlib.Logic.Equiv.Sum
-import Mathlib.Logic.Equiv.Prod
-import Mathlib.Algebra.Ring.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Blocks
+public import Mathlib.Logic.Equiv.Sum
+public import Mathlib.Logic.Equiv.Prod
+public import Mathlib.Algebra.Ring.Defs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeInputPorts
-import OAI.Computability.VPVNP.UniversalMachine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInputPorts
+public import OAI.Computability.VPVNP.UniversalMachine
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Extracting the literal self-delimiting table prefix

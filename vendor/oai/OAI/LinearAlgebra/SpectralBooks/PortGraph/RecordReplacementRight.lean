@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementRightIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementRightIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
+
+@[expose] public section
 
 /-! # The right inverse on accepted finite map representatives -/
 

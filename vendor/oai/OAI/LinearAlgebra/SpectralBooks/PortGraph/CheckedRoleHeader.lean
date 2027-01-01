@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoices
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PatchRoleHeader
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoices
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PatchRoleHeader
+
+@[expose] public section
 
 /-! # Encoding roles from the checked record catalogue -/
 

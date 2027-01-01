@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.TensorSpectralComparison
-import OAI.Computability.VPVNP.MotifWirePowers
-import OAI.Computability.VPVNP.MotifOrdinarySum
-import OAI.Computability.VPVNP.MotifSupplyEnergy
-import OAI.Computability.VPVNP.MotifWidths
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TensorSpectralComparison
+public import OAI.Computability.VPVNP.MotifWirePowers
+public import OAI.Computability.VPVNP.MotifOrdinarySum
+public import OAI.Computability.VPVNP.MotifSupplyEnergy
+public import OAI.Computability.VPVNP.MotifWidths
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed base identities for wire motifs

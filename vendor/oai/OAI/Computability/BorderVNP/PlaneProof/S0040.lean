@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0029
-import Mathlib.Logic.Equiv.Fin.Basic
-import OAI.Computability.BorderVNP.PlaneProof.S0018
-import OAI.Computability.BorderVNP.PlaneProof.S0027
-import OAI.Computability.BorderVNP.PlaneProof.S0016
-import Mathlib.Algebra.Group.Subgroup.Lattice
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import OAI.Computability.BorderVNP.PlaneProof.S0006
-import OAI.Computability.BorderVNP.PlaneProof.S0030
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Algebra.Group.PUnit
-import Mathlib.Data.List.MinMax
-import Mathlib.Data.List.FinRange
-import Mathlib.Algebra.Order.Floor.Ring
+public import OAI.Computability.BorderVNP.PlaneProof.S0029
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import OAI.Computability.BorderVNP.PlaneProof.S0018
+public import OAI.Computability.BorderVNP.PlaneProof.S0027
+public import OAI.Computability.BorderVNP.PlaneProof.S0016
+public import Mathlib.Algebra.Group.Subgroup.Lattice
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import OAI.Computability.BorderVNP.PlaneProof.S0006
+public import OAI.Computability.BorderVNP.PlaneProof.S0030
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.Group.PUnit
+public import Mathlib.Data.List.MinMax
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Algebra.Order.Floor.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

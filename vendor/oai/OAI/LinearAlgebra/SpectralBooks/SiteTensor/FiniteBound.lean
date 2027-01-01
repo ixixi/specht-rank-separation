@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Identity
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Identity
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireProduct
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Prices of the two exterior restrictions
 

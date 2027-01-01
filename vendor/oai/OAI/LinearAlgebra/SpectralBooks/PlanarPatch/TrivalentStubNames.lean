@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
-import Mathlib.Data.List.NodupEquivFin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
+public import Mathlib.Data.List.NodupEquivFin
+
+@[expose] public section
 
 /-! # Retaining the original boundary names in the tree replacement -/
 

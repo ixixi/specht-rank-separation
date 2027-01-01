@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Scale
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Scale
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Sizes that can be absorbed by the grouping parameter

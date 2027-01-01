@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.BinaryJointConvexity
-import OAI.LinearAlgebra.SpectralBooks.FiniteIntervalExtension
-import OAI.LinearAlgebra.SpectralBooks.GridCubeExtension
-import OAI.LinearAlgebra.SpectralBooks.SpectralBookConstruction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BinaryJointConvexity
+public import OAI.LinearAlgebra.SpectralBooks.FiniteIntervalExtension
+public import OAI.LinearAlgebra.SpectralBooks.GridCubeExtension
+public import OAI.LinearAlgebra.SpectralBooks.SpectralBookConstruction
+
+@[expose] public section
 
 /-! # From a Euclidean spectral flat to the three-page book
 

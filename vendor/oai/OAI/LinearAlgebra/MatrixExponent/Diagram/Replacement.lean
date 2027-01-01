@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Basic
-import OAI.LinearAlgebra.MatrixExponent.CompareExchange
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Basic
+public import OAI.LinearAlgebra.MatrixExponent.CompareExchange
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Comparing size and volume conventions -/

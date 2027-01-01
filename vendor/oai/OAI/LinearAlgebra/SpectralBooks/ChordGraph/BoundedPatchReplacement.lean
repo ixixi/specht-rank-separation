@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementClass
-import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementMaps
-import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementTerm
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchBatchCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementClass
+public import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementMaps
+public import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementTerm
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchBatchCost
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Replacing a bounded polygon patch by an ordinary sum of ordered trees
 

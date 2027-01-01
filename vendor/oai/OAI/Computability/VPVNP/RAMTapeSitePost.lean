@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSitePostStartup
-import OAI.Computability.VPVNP.RAMTapeSitePostSpec
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSitePostStartup
+public import OAI.Computability.VPVNP.RAMTapeSitePostSpec
+
+@[expose] public section
 
 /-!
 # Exact path count for the finite site memory pass

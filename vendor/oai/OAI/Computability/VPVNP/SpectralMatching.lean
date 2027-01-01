@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.ExtensionAmplification
-import OAI.Computability.VPVNP.SpectralStrictComparison
-import OAI.Computability.VPVNP.SpectralPolynomialBound
-import OAI.Computability.VPVNP.StarGrowth
-import Mathlib.Algebra.MvPolynomial.Eval
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ExtensionAmplification
+public import OAI.Computability.VPVNP.SpectralStrictComparison
+public import OAI.Computability.VPVNP.SpectralPolynomialBound
+public import OAI.Computability.VPVNP.StarGrowth
+public import Mathlib.Algebra.MvPolynomial.Eval
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Matching the prescribed generator values in an exact extension

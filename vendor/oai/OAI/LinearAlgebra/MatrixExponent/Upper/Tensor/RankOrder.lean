@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
-import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Rank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Rank
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

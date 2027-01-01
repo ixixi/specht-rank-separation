@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordContourReturn
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordContourReturn
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+
+@[expose] public section
 
 /-! # The forest and stub order of the reconstructed old map
 

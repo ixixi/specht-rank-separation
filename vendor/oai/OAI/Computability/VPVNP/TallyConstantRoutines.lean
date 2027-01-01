@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.TallyStacks
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TallyStacks
+
+@[expose] public section
 
 /-! # Fixed literal and clear instructions for unary parameters -/
 

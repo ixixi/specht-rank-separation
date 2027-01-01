@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.WireTensor
-import Mathlib.Logic.Equiv.Sum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireTensor
+public import Mathlib.Logic.Equiv.Sum
+
+@[expose] public section
 
 /-!
 # Direct sums and products up to local restriction

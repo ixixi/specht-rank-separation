@@ -1,20 +1,27 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0384
-import OAI.Computability.BorderVNP.PlaneProof.S0367
-import OAI.Computability.BorderVNP.PlaneProof.S0349
-import OAI.Computability.BorderVNP.PlaneProof.S0341
-import OAI.Computability.BorderVNP.PlaneProof.S0339
-import OAI.Computability.BorderVNP.PlaneProof.S0358
-import OAI.Computability.BorderVNP.PlaneProof.S0383
-import OAI.Computability.BorderVNP.PlaneProof.S0030
-import OAI.Computability.BorderVNP.PlaneProof.S0376
-import OAI.Computability.BorderVNP.PlaneProof.S0368
-import OAI.Computability.BorderVNP.PlaneProof.S0319
-import OAI.Computability.BorderVNP.PlaneProof.S0385
-import Mathlib.Data.Prod.Lex
-import OAI.Computability.BorderVNP.PlaneProof.S0322
-import OAI.Computability.BorderVNP.PlaneProof.S0332
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0384
+public import OAI.Computability.BorderVNP.PlaneProof.S0367
+public import OAI.Computability.BorderVNP.PlaneProof.S0349
+public import OAI.Computability.BorderVNP.PlaneProof.S0341
+public import OAI.Computability.BorderVNP.PlaneProof.S0339
+public import OAI.Computability.BorderVNP.PlaneProof.S0358
+public import OAI.Computability.BorderVNP.PlaneProof.S0383
+public import OAI.Computability.BorderVNP.PlaneProof.S0030
+public import OAI.Computability.BorderVNP.PlaneProof.S0376
+public import OAI.Computability.BorderVNP.PlaneProof.S0368
+public import OAI.Computability.BorderVNP.PlaneProof.S0319
+public import OAI.Computability.BorderVNP.PlaneProof.S0385
+public import Mathlib.Data.Prod.Lex
+public import OAI.Computability.BorderVNP.PlaneProof.S0322
+public import OAI.Computability.BorderVNP.PlaneProof.S0332
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

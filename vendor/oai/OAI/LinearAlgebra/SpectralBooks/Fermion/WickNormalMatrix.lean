@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFields
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickHomogeneous
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFinite
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFields
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickHomogeneous
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFinite
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Stabilization of normal products on finite Fock spaces -/
 

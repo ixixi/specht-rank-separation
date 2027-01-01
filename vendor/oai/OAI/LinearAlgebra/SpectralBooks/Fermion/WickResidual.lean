@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Ordered unmatched fields under exchange of the two Wick blocks -/
 

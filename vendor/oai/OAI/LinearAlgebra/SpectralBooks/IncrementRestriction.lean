@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.DiagonalRestriction
-import OAI.LinearAlgebra.SpectralBooks.IncrementFormat
-import OAI.LinearAlgebra.SpectralBooks.ZariskiCurve
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalRestriction
+public import OAI.LinearAlgebra.SpectralBooks.IncrementFormat
+public import OAI.LinearAlgebra.SpectralBooks.ZariskiCurve
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Restriction of the product of common-label diagonals
 

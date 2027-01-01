@@ -1,7 +1,11 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Adapted to Lean 4.35.0 and the corresponding mathlib API. -/
-import Mathlib
-import FixedPointTheorems.apply_cubical_sperner
-import FixedPointTheorems.convex_homeos
+public import Mathlib
+public import FixedPointTheorems.apply_cubical_sperner
+public import FixedPointTheorems.convex_homeos
+
+@[expose] public section
 
 /-!
 # Brouwer's fixed-point theorem

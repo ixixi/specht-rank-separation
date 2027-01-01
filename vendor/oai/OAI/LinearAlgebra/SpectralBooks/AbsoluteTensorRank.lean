@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.AlgebraicExtensionRank
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.FieldTheory.PrimeField
-import Mathlib.Algebra.Algebra.ZMod
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.AlgebraicExtensionRank
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.FieldTheory.PrimeField
+public import Mathlib.Algebra.Algebra.ZMod
+
+@[expose] public section
 
 /-! # Asymptotic rank over all fields of a characteristic
 

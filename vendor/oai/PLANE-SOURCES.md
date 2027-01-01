@@ -7,3 +7,5 @@ The selected sources prove the existence of a spectral price on the plane and su
 For Lean 4.35.0, groups of independent files under `BorderVNP` share an import list. Each constituent has its own section and a comment identifying the source module. Some sections are in separate files to allow independent checking. These files, and other files marked as modified, have the changes listed in the index. The other dependency directories carry their own source and license information.
 
 The local files `OAI/Lean435OpenPrivate.lean` and `OAI/Lean435GroupedPrivate.lean` define commands for referring to private declarations in the selected upstream files. Each checks that its target exists and adds the corresponding alias to the current section's open declarations. These commands do not add mathematical declarations.
+
+For this distribution the selected sources also use Lean 4.35.0 modules. The [dependency guide](../README.md) describes the visibility changes. The local digests in the index refer to these files.

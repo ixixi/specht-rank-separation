@@ -1,8 +1,12 @@
-import Mathlib.GroupTheory.GroupAction.Basic
-import Mathlib.Data.Fintype.Pi
-import OAI.LinearAlgebra.MatrixExponent.Routing.Round
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryPrices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.GroupTheory.GroupAction.Basic
+public import Mathlib.Data.Fintype.Pi
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Round
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryPrices
+
+@[expose] public section
 
 /-!
 # Finite observations of a pointed group action

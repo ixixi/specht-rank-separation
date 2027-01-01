@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeISAPorts
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeISAPorts
+
+@[expose] public section
 
 /-! # Reclaiming the finite workspace of a slice-field multiplication call -/
 

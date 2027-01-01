@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.ExactOneOccurrences
-import OAI.Computability.VPVNP.HardnessWeights
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ExactOneOccurrences
+public import OAI.Computability.VPVNP.HardnessWeights
+
+@[expose] public section
 
 /-!
 # Bounding the number of clauses by the number of literals

@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Waves.Price
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Shows
-import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Ballot
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
-import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Weight
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Ballot
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Weight
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Choosing physical codes for dictionary addresses

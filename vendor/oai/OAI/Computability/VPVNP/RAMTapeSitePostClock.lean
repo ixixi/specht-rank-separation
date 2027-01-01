@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSitePost
-import Mathlib.Data.Nat.Choose.Bounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSitePost
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
 
 /-! # Physical clock for the complete local memory verification -/
 

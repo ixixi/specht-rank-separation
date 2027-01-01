@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.DiagonalRaw
-import Mathlib.Data.Fintype.Option
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.DiagonalRaw
+public import Mathlib.Data.Fintype.Option
+
+@[expose] public section
 
 /-! # Natural numbers in the tensor semiring -/
 

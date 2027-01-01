@@ -1,20 +1,30 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0285
-import OAI.Computability.BorderVNP.PlaneProof.S0010
-import OAI.Computability.BorderVNP.PlaneProof.S0690B
-import OAI.Computability.BorderVNP.PlaneProof.S0655
-import OAI.Computability.BorderVNP.PlaneProof.S0697B
-import OAI.Computability.BorderVNP.PlaneProof.S0698
-import OAI.Computability.BorderVNP.PlaneProof.S0690
-import OAI.Computability.BorderVNP.PlaneProof.S0666B
-import OAI.Computability.BorderVNP.PlaneProof.S0557B
-import OAI.Computability.BorderVNP.PlaneProof.S0646B
-import OAI.Computability.BorderVNP.PlaneProof.S0640B
-import OAI.Computability.BorderVNP.PlaneProof.S0673
-import OAI.Computability.BorderVNP.PlaneProof.S0670B
-import OAI.Computability.BorderVNP.PlaneProof.S0654B
-import OAI.Computability.BorderVNP.PlaneProof.S0494B
-import OAI.Computability.BorderVNP.PlaneProof.S0490B
+public import OAI.Computability.BorderVNP.PlaneProof.S0285
+public import OAI.Computability.BorderVNP.PlaneProof.S0010
+public import OAI.Computability.BorderVNP.PlaneProof.S0690B
+public import OAI.Computability.BorderVNP.PlaneProof.S0655
+public import OAI.Computability.BorderVNP.PlaneProof.S0697B
+public import OAI.Computability.BorderVNP.PlaneProof.S0698
+public import OAI.Computability.BorderVNP.PlaneProof.S0690
+public import OAI.Computability.BorderVNP.PlaneProof.S0666B
+public import OAI.Computability.BorderVNP.PlaneProof.S0557B
+public import OAI.Computability.BorderVNP.PlaneProof.S0646B
+public import OAI.Computability.BorderVNP.PlaneProof.S0640B
+public import OAI.Computability.BorderVNP.PlaneProof.S0673
+public import OAI.Computability.BorderVNP.PlaneProof.S0670B
+public import OAI.Computability.BorderVNP.PlaneProof.S0654B
+public import OAI.Computability.BorderVNP.PlaneProof.S0494B
+public import OAI.Computability.BorderVNP.PlaneProof.S0490B
+public meta import Lean
+
+set_option compiler.relaxedMetaCheck true
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+
+@[expose] public section
 
 /-! # The binary diagonal price on occupied sites
 

@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.ContractionValue
-import OAI.Computability.VPVNP.StarEmbedding
-import OAI.Computability.VPVNP.MatrixWire
-import OAI.Computability.VPVNP.WireSpectrum
-import Mathlib.LinearAlgebra.Matrix.Rank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ContractionValue
+public import OAI.Computability.VPVNP.StarEmbedding
+public import OAI.Computability.VPVNP.MatrixWire
+public import OAI.Computability.VPVNP.WireSpectrum
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Contraction of a split pair of wires

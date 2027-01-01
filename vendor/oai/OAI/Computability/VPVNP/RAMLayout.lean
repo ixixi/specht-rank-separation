@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMSortRouting
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortRouting
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The communication fields of the RAM transcript

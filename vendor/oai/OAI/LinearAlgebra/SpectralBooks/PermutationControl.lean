@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.PermutationStretch
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import Mathlib.LinearAlgebra.Pi
-import Mathlib.Data.Fintype.BigOperators
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PermutationStretch
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+public import Mathlib.LinearAlgebra.Pi
+public import Mathlib.Data.Fintype.BigOperators
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The two upper restrictions for permutation stretch
 

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelTensor
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelContraction
-import OAI.LinearAlgebra.SpectralBooks.DiagonalRestriction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelTensor
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelContraction
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalRestriction
+
+@[expose] public section
 
 /-! # Degeneration for copying a label shared by two sites
 

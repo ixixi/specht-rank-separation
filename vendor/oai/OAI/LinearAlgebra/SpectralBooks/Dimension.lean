@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.GaussianTest
-import OAI.LinearAlgebra.SpectralBooks.StudentLaw
-import OAI.LinearAlgebra.SpectralBooks.StudentThreshold
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GaussianTest
+public import OAI.LinearAlgebra.SpectralBooks.StudentLaw
+public import OAI.LinearAlgebra.SpectralBooks.StudentThreshold
+
+@[expose] public section
 
 /-! # From unbounded flat dimensions to the Gaussian rectangular test -/
 

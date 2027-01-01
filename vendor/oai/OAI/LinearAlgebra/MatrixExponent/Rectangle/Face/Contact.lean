@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Support
-import OAI.LinearAlgebra.MatrixExponent.UpperBound
-import Mathlib.Analysis.Convex.Continuous
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Minimum.FaceZero
-import Mathlib.Topology.Order.Monotone
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Support
+public import OAI.LinearAlgebra.MatrixExponent.UpperBound
+public import Mathlib.Analysis.Convex.Continuous
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Minimum.FaceZero
+public import Mathlib.Topology.Order.Monotone
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

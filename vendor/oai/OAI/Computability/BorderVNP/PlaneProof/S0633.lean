@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0515B
-import OAI.Computability.BorderVNP.PlaneProof.S0562
-import OAI.Computability.BorderVNP.PlaneProof.S0608B
-import OAI.Computability.BorderVNP.PlaneProof.S0599B
-import OAI.Computability.BorderVNP.PlaneProof.S0609
-import OAI.Computability.BorderVNP.PlaneProof.S0550
-import OAI.Computability.BorderVNP.PlaneProof.S0619B
-import OAI.Computability.BorderVNP.PlaneProof.S0507B
-import OAI.Computability.BorderVNP.PlaneProof.S0546
-import OAI.Computability.BorderVNP.PlaneProof.S0532
-import OAI.Computability.BorderVNP.PlaneProof.S0532B
-import OAI.Computability.BorderVNP.PlaneProof.S0484
-import OAI.Computability.BorderVNP.PlaneProof.S0554
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0515B
+public import OAI.Computability.BorderVNP.PlaneProof.S0562
+public import OAI.Computability.BorderVNP.PlaneProof.S0608B
+public import OAI.Computability.BorderVNP.PlaneProof.S0599B
+public import OAI.Computability.BorderVNP.PlaneProof.S0609
+public import OAI.Computability.BorderVNP.PlaneProof.S0550
+public import OAI.Computability.BorderVNP.PlaneProof.S0619B
+public import OAI.Computability.BorderVNP.PlaneProof.S0507B
+public import OAI.Computability.BorderVNP.PlaneProof.S0546
+public import OAI.Computability.BorderVNP.PlaneProof.S0532
+public import OAI.Computability.BorderVNP.PlaneProof.S0532B
+public import OAI.Computability.BorderVNP.PlaneProof.S0484
+public import OAI.Computability.BorderVNP.PlaneProof.S0554
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

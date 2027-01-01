@@ -1,8 +1,15 @@
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.List.OfFn
-import Mathlib.Data.Nat.Basic
-import OAI.Computability.BinPacking.CookLevin.CircuitEncodingBridge
-import OAI.Computability.BinPacking.CookLevin.MachineCircuit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Data.Nat.Basic
+public import OAI.Computability.BinPacking.CookLevin.CircuitEncodingBridge
+public import OAI.Computability.BinPacking.CookLevin.MachineCircuit
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

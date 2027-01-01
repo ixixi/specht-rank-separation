@@ -1,9 +1,16 @@
-import Mathlib.Data.Fin.Embedding
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import OAI.Computability.BinPacking.Computation.MachineCloudPrefix
-import OAI.Computability.BinPacking.Reductions.MachineTransducer
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fin.Embedding
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import OAI.Computability.BinPacking.Computation.MachineCloudPrefix
+public import OAI.Computability.BinPacking.Reductions.MachineTransducer
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

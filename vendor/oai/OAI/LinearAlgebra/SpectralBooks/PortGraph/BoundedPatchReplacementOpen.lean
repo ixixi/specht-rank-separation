@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacement
-import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementSmall
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacement
+public import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementSmall
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneMap
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The patch replacement theorem on the original open incidence graph -/
 

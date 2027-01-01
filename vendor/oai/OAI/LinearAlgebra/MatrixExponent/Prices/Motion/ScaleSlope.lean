@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
-import Mathlib.Topology.Instances.Real.Lemmas
-import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
-import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.GroupedDoubling
-import OAI.LinearAlgebra.SpectralBooks.WireCollapse
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroupedDoubling
+public import OAI.LinearAlgebra.SpectralBooks.WireCollapse
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Doubling a spectral price over every field -/
 

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
-import OAI.LinearAlgebra.SpectralBooks.WireSymmetry
-import Mathlib.Tactic.FinCases
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
+public import OAI.LinearAlgebra.SpectralBooks.WireSymmetry
+public import Mathlib.Tactic.FinCases
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Moving one index along an identity wire

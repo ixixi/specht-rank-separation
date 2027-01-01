@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

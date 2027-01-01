@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Integral.Model
-import Mathlib.Algebra.MvPolynomial.Eval
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Integral.Model
+public import Mathlib.Algebra.MvPolynomial.Eval
+
+@[expose] public section
 
 /-!
 # Public seeds and division-free arithmetic verification

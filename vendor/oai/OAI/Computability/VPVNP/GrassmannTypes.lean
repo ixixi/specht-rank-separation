@@ -1,6 +1,10 @@
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Basic.Real.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
 
 /-!
 # The binary Grassmannian and its distance classes

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
-import Lean.Elab.Tactic.Omega
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent
 

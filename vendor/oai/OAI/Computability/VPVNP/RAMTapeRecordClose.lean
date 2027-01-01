@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeRecordWord
-import OAI.Computability.VPVNP.RAMSortBlockSlices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeRecordWord
+public import OAI.Computability.VPVNP.RAMSortBlockSlices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Completing the serialized pre-sort block

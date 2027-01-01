@@ -1,17 +1,24 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0028
-import OAI.Computability.BorderVNP.PlaneProof.S0005
-import Mathlib.Data.Fin.Tuple.Sort
-import OAI.Computability.VPVNP.LogBounds
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import OAI.Computability.BorderVNP.PlaneProof.S0029
-import OAI.Computability.BorderVNP.PlaneProof.S0018
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.Algebra.MvPolynomial.CommRing
-import OAI.Computability.BorderVNP.PlaneProof.S0026
-import Mathlib.RingTheory.Valuation.ValuationSubring
+public import OAI.Computability.BorderVNP.PlaneProof.S0028
+public import OAI.Computability.BorderVNP.PlaneProof.S0005
+public import Mathlib.Data.Fin.Tuple.Sort
+public import OAI.Computability.VPVNP.LogBounds
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import OAI.Computability.BorderVNP.PlaneProof.S0029
+public import OAI.Computability.BorderVNP.PlaneProof.S0018
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import OAI.Computability.BorderVNP.PlaneProof.S0026
+public import Mathlib.RingTheory.Valuation.ValuationSubring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

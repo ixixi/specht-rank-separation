@@ -1,28 +1,35 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.VPVNP.RAMWordBits
-import OAI.Computability.VPVNP.RAMTapeStacks
-import Mathlib.Tactic.DeriveFintype
-import OAI.Computability.VPVNP.RAMTapeInputRoutines
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
-import OAI.Computability.VPVNP.EvaluatorInputBank
-import OAI.Computability.VPVNP.AffinePinIndex
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Data.Fintype.BigOperators
-import OAI.Computability.VPVNP.CircuitSize
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.Data.Finset.Sort
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fin.Embedding
-import Mathlib.Tactic
-import Mathlib.Algebra.MonoidAlgebra.Support
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Data.Int.ModEq
-import Mathlib.Tactic.Linarith
+public import OAI.Computability.VPVNP.RAMWordBits
+public import OAI.Computability.VPVNP.RAMTapeStacks
+public import Mathlib.Tactic.DeriveFintype
+public import OAI.Computability.VPVNP.RAMTapeInputRoutines
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.VPVNP.EvaluatorInputBank
+public import OAI.Computability.VPVNP.AffinePinIndex
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Data.Fintype.BigOperators
+public import OAI.Computability.VPVNP.CircuitSize
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fin.Embedding
+public import Mathlib.Tactic
+public import Mathlib.Algebra.MonoidAlgebra.Support
+public import Mathlib.Algebra.MvPolynomial.Degrees
+public import Mathlib.Data.Int.ModEq
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

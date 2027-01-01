@@ -1,17 +1,24 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0213
-import OAI.Computability.BorderVNP.PlaneProof.S0189
-import OAI.Computability.BorderVNP.PlaneProof.S0155
-import Mathlib.Algebra.BigOperators.Intervals
-import OAI.Computability.QuantumFactoring.BitStackListFlatten
-import OAI.Computability.BorderVNP.PlaneProof.S0198
-import OAI.Computability.BorderVNP.PlaneProof.S0105
-import OAI.Computability.QuantumFactoring.BitStackMultiplier
-import OAI.Computability.QuantumFactoring.Procedure
-import OAI.Computability.BorderVNP.PlaneProof.S0114
-import OAI.Computability.BorderVNP.PlaneProof.S0202
-import OAI.Computability.BorderVNP.PlaneProof.S0214
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0213
+public import OAI.Computability.BorderVNP.PlaneProof.S0189
+public import OAI.Computability.BorderVNP.PlaneProof.S0155
+public import Mathlib.Algebra.BigOperators.Intervals
+public import OAI.Computability.QuantumFactoring.BitStackListFlatten
+public import OAI.Computability.BorderVNP.PlaneProof.S0198
+public import OAI.Computability.BorderVNP.PlaneProof.S0105
+public import OAI.Computability.QuantumFactoring.BitStackMultiplier
+public import OAI.Computability.QuantumFactoring.Procedure
+public import OAI.Computability.BorderVNP.PlaneProof.S0114
+public import OAI.Computability.BorderVNP.PlaneProof.S0202
+public import OAI.Computability.BorderVNP.PlaneProof.S0214
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

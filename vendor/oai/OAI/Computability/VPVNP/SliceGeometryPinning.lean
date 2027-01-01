@@ -1,9 +1,16 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Set.Card
-import Mathlib.Algebra.Field.Basic
-import Mathlib.Algebra.Algebra.Basic
-import Mathlib.RingTheory.SimpleRing.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Set.Card
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Algebra.Algebra.Basic
+public import Mathlib.RingTheory.SimpleRing.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite slices from coordinate projections

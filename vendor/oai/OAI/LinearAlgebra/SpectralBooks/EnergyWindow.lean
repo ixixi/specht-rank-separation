@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.EnergyStates
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.EnergyStates
+
+@[expose] public section
 
 /-! # The fermionic partition function in an energy interval
 

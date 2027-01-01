@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.SpectralCompactGap
-import OAI.Computability.VPVNP.SpectralStateHom
-import OAI.Computability.VPVNP.SpectralCatalyst
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralCompactGap
+public import OAI.Computability.VPVNP.SpectralStateHom
+public import OAI.Computability.VPVNP.SpectralCatalyst
+
+@[expose] public section
 
 /-!
 # Uniform comparison of powers from spectral separation

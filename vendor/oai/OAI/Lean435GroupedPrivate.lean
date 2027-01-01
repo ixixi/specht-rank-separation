@@ -1,4 +1,12 @@
-import Lean.Elab.Command
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Lean.Elab.Command
+public meta import Lean.Elab.Command
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- Resolve each private alias inside the specified bundle. A suffix
 must identify a unique declaration, unless the namespace is explicit.

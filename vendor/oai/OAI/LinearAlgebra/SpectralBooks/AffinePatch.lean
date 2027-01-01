@@ -1,4 +1,8 @@
-import Mathlib.Analysis.Convex.Intrinsic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Intrinsic
+
+@[expose] public section
 
 /-! # Centering a Euclidean patch in its affine span -/
 

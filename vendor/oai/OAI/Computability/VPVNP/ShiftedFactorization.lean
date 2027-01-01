@@ -1,7 +1,14 @@
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Matrix.Mul
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.LinearAlgebra.Matrix.Rank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The two energy cutoffs in the shifted crossing

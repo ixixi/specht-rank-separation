@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Host
-import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Pruned
-import Mathlib.Data.List.NodupEquivFin
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Depth
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Pruned
+public import Mathlib.Data.List.NodupEquivFin
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Number of bundle incidences after routing -/
 

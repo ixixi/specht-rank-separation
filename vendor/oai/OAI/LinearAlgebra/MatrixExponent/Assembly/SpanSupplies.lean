@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selector validation before a partial computation

@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Group.ChildPaths
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Grouping a board using only the transmitted loads -/
 

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversalEquiv
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickResidualLength
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickSkew
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversalEquiv
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickResidualLength
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickSkew
+
+@[expose] public section
 
 /-! # Block exchange in the Wick expansion -/
 

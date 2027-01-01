@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Valued.StarWeights
-import OAI.LinearAlgebra.MatrixExponent.Prices.Tensor
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
-import OAI.LinearAlgebra.MatrixExponent.Prices.Sync
-import Mathlib.Order.Filter.Cocardinal
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Valued.StarWeights
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Tensor
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Sync
+public import Mathlib.Order.Filter.Cocardinal
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A discounted state

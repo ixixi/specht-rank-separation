@@ -1,12 +1,19 @@
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.InformationTheory.Hamming
-import Mathlib.Tactic.Linarith
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.RingTheory.HahnSeries.Summable
-import Mathlib.RingTheory.HahnSeries.Valuation
-import Mathlib.Algebra.Field.Subfield.Basic
-import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.InformationTheory.Hamming
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.RingTheory.HahnSeries.Summable
+public import Mathlib.RingTheory.HahnSeries.Valuation
+public import Mathlib.Algebra.Field.Subfield.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! Sparse matrix approximation with an explicit factorization of the error. -/
 

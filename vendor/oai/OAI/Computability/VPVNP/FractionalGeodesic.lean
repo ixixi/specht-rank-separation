@@ -1,6 +1,10 @@
-import Mathlib.Topology.UnitInterval
-import Mathlib.Topology.MetricSpace.Lipschitz
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Topology.UnitInterval
+public import Mathlib.Topology.MetricSpace.Lipschitz
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! # Geodesics from unique fractional points
 

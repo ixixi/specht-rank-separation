@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.GadgetPorts
-import OAI.Computability.VPVNP.HCForward
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GadgetPorts
+public import OAI.Computability.VPVNP.HCForward
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Reading an assignment from a spanning cycle of the exact-one graph

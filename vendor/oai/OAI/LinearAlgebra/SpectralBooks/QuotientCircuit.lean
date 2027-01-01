@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.DivisionModel
-import OAI.LinearAlgebra.SpectralBooks.RationalDerivative
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DivisionModel
+public import OAI.LinearAlgebra.SpectralBooks.RationalDerivative
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Tensor rank from straight-line circuits with division
 

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchCandidates
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.CompleteMapLabelsPatchTransport
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchBoundary
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchCandidates
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.CompleteMapLabelsPatchTransport
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchBoundary
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The removal-round test on a single labeled port view
 

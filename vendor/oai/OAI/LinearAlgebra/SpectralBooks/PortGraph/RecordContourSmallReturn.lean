@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
-import OAI.LinearAlgebra.SpectralBooks.TrivalentNumberedTurn
-import OAI.Geometry.HyperbolicGroups.WordPictureBase
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+public import OAI.LinearAlgebra.SpectralBooks.TrivalentNumberedTurn
+public import OAI.Geometry.HyperbolicGroups.WordPictureBase
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Boundary of the one-role replacement
 

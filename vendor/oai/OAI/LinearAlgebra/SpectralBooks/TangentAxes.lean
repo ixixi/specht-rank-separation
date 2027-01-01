@@ -1,4 +1,8 @@
-import OAI.Geometry.HyperbolicGroups.ConeData
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.ConeData
+
+@[expose] public section
 
 /-!
 # Orthogonal axes in the tangent cone

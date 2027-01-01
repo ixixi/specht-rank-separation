@@ -1,14 +1,21 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Increased the local heartbeat limit for local_read. -/
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Serial
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Assembly.RetagStore
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Serial
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.RetagStore
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Certifying a directed presentation by checking individual bits -/
 

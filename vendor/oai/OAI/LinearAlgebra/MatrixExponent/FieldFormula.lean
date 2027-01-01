@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Realization
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Installation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Realization
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Installation
+
+@[expose] public section
 
 /-! # The square exponent and rectangular rigidity over every field -/
 

@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMSortFieldIndex
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortFieldIndex
+
+@[expose] public section
 
 /-!
 # Loop bounds and word addresses for replaying a sorting stage

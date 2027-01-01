@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PriceBlowup
-import OAI.LinearAlgebra.SpectralBooks.MetricLimitPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PriceBlowup
+public import OAI.LinearAlgebra.SpectralBooks.MetricLimitPrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Spectral structure on the pointed ultralimit of varying spectral spaces
 

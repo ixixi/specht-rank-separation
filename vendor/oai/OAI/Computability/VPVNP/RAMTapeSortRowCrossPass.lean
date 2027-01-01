@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeSortRowCompare
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortRowCompare
+
+@[expose] public section
 
 /-!
 # Two physical record comparisons for a cross-site row

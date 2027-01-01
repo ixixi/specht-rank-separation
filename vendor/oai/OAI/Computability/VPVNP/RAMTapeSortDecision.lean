@@ -1,4 +1,11 @@
-import OAI.Computability.VPVNP.RAMTapeSortCompareBits
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortCompareBits
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Order and canonicality decisions from the five scanned word fields -/
 

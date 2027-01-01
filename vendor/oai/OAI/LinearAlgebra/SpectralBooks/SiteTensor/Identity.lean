@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.Exterior.Exterior
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Split
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Exterior.Exterior
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Split
+
+@[expose] public section
 
 /-! # The ordinary sum identity for an exterior split
 

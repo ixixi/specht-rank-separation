@@ -1,11 +1,15 @@
-import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Complexity
-import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.MatrixPadding
-import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.RecursiveBlockPrograms
-import Mathlib.Data.Nat.Log
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Lean.Elab.Tactic.Omega
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Complexity
+public import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.MatrixPadding
+public import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.RecursiveBlockPrograms
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 namespace OAI
 

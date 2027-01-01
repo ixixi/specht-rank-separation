@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.GreedyBasis
-import OAI.Computability.VPVNP.RankMinors
-import OAI.Computability.VPVNP.SliceGeometryPinning
-import Mathlib.Algebra.Polynomial.Roots
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GreedyBasis
+public import OAI.Computability.VPVNP.RankMinors
+public import OAI.Computability.VPVNP.SliceGeometryPinning
+public import Mathlib.Algebra.Polynomial.Roots
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Exceptional parameters for matrices of affine polynomials

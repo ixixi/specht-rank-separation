@@ -1,14 +1,21 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.VPVNP.CompressionParameters
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.Computability.VPVNP.EvaluatorRadixDivision
-import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
-import OAI.Computability.VPVNP.RAMMemory
-import OAI.Computability.VPVNP.RAMSortCorrect
-import OAI.Computability.VPVNP.RAMSortPerm
-import Mathlib.Data.List.Perm.Basic
-import OAI.Computability.VPVNP.SliceArithmeticCallClear
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.VPVNP.CompressionParameters
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.Computability.VPVNP.EvaluatorRadixDivision
+public import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
+public import OAI.Computability.VPVNP.RAMMemory
+public import OAI.Computability.VPVNP.RAMSortCorrect
+public import OAI.Computability.VPVNP.RAMSortPerm
+public import Mathlib.Data.List.Perm.Basic
+public import OAI.Computability.VPVNP.SliceArithmeticCallClear
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

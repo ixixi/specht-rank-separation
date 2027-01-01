@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.NormalHinge
-import OAI.LinearAlgebra.SpectralBooks.StudentEndpoints
-import OAI.LinearAlgebra.SpectralBooks.StudentOptimizer
-import OAI.LinearAlgebra.SpectralBooks.StudentTail
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.NormalHinge
+public import OAI.LinearAlgebra.SpectralBooks.StudentEndpoints
+public import OAI.LinearAlgebra.SpectralBooks.StudentOptimizer
+public import OAI.LinearAlgebra.SpectralBooks.StudentTail
+
+@[expose] public section
 
 /-! # The Student bound from the spine-ball price inequality
 

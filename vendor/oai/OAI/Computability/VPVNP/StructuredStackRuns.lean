@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.StructuredStackLink
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.StructuredStackLink
+
+@[expose] public section
 
 /-!
 # Exact deterministic runs of stack routines

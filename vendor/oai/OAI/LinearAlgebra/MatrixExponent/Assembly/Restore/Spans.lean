@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Costs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Costs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Replacing directed wires by chains of equality tests

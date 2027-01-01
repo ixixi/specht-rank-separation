@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Model
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Model
+
+@[expose] public section
 
 /-! # Weighted products and the size of their support -/
 

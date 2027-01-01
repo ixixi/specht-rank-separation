@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.SliceGeometryPencil
-import OAI.Computability.VPVNP.SliceGeometryProjection
-import Mathlib.RingTheory.Nullstellensatz
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SliceGeometryPencil
+public import OAI.Computability.VPVNP.SliceGeometryProjection
+public import Mathlib.RingTheory.Nullstellensatz
+
+@[expose] public section
 
 /-!
 # A nonempty finite geometric slice with short affine cuts

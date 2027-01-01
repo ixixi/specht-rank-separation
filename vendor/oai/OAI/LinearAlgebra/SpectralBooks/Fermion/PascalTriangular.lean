@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Pascal
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Fermion
-import Mathlib.LinearAlgebra.Matrix.Block
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Pascal
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Fermion
+public import Mathlib.LinearAlgebra.Matrix.Block
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The energy filtration of the exterior Pascal matrix -/
 

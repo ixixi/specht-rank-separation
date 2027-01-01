@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.MappedPicture
-import OAI.Geometry.HyperbolicGroups.PairingForest
-import OAI.Geometry.HyperbolicGroups.SubpairingTree
-import OAI.Geometry.HyperbolicGroups.PictureCotreeColor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.MappedPicture
+public import OAI.Geometry.HyperbolicGroups.PairingForest
+public import OAI.Geometry.HyperbolicGroups.SubpairingTree
+public import OAI.Geometry.HyperbolicGroups.PictureCotreeColor
+
+@[expose] public section
 
 namespace OAI
 

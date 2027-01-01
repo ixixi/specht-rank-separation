@@ -1,16 +1,23 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0029
-import OAI.Computability.BorderVNP.PlaneProof.S0031
-import OAI.Computability.BorderVNP.PlaneProof.S0021
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import OAI.Computability.VPVNP.LiveHeaderBits
-import OAI.Computability.BorderVNP.PlaneProof.S0032
-import OAI.Computability.BorderVNP.PlaneProof.S0033
-import OAI.Computability.VPVNP.JointScalarCore
-import OAI.Computability.BorderVNP.PlaneProof.S0022
-import OAI.Computability.BorderVNP.PlaneProof.S0027
-import OAI.Computability.VPVNP.BalancedCircuit
-import OAI.Computability.VPVNP.CircuitSize
+public import OAI.Computability.BorderVNP.PlaneProof.S0029
+public import OAI.Computability.BorderVNP.PlaneProof.S0031
+public import OAI.Computability.BorderVNP.PlaneProof.S0021
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import OAI.Computability.VPVNP.LiveHeaderBits
+public import OAI.Computability.BorderVNP.PlaneProof.S0032
+public import OAI.Computability.BorderVNP.PlaneProof.S0033
+public import OAI.Computability.VPVNP.JointScalarCore
+public import OAI.Computability.BorderVNP.PlaneProof.S0022
+public import OAI.Computability.BorderVNP.PlaneProof.S0027
+public import OAI.Computability.VPVNP.BalancedCircuit
+public import OAI.Computability.VPVNP.CircuitSize
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

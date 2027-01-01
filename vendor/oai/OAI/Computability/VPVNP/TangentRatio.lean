@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.SpectralTangentRay
-import Mathlib.Topology.Order.Monotone
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralTangentRay
+public import Mathlib.Topology.Order.Monotone
+
+@[expose] public section
 
 /-! # The radial slope and its equality case
 

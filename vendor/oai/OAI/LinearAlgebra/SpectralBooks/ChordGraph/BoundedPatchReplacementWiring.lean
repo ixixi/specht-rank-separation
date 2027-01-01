@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordWiring
-import OAI.LinearAlgebra.SpectralBooks.PortWiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordWiring
+public import OAI.LinearAlgebra.SpectralBooks.PortWiring
+
+@[expose] public section
 
 /-! # The coordinate wiring of an integer-width polygon graph -/
 

@@ -1,6 +1,10 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Card
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-! # Histograms of the factor indices of a tensor power -/
 

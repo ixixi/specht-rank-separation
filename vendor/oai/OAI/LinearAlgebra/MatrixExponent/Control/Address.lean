@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Counter
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Counter
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+
+@[expose] public section
 
 /-! # Little-endian binary addresses -/
 

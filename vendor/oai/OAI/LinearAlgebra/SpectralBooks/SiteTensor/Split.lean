@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupRaw
-import OAI.LinearAlgebra.SpectralBooks.WireTransport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupRaw
+public import OAI.LinearAlgebra.SpectralBooks.WireTransport
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Local restrictions for the two exterior factorizations
 

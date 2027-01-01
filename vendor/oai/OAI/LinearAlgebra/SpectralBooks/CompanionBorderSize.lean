@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.BorderCharacteristic
-import OAI.Computability.BorderVNP.ModelGroundImage
-import OAI.Computability.BorderVNP.ModelGateExtension
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BorderCharacteristic
+public import OAI.Computability.BorderVNP.ModelGroundImage
+public import OAI.Computability.BorderVNP.ModelGateExtension
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Transfer of the companion degree-component circuit lower bound -/
 

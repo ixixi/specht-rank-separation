@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.SpectralLocalization
-import OAI.Computability.VPVNP.SpectralSeparation
-import OAI.Computability.VPVNP.SpectralStates
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralLocalization
+public import OAI.Computability.VPVNP.SpectralSeparation
+public import OAI.Computability.VPVNP.SpectralStates
+
+@[expose] public section
 
 /-!
 # Multiplicativity of extreme states on tensor fractions

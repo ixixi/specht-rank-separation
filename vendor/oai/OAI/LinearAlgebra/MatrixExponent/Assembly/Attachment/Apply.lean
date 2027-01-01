@@ -1,16 +1,23 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
-import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.OuterRows
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.Outer
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Issue
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.OuterRows
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.Outer
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Issue
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Fetching ordered labels after changing the host and block sets -/
 

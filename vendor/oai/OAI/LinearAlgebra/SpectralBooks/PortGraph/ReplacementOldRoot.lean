@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementReconstruction
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementReconstruction
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Root and connectivity of the expanded old map
 

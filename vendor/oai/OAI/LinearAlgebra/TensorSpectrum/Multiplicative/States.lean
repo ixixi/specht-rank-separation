@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.TensorSpectrum.Additive.States
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Projective
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Additive.States
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Projective
+
+@[expose] public section
 
 /-!
 # State preservation by normalized multiplication

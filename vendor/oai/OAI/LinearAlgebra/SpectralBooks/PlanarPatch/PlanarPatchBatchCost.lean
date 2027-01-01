@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
-import Mathlib.Data.Fintype.Sigma
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
+public import Mathlib.Data.Fintype.Sigma
+
+@[expose] public section
 
 /-! # Computing all pruned tables of a patch
 

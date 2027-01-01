@@ -1,7 +1,14 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Adapted to Lean 4.35.0 and the corresponding mathlib API. -/
-import OAI.LinearAlgebra.SpectralBooks.Circuit
-import Mathlib.Algebra.TrivSqZeroExt.Basic
-import Mathlib.RingTheory.Localization.FractionRing
+public import OAI.LinearAlgebra.SpectralBooks.Circuit
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.RingTheory.Localization.FractionRing
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Formal partial derivatives at the generic input
 

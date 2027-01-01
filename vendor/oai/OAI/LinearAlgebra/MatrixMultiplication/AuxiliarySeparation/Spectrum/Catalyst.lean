@@ -1,5 +1,9 @@
-import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace OAI
 

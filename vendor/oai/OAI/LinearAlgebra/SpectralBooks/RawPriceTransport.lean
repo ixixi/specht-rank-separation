@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
-import OAI.LinearAlgebra.SpectralBooks.WireTransport
-import OAI.LinearAlgebra.SpectralBooks.WireSymmetry
-import OAI.LinearAlgebra.SpectralBooks.SiteTransportChain
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+public import OAI.LinearAlgebra.SpectralBooks.WireTransport
+public import OAI.LinearAlgebra.SpectralBooks.WireSymmetry
+public import OAI.LinearAlgebra.SpectralBooks.SiteTransportChain
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Transport and collapse for an actual spectral point
 

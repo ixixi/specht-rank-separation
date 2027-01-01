@@ -1,4 +1,8 @@
-import Mathlib.Init
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Init
+
+@[expose] public section
 
 /-!
 # Finite control for a binary query program

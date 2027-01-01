@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import OAI.LinearAlgebra.MatrixExponent.CompareExchange
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import OAI.LinearAlgebra.MatrixExponent.CompareExchange
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Double counting the two ends of directed wires -/
 

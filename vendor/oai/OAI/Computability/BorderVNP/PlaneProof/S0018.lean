@@ -1,33 +1,40 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0005
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import OAI.Computability.VPVNP.PerronRelation
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
-import Mathlib.RingTheory.IntegralClosure.GoingDown
-import Mathlib.RingTheory.Jacobson.Ring
-import Mathlib.RingTheory.KrullDimension.Field
-import Mathlib.RingTheory.KrullDimension.Polynomial
-import Mathlib.RingTheory.NoetherNormalization
-import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import Mathlib.RingTheory.Valuation.LocalSubring
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import OAI.Computability.VPVNP.SliceGeometry
-import OAI.Computability.VPVNP.EffectiveNullstellensatz
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.FieldTheory.Perfect
-import Mathlib.Algebra.CharP.Algebra
-import Mathlib.Tactic.Ring
-import Mathlib.RingTheory.AdicCompletion.RingHom
-import Mathlib.RingTheory.PowerSeries.Trunc
-import Mathlib.RingTheory.PowerSeries.Inverse
-import Mathlib.RingTheory.DiscreteValuationRing.Basic
-import Mathlib.RingTheory.LaurentSeries
-import OAI.Computability.BorderVNP.PlaneProof.S0006
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.List.OfFn
+public import OAI.Computability.BorderVNP.PlaneProof.S0005
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import OAI.Computability.VPVNP.PerronRelation
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+public import Mathlib.RingTheory.IntegralClosure.GoingDown
+public import Mathlib.RingTheory.Jacobson.Ring
+public import Mathlib.RingTheory.KrullDimension.Field
+public import Mathlib.RingTheory.KrullDimension.Polynomial
+public import Mathlib.RingTheory.NoetherNormalization
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import Mathlib.RingTheory.Valuation.LocalSubring
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import OAI.Computability.VPVNP.SliceGeometry
+public import OAI.Computability.VPVNP.EffectiveNullstellensatz
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.FieldTheory.Perfect
+public import Mathlib.Algebra.CharP.Algebra
+public import Mathlib.Tactic.Ring
+public import Mathlib.RingTheory.AdicCompletion.RingHom
+public import Mathlib.RingTheory.PowerSeries.Trunc
+public import Mathlib.RingTheory.PowerSeries.Inverse
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.LaurentSeries
+public import OAI.Computability.BorderVNP.PlaneProof.S0006
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.List.OfFn
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

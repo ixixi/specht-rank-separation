@@ -1,14 +1,18 @@
-import Mathlib.Algebra.BigOperators.Expect
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Algebra.Ring.GeomSum
-import Mathlib.Algebra.Ring.Parity
-import Mathlib.Basic.Real.Basic
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import OAI.Computability.BinPacking.Games.Reindexing
-import OAI.Computability.BinPacking.PCP.BinaryFormula
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Expect
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Algebra.Ring.GeomSum
+public import Mathlib.Algebra.Ring.Parity
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import OAI.Computability.BinPacking.Games.Reindexing
+public import OAI.Computability.BinPacking.PCP.BinaryFormula
+
+@[expose] public section
 
 namespace OAI
 

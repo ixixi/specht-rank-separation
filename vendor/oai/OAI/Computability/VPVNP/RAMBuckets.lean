@@ -1,5 +1,9 @@
-import Mathlib.Data.List.Basic
-import Mathlib.Data.Nat.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.List.Basic
+public import Mathlib.Data.Nat.Basic
+
+@[expose] public section
 
 /-!
 # Partitioning RAM calls by cumulative cost

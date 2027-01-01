@@ -1,5 +1,9 @@
-import Mathlib.Algebra.MvPolynomial.Polynomial
-import Mathlib.Algebra.Polynomial.Roots
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.MvPolynomial.Polynomial
+public import Mathlib.Algebra.Polynomial.Roots
+
+@[expose] public section
 
 /-! # Specialization of polynomial tensor coordinates
 

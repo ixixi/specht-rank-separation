@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchAveraging
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarSeparatorCharge
-import OAI.Geometry.HyperbolicGroups.PictureFullSeparator
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchAveraging
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarSeparatorCharge
+public import OAI.Geometry.HyperbolicGroups.PictureFullSeparator
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Balanced separators for spherical port graphs
 

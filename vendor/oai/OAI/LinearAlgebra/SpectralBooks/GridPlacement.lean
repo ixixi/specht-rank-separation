@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.DoubledCubes
-import OAI.LinearAlgebra.SpectralBooks.SiteRestrictionBridge
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DoubledCubes
+public import OAI.LinearAlgebra.SpectralBooks.SiteRestrictionBridge
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The three finite placements of the doubled-grid construction
 

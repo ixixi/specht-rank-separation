@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.ExactnessFurther
-import OAI.Computability.QuantumFactoring.GateSemantics
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.ExactnessFurther
+public import OAI.Computability.QuantumFactoring.GateSemantics
+
+@[expose] public section
 
 namespace OAI
 

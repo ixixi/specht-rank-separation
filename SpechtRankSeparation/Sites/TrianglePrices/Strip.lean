@@ -1,5 +1,8 @@
-import SpechtRankSeparation.Sites.TrianglePrices.Uncross
-import OAI.LinearAlgebra.SpectralBooks.ConvexOnPrice
+module
+public import SpechtRankSeparation.Sites.TrianglePrices.Uncross
+public import OAI.LinearAlgebra.SpectralBooks.ConvexOnPrice
+
+@[expose] public section
 
 /-! In a strip of translated parallelograms, the four-site inequality
 charges each interior edge once. The distance along the strip forces the

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.BookIndependence
-import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
-import OAI.LinearAlgebra.SpectralBooks.AngularWidth
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookIndependence
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
+public import OAI.LinearAlgebra.SpectralBooks.AngularWidth
+
+@[expose] public section
 
 /-!
 # The two outward width increments

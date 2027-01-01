@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.UniversalCountStackBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.UniversalCountStackBounds
+
+@[expose] public section
 
 /-! # Enlarging a bound on the height of each machine stack -/
 

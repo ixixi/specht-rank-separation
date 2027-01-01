@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Crossing
-import OAI.LinearAlgebra.SpectralBooks.SourceRestrictions
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Crossing
+public import OAI.LinearAlgebra.SpectralBooks.SourceRestrictions
+
+@[expose] public section
 
 /-! # Site coordinates for the one-site increment
 

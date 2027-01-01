@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.Physical
-import OAI.LinearAlgebra.MatrixExponent.Processor.Guard
-import OAI.LinearAlgebra.MatrixExponent.Processor.Capacity
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.LinearAlgebra.MatrixExponent.Install.ControlWeight
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.Physical
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Guard
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Capacity
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.LinearAlgebra.MatrixExponent.Install.ControlWeight
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Reading encoded symbols at a worker

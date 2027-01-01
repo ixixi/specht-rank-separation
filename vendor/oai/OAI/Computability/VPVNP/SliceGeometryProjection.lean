@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.MacaulayReduction
-import OAI.Computability.VPVNP.SliceGeometryPinning
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MacaulayReduction
+public import OAI.Computability.VPVNP.SliceGeometryPinning
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Coordinate projections through a Macaulay matrix pencil

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.SpectralTangent
-import OAI.Computability.VPVNP.FractionalGeodesic
-import Mathlib.Tactic.FieldSimp
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralTangent
+public import OAI.Computability.VPVNP.FractionalGeodesic
+public import Mathlib.Tactic.FieldSimp
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Rays in the rescaled tangent space

@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSortGather
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortGather
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Indexed sort lookup preserving the row counter
 

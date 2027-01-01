@@ -1,12 +1,19 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.List.OfFn
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import OAI.Computability.BinPacking.Computation.MachineRegularDummyRow
-import OAI.Computability.BinPacking.Expanders.PreprocessingTableSpectral
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import OAI.Computability.BinPacking.Computation.MachineRegularDummyRow
+public import OAI.Computability.BinPacking.Expanders.PreprocessingTableSpectral
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

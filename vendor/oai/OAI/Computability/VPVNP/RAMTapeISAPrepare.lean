@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.RAMTapeISASemantics
-import OAI.Computability.VPVNP.RAMTapeISAComparison
-import OAI.Computability.VPVNP.RAMTapePrivateISALoad
-import OAI.Computability.VPVNP.RAMTapePrivateISAStore
-import OAI.Computability.VPVNP.RAMTapeWordISAStage
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeISASemantics
+public import OAI.Computability.VPVNP.RAMTapeISAComparison
+public import OAI.Computability.VPVNP.RAMTapePrivateISALoad
+public import OAI.Computability.VPVNP.RAMTapePrivateISAStore
+public import OAI.Computability.VPVNP.RAMTapeWordISAStage
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Compiling the deterministic work of every RAM instruction

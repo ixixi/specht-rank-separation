@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedContour
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedContour
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Vertex cycles and internal darts of a trivalent replacement tree -/
 

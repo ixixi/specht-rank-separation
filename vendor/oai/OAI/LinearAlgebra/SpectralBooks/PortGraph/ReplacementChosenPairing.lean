@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoveredPairing
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecodedChoices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoveredPairing
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecodedChoices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The recovered list positions and their forward boundary pairing -/
 

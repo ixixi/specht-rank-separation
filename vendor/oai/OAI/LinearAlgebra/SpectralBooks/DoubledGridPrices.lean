@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPlacementSum
-import OAI.LinearAlgebra.SpectralBooks.GridPlacementWidth
-import OAI.LinearAlgebra.SpectralBooks.GridCornerPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPlacementSum
+public import OAI.LinearAlgebra.SpectralBooks.GridPlacementWidth
+public import OAI.LinearAlgebra.SpectralBooks.GridCornerPrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The diagonal prices in the finite doubled-grid construction
 

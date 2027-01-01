@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeWordShiftControl
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordShiftControl
+
+@[expose] public section
 
 /-!
 # Stack transfers in the variable-shift machine

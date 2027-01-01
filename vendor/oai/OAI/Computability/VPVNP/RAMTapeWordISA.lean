@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.RAMTapeWordSimple
-import OAI.Computability.VPVNP.RAMTapeWordMul
-import OAI.Computability.VPVNP.RAMTapeDivision
-import OAI.Computability.VPVNP.RAMTapeWordShift
-import OAI.Computability.VPVNP.RAMTapeStackLift
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordSimple
+public import OAI.Computability.VPVNP.RAMTapeWordMul
+public import OAI.Computability.VPVNP.RAMTapeDivision
+public import OAI.Computability.VPVNP.RAMTapeWordShift
+public import OAI.Computability.VPVNP.RAMTapeStackLift
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite stack routines for every binary word instruction

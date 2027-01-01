@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
-import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Pairing the two contacts of a terminal wire

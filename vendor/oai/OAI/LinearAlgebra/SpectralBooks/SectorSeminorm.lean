@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.SectorTriangleSeminorm
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SectorTriangleSeminorm
+
+@[expose] public section
 
 /-! # The seminorm on the parameter quadrant of an unbounded sector -/
 

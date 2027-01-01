@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
-import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Guard
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Guard
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Recovering both projected graph masks on the child address list -/
 

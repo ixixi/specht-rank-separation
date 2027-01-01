@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0187
-import OAI.Computability.BorderVNP.PlaneProof.S0179
-import OAI.Computability.BorderVNP.PlaneProof.S0082
-import OAI.Computability.BorderVNP.PlaneProof.S0154
-import OAI.Computability.BorderVNP.PlaneProof.S0000
-import OAI.Computability.BorderVNP.PlaneProof.S0144
-import OAI.Computability.BorderVNP.PlaneProof.S0152
-import OAI.Computability.BorderVNP.PlaneProof.S0097
-import OAI.Computability.BorderVNP.PlaneProof.S0188
-import Mathlib.Data.List.GetD
-import OAI.Computability.BorderVNP.PlaneProof.S0111
-import OAI.Computability.BorderVNP.PlaneProof.S0180
-import OAI.Computability.BorderVNP.PlaneProof.S0090
-import OAI.Computability.BorderVNP.PlaneProof.S0110
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0187
+public import OAI.Computability.BorderVNP.PlaneProof.S0179
+public import OAI.Computability.BorderVNP.PlaneProof.S0082
+public import OAI.Computability.BorderVNP.PlaneProof.S0154
+public import OAI.Computability.BorderVNP.PlaneProof.S0000
+public import OAI.Computability.BorderVNP.PlaneProof.S0144
+public import OAI.Computability.BorderVNP.PlaneProof.S0152
+public import OAI.Computability.BorderVNP.PlaneProof.S0097
+public import OAI.Computability.BorderVNP.PlaneProof.S0188
+public import Mathlib.Data.List.GetD
+public import OAI.Computability.BorderVNP.PlaneProof.S0111
+public import OAI.Computability.BorderVNP.PlaneProof.S0180
+public import OAI.Computability.BorderVNP.PlaneProof.S0090
+public import OAI.Computability.BorderVNP.PlaneProof.S0110
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

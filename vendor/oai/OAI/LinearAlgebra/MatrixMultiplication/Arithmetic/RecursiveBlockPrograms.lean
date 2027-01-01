@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ExpressionFamily
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
-import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ExpressionFamily
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
+public import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace OAI
 

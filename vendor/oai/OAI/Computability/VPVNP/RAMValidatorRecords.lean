@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTranscript
-import OAI.Computability.VPVNP.RAMFinite
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTranscript
+public import OAI.Computability.VPVNP.RAMFinite
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Materializing the site's initial sorting block

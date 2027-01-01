@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.Choose.Multinomial
-import Mathlib.Data.Fintype.Card
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-! # Counting exponent vectors in a multinomial expansion
 

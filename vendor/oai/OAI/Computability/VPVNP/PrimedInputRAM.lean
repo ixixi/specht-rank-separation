@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PrimedInputRAMRows
-import OAI.Computability.VPVNP.PrimedInputRAMCopy
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedInputRAMRows
+public import OAI.Computability.VPVNP.PrimedInputRAMCopy
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Two-pass assembly of the inputs to the primed coefficient counter

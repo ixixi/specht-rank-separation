@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.NonTreePlane
-import OAI.LinearAlgebra.SpectralBooks.Theorem
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtension
-import OAI.LinearAlgebra.SpectralBooks.ConvexOnPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.NonTreePlane
+public import OAI.LinearAlgebra.SpectralBooks.Theorem
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtension
+public import OAI.LinearAlgebra.SpectralBooks.ConvexOnPrice
+
+@[expose] public section
 
 /-!
 # The plane side of the spectral tree-or-plane alternative

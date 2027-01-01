@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.StarContraction
-import OAI.Computability.VPVNP.TensorRestrictionSemiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.StarContraction
+public import OAI.Computability.VPVNP.TensorRestrictionSemiring
+
+@[expose] public section
 
 /-!
 # Embedded old tensor classes

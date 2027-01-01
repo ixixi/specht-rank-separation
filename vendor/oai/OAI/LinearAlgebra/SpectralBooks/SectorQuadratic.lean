@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.SpectralBooks.FiniteMetricModel
-import Mathlib.Analysis.InnerProductSpace.OfNorm
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Analysis.Normed.Module.Seminorm.Basic
-import Mathlib.Topology.Algebra.SeparationQuotient.Basic
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FiniteMetricModel
+public import Mathlib.Analysis.InnerProductSpace.OfNorm
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
+public import Mathlib.Topology.Algebra.SeparationQuotient.Basic
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The Euclidean distance identity in a seminormed sector

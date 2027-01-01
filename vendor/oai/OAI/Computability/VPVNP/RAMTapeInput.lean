@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeInputFields
-import OAI.Computability.VPVNP.RAMTapeInputRoutines
-import OAI.Computability.VPVNP.RAMSiteInput
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInputFields
+public import OAI.Computability.VPVNP.RAMTapeInputRoutines
+public import OAI.Computability.VPVNP.RAMSiteInput
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Uniform finite-stack parsing of the physical site tape

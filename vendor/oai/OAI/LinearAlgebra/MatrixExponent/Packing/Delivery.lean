@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Algebra.Order.Floor.Semiring
-import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
-import OAI.LinearAlgebra.MatrixExponent.Packing.Reservations
-import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Reservations
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Terminal loads at a good base

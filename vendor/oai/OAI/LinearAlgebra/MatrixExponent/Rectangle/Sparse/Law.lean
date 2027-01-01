@@ -1,15 +1,22 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.LinearAlgebra.Matrix.Rank
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.BigOperators
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Model
-import OAI.LinearAlgebra.TensorSpectrum.TagWords
-import Mathlib.Algebra.BigOperators.Field
-import OAI.LinearAlgebra.TensorSpectrum.TagEntropy
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.BigOperators
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Model
+public import OAI.LinearAlgebra.TensorSpectrum.TagWords
+public import Mathlib.Algebra.BigOperators.Field
+public import OAI.LinearAlgebra.TensorSpectrum.TagEntropy
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Decompositions of weighted rectangular products -/

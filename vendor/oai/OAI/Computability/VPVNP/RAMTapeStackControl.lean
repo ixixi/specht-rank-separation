@@ -1,8 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeRun
-import OAI.Computability.VPVNP.RAMTapeStacks
-import Mathlib.Tactic.DeriveFintype
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Sum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeRun
+public import OAI.Computability.VPVNP.RAMTapeStacks
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Sum
+
+@[expose] public section
 
 /-!
 # Two physical tapes for a fixed finite bank of bit stacks

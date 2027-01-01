@@ -1,4 +1,11 @@
-import OAI.Computability.VPVNP.UniversalMachine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.UniversalMachine
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Scanning the input tape of the universal coefficient machine

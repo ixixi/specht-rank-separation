@@ -1,5 +1,12 @@
-import Mathlib.Data.Fin.Basic
-import Mathlib.Data.List.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fin.Basic
+public import Mathlib.Data.List.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Bounded executions of burst RAM calls

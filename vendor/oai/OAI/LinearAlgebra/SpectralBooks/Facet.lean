@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.FacetApproach
-import OAI.LinearAlgebra.SpectralBooks.SquaredDistance
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FacetApproach
+public import OAI.LinearAlgebra.SpectralBooks.SquaredDistance
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # The limiting gradient on the common facet
 

@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.Bounds
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Observed
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Fields
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Plan
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Observed
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Fields
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Plan
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Specialization of a sorting-based descent to exceptional widths -/

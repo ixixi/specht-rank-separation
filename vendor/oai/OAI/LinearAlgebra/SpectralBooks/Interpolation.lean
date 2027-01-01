@@ -1,5 +1,9 @@
-import Mathlib.LinearAlgebra.Lagrange
-import OAI.LinearAlgebra.SpectralBooks.InterpolationSupport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.LinearAlgebra.Lagrange
+public import OAI.LinearAlgebra.SpectralBooks.InterpolationSupport
+
+@[expose] public section
 
 /-!
 # Interpolation for the common-label restriction

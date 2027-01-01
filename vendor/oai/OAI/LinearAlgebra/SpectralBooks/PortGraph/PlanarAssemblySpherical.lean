@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyForest
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarSingleOccurrence
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarFaceTotals
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarNamingCertificates
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyForest
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarSingleOccurrence
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarFaceTotals
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarNamingCertificates
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Sphericity of a replacement glued along the same external wires
 

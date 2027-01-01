@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.AbsoluteTensorRank
-import OAI.LinearAlgebra.SpectralBooks.ScalarExtensionSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+public import OAI.LinearAlgebra.SpectralBooks.ScalarExtensionSpectrum
+
+@[expose] public section
 
 /-! # Finite fields of definition of tensor restrictions -/
 

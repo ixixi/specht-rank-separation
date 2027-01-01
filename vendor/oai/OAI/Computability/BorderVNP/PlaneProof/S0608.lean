@@ -1,13 +1,23 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0595
-import OAI.Computability.BorderVNP.PlaneProof.S0581B
-import OAI.Computability.BorderVNP.PlaneProof.S0598
-import OAI.Computability.BorderVNP.PlaneProof.S0582
-import OAI.Computability.BorderVNP.PlaneProof.S0552B
-import OAI.Computability.BorderVNP.PlaneProof.S0598B
-import OAI.Computability.BorderVNP.PlaneProof.S0568
-import OAI.Computability.BorderVNP.PlaneProof.S0561B
-import OAI.Computability.BorderVNP.PlaneProof.S0552
+public import OAI.Computability.BorderVNP.PlaneProof.S0595
+public import OAI.Computability.BorderVNP.PlaneProof.S0581B
+public import OAI.Computability.BorderVNP.PlaneProof.S0598
+public import OAI.Computability.BorderVNP.PlaneProof.S0582
+public import OAI.Computability.BorderVNP.PlaneProof.S0552B
+public import OAI.Computability.BorderVNP.PlaneProof.S0598B
+public import OAI.Computability.BorderVNP.PlaneProof.S0568
+public import OAI.Computability.BorderVNP.PlaneProof.S0561B
+public import OAI.Computability.BorderVNP.PlaneProof.S0552
+public meta import Lean
+
+set_option compiler.relaxedMetaCheck true
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

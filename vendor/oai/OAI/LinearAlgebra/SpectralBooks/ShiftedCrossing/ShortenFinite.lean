@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenWires
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenWires
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The finite two-center estimate for shifted crossing -/
 

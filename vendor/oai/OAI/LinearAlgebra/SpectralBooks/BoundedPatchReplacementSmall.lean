@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
-import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementMaps
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+public import OAI.LinearAlgebra.SpectralBooks.BoundedPatchReplacementMaps
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Direct replacement of a bounded patch with at most three stubs
 

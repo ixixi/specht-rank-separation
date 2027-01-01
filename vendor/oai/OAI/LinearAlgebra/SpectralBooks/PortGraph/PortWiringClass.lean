@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortWiring
-import OAI.LinearAlgebra.SpectralBooks.CrossingWireClass
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortWiring
+public import OAI.LinearAlgebra.SpectralBooks.CrossingWireClass
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The tensor class of an arbitrary finite port wiring -/
 

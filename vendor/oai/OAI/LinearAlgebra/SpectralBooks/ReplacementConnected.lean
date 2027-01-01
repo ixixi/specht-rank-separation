@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPartition
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPartition
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Connectivity and size of a patch replacement

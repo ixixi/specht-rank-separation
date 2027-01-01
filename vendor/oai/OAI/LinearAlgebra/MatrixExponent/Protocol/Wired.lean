@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Alignment
-import OAI.LinearAlgebra.MatrixExponent.Transport.System
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Alignment
+public import OAI.LinearAlgebra.MatrixExponent.Transport.System
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Wiring a local board expansion into transport banks

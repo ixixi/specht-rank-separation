@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+
+@[expose] public section
 
 /-! Square specializations of the rectangular rank constructions. -/
 

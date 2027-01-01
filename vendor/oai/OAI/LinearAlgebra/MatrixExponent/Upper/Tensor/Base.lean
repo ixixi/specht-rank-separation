@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
-import Mathlib.Basic.NNReal.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
+public import Mathlib.Basic.NNReal.Defs
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

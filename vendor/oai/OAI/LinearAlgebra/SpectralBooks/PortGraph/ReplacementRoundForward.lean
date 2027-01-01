@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogueSlots
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogueSlots
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Forward map for a catalogue choice on a certified representative
 

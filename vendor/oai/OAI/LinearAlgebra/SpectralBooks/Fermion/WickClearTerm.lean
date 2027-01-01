@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickClearMatching
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickMatchingApprox
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickClearMatching
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickMatchingApprox
+
+@[expose] public section
 
 /-! # Cancellation of individual forward and reverse fermionic contractions -/
 

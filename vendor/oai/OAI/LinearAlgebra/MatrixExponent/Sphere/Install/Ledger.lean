@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Turning a diagram of packet wires into local sphere templates -/
 

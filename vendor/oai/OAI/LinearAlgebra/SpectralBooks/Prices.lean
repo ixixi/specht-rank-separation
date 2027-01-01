@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.GroupedPower
-import OAI.LinearAlgebra.SpectralBooks.PlacementPullback
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroupedPower
+public import OAI.LinearAlgebra.SpectralBooks.PlacementPullback
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Prices for the exterior-algebra relocation argument
 

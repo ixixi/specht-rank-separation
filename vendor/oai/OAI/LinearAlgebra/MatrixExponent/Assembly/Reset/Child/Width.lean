@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.ResetLocation
-import OAI.LinearAlgebra.MatrixExponent.Packing.HostReset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.ResetLocation
+public import OAI.LinearAlgebra.MatrixExponent.Packing.HostReset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Reset splits depend on one group and a bounded neighborhood

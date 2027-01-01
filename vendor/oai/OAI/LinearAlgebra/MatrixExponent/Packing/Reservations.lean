@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.FieldTheory.Finite.GaloisField
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.FieldTheory.Finite.GaloisField
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

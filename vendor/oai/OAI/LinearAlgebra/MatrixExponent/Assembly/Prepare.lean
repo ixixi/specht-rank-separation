@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Rate.Network
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Rate.Network
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Payload orders for a child host

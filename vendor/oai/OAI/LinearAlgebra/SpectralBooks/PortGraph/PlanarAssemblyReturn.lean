@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnEmbedding
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
-import OAI.Geometry.HyperbolicGroups.IndexedFace
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnEmbedding
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+public import OAI.Geometry.HyperbolicGroups.IndexedFace
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Reading each patch's stub order in the glued map -/
 

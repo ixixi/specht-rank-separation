@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Locality at stations and junctions of a subdivided graph -/

@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.GrammarSize
-import OAI.Computability.VPVNP.ParseHistogram
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GrammarSize
+public import OAI.Computability.VPVNP.ParseHistogram
+
+@[expose] public section
 
 /-!
 # Bounds for the coefficients of the label equations

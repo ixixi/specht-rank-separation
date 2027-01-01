@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.NativeAIGAddBounded
-import OAI.Computability.QuantumFactoring.Emission
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.NativeAIGAddBounded
+public import OAI.Computability.QuantumFactoring.Emission
+
+@[expose] public section
 
 namespace OAI
 

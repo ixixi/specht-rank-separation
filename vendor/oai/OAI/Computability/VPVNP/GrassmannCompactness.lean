@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.GrassmannFourPoint
-import OAI.Computability.VPVNP.GrassmannMeanBounds
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Topology.Order.Compact
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GrassmannFourPoint
+public import OAI.Computability.VPVNP.GrassmannMeanBounds
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 
 /-!
 # Uniformity of the strict Grassmann inequality

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Doubling
-import OAI.LinearAlgebra.SpectralBooks.Spectrum
-import OAI.LinearAlgebra.SpectralBooks.StrictComparison
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Doubling
+public import OAI.LinearAlgebra.SpectralBooks.Spectrum
+public import OAI.LinearAlgebra.SpectralBooks.StrictComparison
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Doubling via the normalized spectrum

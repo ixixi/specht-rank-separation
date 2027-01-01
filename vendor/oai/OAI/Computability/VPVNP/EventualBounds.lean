@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
-import Mathlib.Order.Monotone.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+public import Mathlib.Order.Monotone.Basic
+
+@[expose] public section
 
 /-!
 # Transfer of eventual circuit-size bounds under polynomial projections

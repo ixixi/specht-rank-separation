@@ -1,4 +1,7 @@
-import SpechtRankSeparation.Sites.Planar
+module
+public import SpechtRankSeparation.Sites.Planar
+
+@[expose] public section
 
 /-! Boundedness on translation lines gives translation invariance by convexity. -/
 noncomputable section

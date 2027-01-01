@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Prices
-import OAI.LinearAlgebra.SpectralBooks.Sector
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+public import OAI.LinearAlgebra.SpectralBooks.Sector
+
+@[expose] public section
 
 /-! # Finite spectral wire bounds on a metric spectral space
 

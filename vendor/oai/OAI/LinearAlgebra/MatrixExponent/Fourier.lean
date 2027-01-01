@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import Mathlib.Algebra.Field.GeomSum
-import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import Mathlib.Algebra.Field.GeomSum
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+
+@[expose] public section
 
 /-!
 # Characteristic-independent Fourier separation

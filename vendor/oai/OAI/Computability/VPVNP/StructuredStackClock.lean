@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.StructuredStacks
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.StructuredStacks
+
+@[expose] public section
 
 /-! # Stop bounds through deterministic prefixes of the transcript validator
 

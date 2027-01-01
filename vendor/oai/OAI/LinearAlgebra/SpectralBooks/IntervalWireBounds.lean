@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.IntervalGenerators
-import OAI.LinearAlgebra.SpectralBooks.OldSiteContraction
-import OAI.LinearAlgebra.SpectralBooks.DiagonalContraction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.IntervalGenerators
+public import OAI.LinearAlgebra.SpectralBooks.OldSiteContraction
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalContraction
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Removing old factors and full diagonals from the interpolation bound
 

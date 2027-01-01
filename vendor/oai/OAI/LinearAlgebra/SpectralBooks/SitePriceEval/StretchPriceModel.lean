@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.BookRaw
-import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
-import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.StretchWordPrice
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookRaw
+public import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+public import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.StretchWordPrice
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Spectral prices on the common site and its two private site families

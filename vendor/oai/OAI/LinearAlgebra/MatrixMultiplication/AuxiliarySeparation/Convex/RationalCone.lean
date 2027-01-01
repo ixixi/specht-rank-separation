@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalSpan
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalDenominators
-import Mathlib.Analysis.Convex.Caratheodory
-import Mathlib.Geometry.Convex.Cone.Pointed
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalSpan
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalDenominators
+public import Mathlib.Analysis.Convex.Caratheodory
+public import Mathlib.Geometry.Convex.Cone.Pointed
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace OAI
 

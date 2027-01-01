@@ -1,9 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle
-import OAI.LinearAlgebra.MatrixExponent.Routing.Square
-import OAI.LinearAlgebra.MatrixExponent.Routing.Dual
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Reduction
-import OAI.LinearAlgebra.MatrixExponent.Iteration
-import OAI.LinearAlgebra.MatrixExponent.Shaving.Network
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Square
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Dual
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Reduction
+public import OAI.LinearAlgebra.MatrixExponent.Iteration
+public import OAI.LinearAlgebra.MatrixExponent.Shaving.Network
+
+@[expose] public section
 
 /-!
 # The two alternatives on the spectral space

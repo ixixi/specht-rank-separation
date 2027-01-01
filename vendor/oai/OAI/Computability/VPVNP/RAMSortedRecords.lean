@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.RAMRecordBlocks
-import OAI.Computability.VPVNP.RAMRecordIndex
-import OAI.Computability.VPVNP.RAMRecordOrder
-import OAI.Computability.VPVNP.RAMSortCorrect
-import OAI.Computability.VPVNP.RAMSortPerm
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMRecordBlocks
+public import OAI.Computability.VPVNP.RAMRecordIndex
+public import OAI.Computability.VPVNP.RAMRecordOrder
+public import OAI.Computability.VPVNP.RAMSortCorrect
+public import OAI.Computability.VPVNP.RAMSortPerm
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Checking the reads after the addressed Batcher sort

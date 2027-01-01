@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMBuckets
-import OAI.Computability.VPVNP.RAMExecution
-import OAI.Computability.VPVNP.RAMMemory
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMBuckets
+public import OAI.Computability.VPVNP.RAMExecution
+public import OAI.Computability.VPVNP.RAMMemory
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Chronological probe records of a burst RAM execution

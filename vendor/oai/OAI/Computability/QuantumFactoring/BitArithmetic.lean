@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.AIGCompiler
-import OAI.Computability.QuantumFactoring.AIGBounds
-import OAI.Computability.QuantumFactoring.AIGInputs
-import OAI.Computability.QuantumFactoring.BitEncoding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.AIGCompiler
+public import OAI.Computability.QuantumFactoring.AIGBounds
+public import OAI.Computability.QuantumFactoring.AIGInputs
+public import OAI.Computability.QuantumFactoring.BitEncoding
+
+@[expose] public section
 
 namespace OAI
 

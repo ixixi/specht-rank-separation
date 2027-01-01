@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.GroundFieldComparison
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.StretchSpectral
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroundFieldComparison
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.StretchSpectral
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Doubling after identifying the collapsed sites -/
 

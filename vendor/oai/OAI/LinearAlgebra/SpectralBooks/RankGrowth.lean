@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.RankLimit
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.RankLimit
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-! # Polynomial factors in tensor-power rank bounds -/
 

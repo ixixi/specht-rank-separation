@@ -1,12 +1,16 @@
-import OAI.LinearAlgebra.SpectralBooks.Dimension
-import OAI.LinearAlgebra.SpectralBooks.GaussianExponent
-import OAI.LinearAlgebra.SpectralBooks.DivisionExponent
-import OAI.LinearAlgebra.SpectralBooks.SignedWitnessBorder
-import OAI.LinearAlgebra.SpectralBooks.AbsoluteTensorRank
-import OAI.LinearAlgebra.SpectralBooks.ProfileShortening
-import OAI.LinearAlgebra.SpectralBooks.SpectralAxisComparison
-import OAI.LinearAlgebra.SpectralBooks.SpectralCrossingShortening
-import OAI.LinearAlgebra.SpectralBooks.StudentMatrixRank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Dimension
+public import OAI.LinearAlgebra.SpectralBooks.GaussianExponent
+public import OAI.LinearAlgebra.SpectralBooks.DivisionExponent
+public import OAI.LinearAlgebra.SpectralBooks.SignedWitnessBorder
+public import OAI.LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+public import OAI.LinearAlgebra.SpectralBooks.ProfileShortening
+public import OAI.LinearAlgebra.SpectralBooks.SpectralAxisComparison
+public import OAI.LinearAlgebra.SpectralBooks.SpectralCrossingShortening
+public import OAI.LinearAlgebra.SpectralBooks.StudentMatrixRank
+
+@[expose] public section
 
 /-!
 # The characteristic-wise alternative

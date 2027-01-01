@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPolynomial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPolynomial
+
+@[expose] public section
 
 /-! # Scalar contractions between finite fermionic fields -/
 

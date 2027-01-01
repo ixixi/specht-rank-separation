@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Prices.Space
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
-import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
-import Mathlib.Algebra.BigOperators.Field
-import OAI.LinearAlgebra.MatrixExponent.Prices.Sync
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+public import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
+public import Mathlib.Algebra.BigOperators.Field
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Sync
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A center for prescribed widths

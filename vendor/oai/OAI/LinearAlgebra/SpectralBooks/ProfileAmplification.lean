@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.CrossingShortening
-import OAI.LinearAlgebra.SpectralBooks.ProfileSelectorCost
-import OAI.LinearAlgebra.SpectralBooks.ProfileNetworkProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CrossingShortening
+public import OAI.LinearAlgebra.SpectralBooks.ProfileSelectorCost
+public import OAI.LinearAlgebra.SpectralBooks.ProfileNetworkProduct
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Amplifying a fixed-format sum of crossing networks

@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Host
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Initial energy estimates at the chosen public and private scales -/
 

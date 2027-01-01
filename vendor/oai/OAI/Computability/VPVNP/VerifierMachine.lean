@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.VerifierMachineDecodeNetwork
-import OAI.Computability.VPVNP.VerifierMachineInitial
-import OAI.Computability.VPVNP.VerifierMachineIteration
-import OAI.Computability.VPVNP.VerifierMachineSplice
-import OAI.Computability.VPVNP.PolynomialBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineDecodeNetwork
+public import OAI.Computability.VPVNP.VerifierMachineInitial
+public import OAI.Computability.VPVNP.VerifierMachineIteration
+public import OAI.Computability.VPVNP.VerifierMachineSplice
+public import OAI.Computability.VPVNP.PolynomialBounds
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Boolean circuits for the coefficient verifier

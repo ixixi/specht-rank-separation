@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMSharedFields
-import OAI.Computability.VPVNP.RAMSortCostLayout
-import OAI.Computability.VPVNP.RAMBitTranscript
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSharedFields
+public import OAI.Computability.VPVNP.RAMSortCostLayout
+public import OAI.Computability.VPVNP.RAMBitTranscript
+
+@[expose] public section
 
 /-!
 # Linear addressing of a site's incident fields

@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionLaurent
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickClearTerm
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickCommutator
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickSum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionLaurent
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickClearTerm
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickCommutator
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickSum
+
+@[expose] public section
 
 /-! # The integral shifted coefficient identity
 

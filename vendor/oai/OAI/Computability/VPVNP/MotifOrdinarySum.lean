@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.TensorRestrictionSemiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TensorRestrictionSemiring
+
+@[expose] public section
 
 /-!
 # From a restriction by a direct sum to an ordinary sum of images

@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.CharacteristicAlternative
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtension
-import OAI.LinearAlgebra.SpectralBooks.Rigidity
-import OAI.LinearAlgebra.SpectralBooks.WireRecursion
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CharacteristicAlternative
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtension
+public import OAI.LinearAlgebra.SpectralBooks.Rigidity
+public import OAI.LinearAlgebra.SpectralBooks.WireRecursion
+
+@[expose] public section
 
 /-!
 # Spectral axis extensions from curvature

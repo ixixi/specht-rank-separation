@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
-import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
-import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Withdrawing arity-zero factors from a concentrated term -/
 

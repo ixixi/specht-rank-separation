@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Plant.Decoded
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Restore
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Plant.Decoded
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # One cell with station and seam marks

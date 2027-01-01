@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.SignedMachine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SignedMachine
+
+@[expose] public section
 
 /-!
 # Counting work-symbol tests in the machine interpreter

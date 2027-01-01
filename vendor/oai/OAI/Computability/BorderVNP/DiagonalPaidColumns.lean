@@ -1,6 +1,10 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Updated imports for grouped proofs. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0715
-import OAI.Computability.BorderVNP.PlaneProof.S0243
+public import OAI.Computability.BorderVNP.PlaneProof.S0715
+public import OAI.Computability.BorderVNP.PlaneProof.S0243
+
+@[expose] public section
 
 /-! # The signed native columns and the border stretch lemma -/
 

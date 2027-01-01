@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchGluing
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTreeTables
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
-import Mathlib.Data.List.Range
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchGluing
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTreeTables
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
+public import Mathlib.Data.List.Range
+
+@[expose] public section
 
 /-!
 # Ordered tensor trees from a patch triangulation

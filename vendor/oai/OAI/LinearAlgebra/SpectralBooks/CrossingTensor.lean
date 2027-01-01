@@ -1,5 +1,9 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+
+@[expose] public section
 
 /-!
 # The crossing tensor on the signed coordinate axes

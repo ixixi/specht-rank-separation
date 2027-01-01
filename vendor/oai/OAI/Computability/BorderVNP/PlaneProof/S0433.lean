@@ -1,38 +1,45 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0426
-import OAI.Computability.BorderVNP.PlaneProof.S0235
-import OAI.Computability.BorderVNP.PlaneProof.S0228
-import OAI.Computability.BorderVNP.PlaneProof.S0209
-import OAI.Computability.BorderVNP.PlaneProof.S0349
-import OAI.Computability.BorderVNP.PlaneProof.S0149
-import OAI.Computability.BorderVNP.PlaneProof.S0140
-import OAI.Computability.BorderVNP.PlaneProof.S0307
-import OAI.Computability.BorderVNP.PlaneProof.S0130
-import OAI.Computability.BorderVNP.PlaneProof.S0176
-import OAI.Computability.BorderVNP.PlaneProof.S0184
-import OAI.Computability.BorderVNP.PlaneProof.S0167
-import OAI.Computability.BorderVNP.PlaneProof.S0286
-import OAI.Computability.BorderVNP.PlaneProof.S0232
-import OAI.Computability.BorderVNP.PlaneProof.S0201
-import OAI.Computability.BorderVNP.PlaneProof.S0150
-import OAI.Computability.BorderVNP.PlaneProof.S0264
-import OAI.Computability.BorderVNP.PlaneProof.S0299
-import OAI.Computability.BorderVNP.PlaneProof.S0319
-import OAI.Computability.BorderVNP.PlaneProof.S0310
-import OAI.Computability.BorderVNP.PlaneProof.S0289
-import OAI.Computability.BorderVNP.PlaneProof.S0278
-import OAI.Computability.BorderVNP.PlaneProof.S0279
-import OAI.Computability.BorderVNP.PlaneProof.S0296
-import OAI.Computability.BorderVNP.PlaneProof.S0252
-import OAI.Computability.BorderVNP.PlaneProof.S0406B
-import OAI.Computability.BorderVNP.PlaneProof.S0426B
-import OAI.Computability.BorderVNP.PlaneProof.S0413B
-import OAI.Computability.BorderVNP.PlaneProof.S0367
-import OAI.Computability.BorderVNP.PlaneProof.S0392
-import OAI.Computability.BorderVNP.PlaneProof.S0427
-import OAI.Computability.BorderVNP.PlaneProof.S0309
-import OAI.Computability.BorderVNP.PlaneProof.S0237
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0426
+public import OAI.Computability.BorderVNP.PlaneProof.S0235
+public import OAI.Computability.BorderVNP.PlaneProof.S0228
+public import OAI.Computability.BorderVNP.PlaneProof.S0209
+public import OAI.Computability.BorderVNP.PlaneProof.S0349
+public import OAI.Computability.BorderVNP.PlaneProof.S0149
+public import OAI.Computability.BorderVNP.PlaneProof.S0140
+public import OAI.Computability.BorderVNP.PlaneProof.S0307
+public import OAI.Computability.BorderVNP.PlaneProof.S0130
+public import OAI.Computability.BorderVNP.PlaneProof.S0176
+public import OAI.Computability.BorderVNP.PlaneProof.S0184
+public import OAI.Computability.BorderVNP.PlaneProof.S0167
+public import OAI.Computability.BorderVNP.PlaneProof.S0286
+public import OAI.Computability.BorderVNP.PlaneProof.S0232
+public import OAI.Computability.BorderVNP.PlaneProof.S0201
+public import OAI.Computability.BorderVNP.PlaneProof.S0150
+public import OAI.Computability.BorderVNP.PlaneProof.S0264
+public import OAI.Computability.BorderVNP.PlaneProof.S0299
+public import OAI.Computability.BorderVNP.PlaneProof.S0319
+public import OAI.Computability.BorderVNP.PlaneProof.S0310
+public import OAI.Computability.BorderVNP.PlaneProof.S0289
+public import OAI.Computability.BorderVNP.PlaneProof.S0278
+public import OAI.Computability.BorderVNP.PlaneProof.S0279
+public import OAI.Computability.BorderVNP.PlaneProof.S0296
+public import OAI.Computability.BorderVNP.PlaneProof.S0252
+public import OAI.Computability.BorderVNP.PlaneProof.S0406B
+public import OAI.Computability.BorderVNP.PlaneProof.S0426B
+public import OAI.Computability.BorderVNP.PlaneProof.S0413B
+public import OAI.Computability.BorderVNP.PlaneProof.S0367
+public import OAI.Computability.BorderVNP.PlaneProof.S0392
+public import OAI.Computability.BorderVNP.PlaneProof.S0427
+public import OAI.Computability.BorderVNP.PlaneProof.S0309
+public import OAI.Computability.BorderVNP.PlaneProof.S0237
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

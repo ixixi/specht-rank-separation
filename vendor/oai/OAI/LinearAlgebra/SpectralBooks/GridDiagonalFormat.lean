@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.BookDiagonalRaw
-import OAI.LinearAlgebra.SpectralBooks.BookGroupSupport
-import OAI.LinearAlgebra.SpectralBooks.DoublingSelection
-import OAI.LinearAlgebra.SpectralBooks.GridLabelSets
-import OAI.LinearAlgebra.SpectralBooks.WireSymmetry
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookDiagonalRaw
+public import OAI.LinearAlgebra.SpectralBooks.BookGroupSupport
+public import OAI.LinearAlgebra.SpectralBooks.DoublingSelection
+public import OAI.LinearAlgebra.SpectralBooks.GridLabelSets
+public import OAI.LinearAlgebra.SpectralBooks.WireSymmetry
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The diagonal classes on the two grids used in doubling -/
 

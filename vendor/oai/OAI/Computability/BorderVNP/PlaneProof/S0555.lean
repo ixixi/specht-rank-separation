@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0542B
-import OAI.Computability.BorderVNP.PlaneProof.S0512
-import OAI.Computability.BorderVNP.PlaneProof.S0515
-import OAI.Computability.BorderVNP.PlaneProof.S0504B
-import OAI.Computability.BorderVNP.PlaneProof.S0544B
-import OAI.Computability.BorderVNP.PlaneProof.S0456B
-import OAI.Computability.BorderVNP.PlaneProof.S0521B
-import OAI.Computability.BorderVNP.PlaneProof.S0485
-import OAI.Computability.BorderVNP.PlaneProof.S0355
-import OAI.Computability.BorderVNP.PlaneProof.S0369
-import OAI.Computability.BorderVNP.PlaneProof.S0446B
-import OAI.Computability.BorderVNP.PlaneProof.S0541
-import OAI.Computability.BorderVNP.PlaneProof.S0547B
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0542B
+public import OAI.Computability.BorderVNP.PlaneProof.S0512
+public import OAI.Computability.BorderVNP.PlaneProof.S0515
+public import OAI.Computability.BorderVNP.PlaneProof.S0504B
+public import OAI.Computability.BorderVNP.PlaneProof.S0544B
+public import OAI.Computability.BorderVNP.PlaneProof.S0456B
+public import OAI.Computability.BorderVNP.PlaneProof.S0521B
+public import OAI.Computability.BorderVNP.PlaneProof.S0485
+public import OAI.Computability.BorderVNP.PlaneProof.S0355
+public import OAI.Computability.BorderVNP.PlaneProof.S0369
+public import OAI.Computability.BorderVNP.PlaneProof.S0446B
+public import OAI.Computability.BorderVNP.PlaneProof.S0541
+public import OAI.Computability.BorderVNP.PlaneProof.S0547B
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.SpectrumSeparation
-import OAI.LinearAlgebra.SpectralBooks.SpectrumPolynomialSeparation
-import OAI.LinearAlgebra.SpectralBooks.SpectrumComparisonExtension
-import OAI.LinearAlgebra.SpectralBooks.GroundFieldComparison
-import OAI.LinearAlgebra.SpectralBooks.TensorRestrictionDescent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpectrumSeparation
+public import OAI.LinearAlgebra.SpectralBooks.SpectrumPolynomialSeparation
+public import OAI.LinearAlgebra.SpectralBooks.SpectrumComparisonExtension
+public import OAI.LinearAlgebra.SpectralBooks.GroundFieldComparison
+public import OAI.LinearAlgebra.SpectralBooks.TensorRestrictionDescent
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Extending spectral evaluations
 

@@ -1,16 +1,23 @@
-import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Algebra.Order.Ring.Int
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Order.Preorder.Finite
-import Mathlib.Data.Fintype.Perm
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
-import Mathlib.Data.Sym.Card
-import Mathlib.Algebra.MonoidAlgebra.Basic
-import Mathlib.Basic.NNReal.Basic
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
-import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Algebra.Order.Ring.Int
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Order.Preorder.Finite
+public import Mathlib.Data.Fintype.Perm
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
+public import Mathlib.Data.Sym.Card
+public import Mathlib.Algebra.MonoidAlgebra.Basic
+public import Mathlib.Basic.NNReal.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The volume correction per variable -/
 

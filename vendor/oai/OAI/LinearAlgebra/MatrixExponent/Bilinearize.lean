@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Model
-import OAI.LinearAlgebra.MatrixExponent.Derivatives
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Model
+public import OAI.LinearAlgebra.MatrixExponent.Derivatives
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Bilinearization in the rational function field

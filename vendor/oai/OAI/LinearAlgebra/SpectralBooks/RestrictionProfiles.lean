@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.GroupedPower
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroupedPower
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Matrix-entry histograms in a power of a restriction
 

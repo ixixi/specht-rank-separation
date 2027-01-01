@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.CompleteMapLabelsPartition
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatch
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsStarEncoding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CompleteMapLabelsPartition
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatch
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsStarEncoding
+
+@[expose] public section
 
 /-! # The unique, logarithmic-size local certificate for spherical maps
 

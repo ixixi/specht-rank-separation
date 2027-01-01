@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeInputLength
-import OAI.Computability.VPVNP.RAMTapeInputPrefix
-import OAI.Computability.VPVNP.StructuredStackCall
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInputLength
+public import OAI.Computability.VPVNP.RAMTapeInputPrefix
+public import OAI.Computability.VPVNP.StructuredStackCall
+
+@[expose] public section
 
 /-! # Callable length and prefix passes of the physical input reader -/
 

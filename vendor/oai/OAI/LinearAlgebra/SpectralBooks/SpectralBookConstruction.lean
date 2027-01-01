@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SpectralBookOutward
-import OAI.LinearAlgebra.SpectralBooks.PlanarBookConstruction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpectralBookOutward
+public import OAI.LinearAlgebra.SpectralBooks.PlanarBookConstruction
+
+@[expose] public section
 
 /-!
 # Opening the third page from doubled spectral cubes

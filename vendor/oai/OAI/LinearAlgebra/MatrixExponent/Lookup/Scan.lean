@@ -1,14 +1,21 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. The conversion in eq_net now closes the goal. -/
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Defs
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Counter
-import OAI.LinearAlgebra.MatrixExponent.CompareExchange
-import OAI.LinearAlgebra.MatrixExponent.AdjacentDuplicates
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
-import OAI.LinearAlgebra.MatrixExponent.BitonicMerge
-import OAI.LinearAlgebra.MatrixExponent.Lookup.ShortTag
-import Mathlib.Data.Finset.Sort
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Defs
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Counter
+public import OAI.LinearAlgebra.MatrixExponent.CompareExchange
+public import OAI.LinearAlgebra.MatrixExponent.AdjacentDuplicates
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
+public import OAI.LinearAlgebra.MatrixExponent.BitonicMerge
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.ShortTag
+public import Mathlib.Data.Finset.Sort
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Grouping the queries gives a sorted permutation of the input rows -/

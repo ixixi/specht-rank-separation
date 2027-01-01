@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Terminal
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Log
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Payload.Price
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Terminal
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Payload.Price
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Common majorants for the three scales of terminal work -/
 

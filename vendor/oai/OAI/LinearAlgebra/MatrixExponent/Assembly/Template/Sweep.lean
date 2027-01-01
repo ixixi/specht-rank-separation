@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Mixer.Choice
-import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Mixer.Choice
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Charging decoded histories to current and retired ports

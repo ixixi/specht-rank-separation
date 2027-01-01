@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Fock
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContraction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Fock
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContraction
+
+@[expose] public section
 
 /-! # Finite exterior-algebra matrices for the Laurent fields -/
 

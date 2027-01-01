@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.AxisSites
-import OAI.LinearAlgebra.SpectralBooks.AxisRigidity
-import OAI.LinearAlgebra.SpectralBooks.ConeFlat
-import OAI.LinearAlgebra.SpectralBooks.TangentAxes
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.AxisSites
+public import OAI.LinearAlgebra.SpectralBooks.AxisRigidity
+public import OAI.LinearAlgebra.SpectralBooks.ConeFlat
+public import OAI.LinearAlgebra.SpectralBooks.TangentAxes
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The Euclidean flat forced by the marked-site inequality

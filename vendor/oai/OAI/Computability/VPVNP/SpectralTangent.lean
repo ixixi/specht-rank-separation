@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.WireGeodesic
-import OAI.Computability.VPVNP.ConfigurationCompletion
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Compactness.Compact
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireGeodesic
+public import OAI.Computability.VPVNP.ConfigurationCompletion
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Compactness.Compact
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Rescaling at a basepoint of a wire metric space

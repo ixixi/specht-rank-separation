@@ -1,6 +1,13 @@
-import Mathlib.Analysis.Convex.Join
-import Mathlib.Analysis.Normed.Lp.ProdLp
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Join
+public import Mathlib.Analysis.Normed.Lp.ProdLp
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Isometric realization of the hull of a flat and an apex

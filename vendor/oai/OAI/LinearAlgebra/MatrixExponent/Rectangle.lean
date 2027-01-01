@@ -1,10 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Threshold.Square
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Dual
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Strict
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Interior.Convert
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Entropy
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Lower
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Threshold.Square
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Dual
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Strict
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Interior.Convert
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Entropy
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Lower
+
+@[expose] public section
 
 /-!
 # Rectangular matrix multiplication over arbitrary fields

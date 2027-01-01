@@ -1,8 +1,12 @@
-import Mathlib.Algebra.Order.Ring.Int
-import Mathlib.Data.Fin.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.Ring.Int
+public import Mathlib.Data.Fin.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Integer phases and weights for auxiliary separation

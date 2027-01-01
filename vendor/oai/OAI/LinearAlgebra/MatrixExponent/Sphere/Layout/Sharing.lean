@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Trie
-import Mathlib.Data.Fin.Tuple.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Trie
+public import Mathlib.Data.Fin.Tuple.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Attaching insertion tables to sphere forms

@@ -1,8 +1,15 @@
-import Mathlib.Analysis.Normed.Lp.PiLp
-import Mathlib.Analysis.Convex.Segment
-import Mathlib.Analysis.Normed.Affine.AddTorsor
-import Mathlib.Tactic
-import OAI.LinearAlgebra.SpectralBooks.SpineConditioning
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Normed.Lp.PiLp
+public import Mathlib.Analysis.Convex.Segment
+public import Mathlib.Analysis.Normed.Affine.AddTorsor
+public import Mathlib.Tactic
+public import OAI.LinearAlgebra.SpectralBooks.SpineConditioning
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The metric of the three-page book

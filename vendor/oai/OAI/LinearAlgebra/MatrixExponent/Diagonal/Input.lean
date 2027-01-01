@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Indexing independent copies of a bit bundle -/
 

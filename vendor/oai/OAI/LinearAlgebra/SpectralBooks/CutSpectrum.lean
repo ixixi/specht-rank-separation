@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteFlatteningOperations
-import OAI.LinearAlgebra.SpectralBooks.SiteFlatteningProduct
-import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
-import OAI.LinearAlgebra.SpectralBooks.Spectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteFlatteningOperations
+public import OAI.LinearAlgebra.SpectralBooks.SiteFlatteningProduct
+public import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+public import OAI.LinearAlgebra.SpectralBooks.Spectrum
+
+@[expose] public section
 
 /-! # Spectral points from proper bipartitions of the sites
 

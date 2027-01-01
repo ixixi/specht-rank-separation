@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
-import Mathlib.Algebra.Polynomial.Laurent
-import Mathlib.Order.Filter.Finite
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+public import Mathlib.Algebra.Polynomial.Laurent
+public import Mathlib.Order.Filter.Finite
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Clearing contraction kernels in a Laurent matrix entry
 

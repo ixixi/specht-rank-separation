@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContraction
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContraction
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+
+@[expose] public section
 
 /-! # The forward finite contraction kernel
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.DepthLimit
-import Mathlib.Data.List.FinRange
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DepthLimit
+public import Mathlib.Data.List.FinRange
+
+@[expose] public section
 
 /-! # Cycling the marked indices in a relocation tree
 

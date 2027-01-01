@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeBoundaryField
-import OAI.Computability.VPVNP.RAMTapeBoundaryBits
-import OAI.Computability.VPVNP.RAMTapeStackLift
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeBoundaryField
+public import OAI.Computability.VPVNP.RAMTapeBoundaryBits
+public import OAI.Computability.VPVNP.RAMTapeStackLift
+
+@[expose] public section
 
 /-!
 # The finite control for scanning sorted records and both endpoint fields

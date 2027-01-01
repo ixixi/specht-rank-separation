@@ -1,4 +1,8 @@
-import Mathlib.Data.Nat.Log
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Nat.Log
+
+@[expose] public section
 
 /-!
 # Length-only operands of the live instruction table

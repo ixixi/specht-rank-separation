@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarFace.PlanarFaceCertificate
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarFace.PlanarFaceCertificate
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
+
+@[expose] public section
 
 /-! # Size of the base fields in the map certificate
 

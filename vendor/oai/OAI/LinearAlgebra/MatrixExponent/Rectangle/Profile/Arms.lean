@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
-import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Critical widths for a tripod with positive arms -/
 

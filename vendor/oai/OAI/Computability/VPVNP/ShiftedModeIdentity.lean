@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.ShiftedReadout
-import OAI.Computability.VPVNP.ShiftedResidue
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ShiftedReadout
+public import OAI.Computability.VPVNP.ShiftedResidue
+
+@[expose] public section
 
 /-!
 # Matrix identity for shifted fermionic crossing

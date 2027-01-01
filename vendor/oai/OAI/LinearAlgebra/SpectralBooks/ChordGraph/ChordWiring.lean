@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
-import OAI.LinearAlgebra.SpectralBooks.FinitePlacementDiameter
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TreeWirePacket
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
+public import OAI.LinearAlgebra.SpectralBooks.FinitePlacementDiameter
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TreeWirePacket
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Restriction classes of chord graphs
 

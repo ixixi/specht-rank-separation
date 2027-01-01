@@ -1,9 +1,13 @@
-import Mathlib.Analysis.Calculus.Deriv.AffineMap
-import Mathlib.Analysis.Calculus.FDeriv.Pow
-import Mathlib.Analysis.Calculus.Gradient.Basic
-import Mathlib.Analysis.Convex.Deriv
-import Mathlib.Analysis.Convex.Strong
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Calculus.Deriv.AffineMap
+public import Mathlib.Analysis.Calculus.FDeriv.Pow
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.Convex.Deriv
+public import Mathlib.Analysis.Convex.Strong
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 /-!
 # Squared distances on a Euclidean page

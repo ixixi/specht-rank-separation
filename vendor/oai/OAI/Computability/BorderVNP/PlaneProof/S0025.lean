@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0012
-import OAI.Computability.VPVNP.RAMTapeRecordBuffer
-import OAI.Computability.VPVNP.RAMTapeWordOperands
-import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.RAMTapeWordSlice
-import OAI.Computability.VPVNP.RAMTapeCoefficient
-import Mathlib.Order.Filter.AtTopBot.Basic
-import OAI.Computability.BorderVNP.PlaneProof.S0001
-import OAI.Computability.BorderVNP.PlaneProof.S0000
-import Mathlib.Data.List.FinRange
-import OAI.Computability.BorderVNP.PlaneProof.S0013
-import OAI.Computability.VPVNP.RAMTapeSitePostClock
-import OAI.Computability.VPVNP.RAMTapeRoutineTotalPorts
-import OAI.Computability.VPVNP.EvaluatorRoutineFrame
+public import OAI.Computability.BorderVNP.PlaneProof.S0012
+public import OAI.Computability.VPVNP.RAMTapeRecordBuffer
+public import OAI.Computability.VPVNP.RAMTapeWordOperands
+public import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.RAMTapeWordSlice
+public import OAI.Computability.VPVNP.RAMTapeCoefficient
+public import Mathlib.Order.Filter.AtTopBot.Basic
+public import OAI.Computability.BorderVNP.PlaneProof.S0001
+public import OAI.Computability.BorderVNP.PlaneProof.S0000
+public import Mathlib.Data.List.FinRange
+public import OAI.Computability.BorderVNP.PlaneProof.S0013
+public import OAI.Computability.VPVNP.RAMTapeSitePostClock
+public import OAI.Computability.VPVNP.RAMTapeRoutineTotalPorts
+public import OAI.Computability.VPVNP.EvaluatorRoutineFrame
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.StructuredStackTotal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.StructuredStackTotal
+
+@[expose] public section
 
 /-!
 # All-branch stopping bounds for framed stack routines

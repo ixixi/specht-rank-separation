@@ -1,15 +1,22 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
-import Mathlib.Data.Nat.ModEq
-import Mathlib.Algebra.BigOperators.Group.List.Basic
-import Mathlib.Data.List.OfFn
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Logic.Equiv.Fin.Basic
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
-import Mathlib.Data.List.FinRange
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
-import Mathlib.Tactic.Positivity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+public import Mathlib.Data.Nat.ModEq
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+public import Mathlib.Data.List.FinRange
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
+public import Mathlib.Tactic.Positivity
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

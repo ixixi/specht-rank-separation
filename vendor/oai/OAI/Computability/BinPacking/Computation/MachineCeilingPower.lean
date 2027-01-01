@@ -1,5 +1,12 @@
-import OAI.Computability.BinPacking.Computation.PoweringMasterState
-import OAI.Computability.BinPacking.PCP.PreprocessingRegularSoundness
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.BinPacking.Computation.PoweringMasterState
+public import OAI.Computability.BinPacking.PCP.PreprocessingRegularSoundness
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

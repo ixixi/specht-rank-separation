@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeRecordWord
-import OAI.Computability.VPVNP.RAMTapeSuccessorFields
-import Mathlib.Data.List.FinRange
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeRecordWord
+public import OAI.Computability.VPVNP.RAMTapeSuccessorFields
+public import Mathlib.Data.List.FinRange
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed control for emitting a whole five-word RAM probe record

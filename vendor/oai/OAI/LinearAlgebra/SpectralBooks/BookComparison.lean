@@ -1,5 +1,9 @@
-import OAI.Geometry.HyperbolicGroups.CATZero
-import OAI.Geometry.IntegralFillings.Geometry.Comparison
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.CATZero
+public import OAI.Geometry.IntegralFillings.Geometry.Comparison
+
+@[expose] public section
 
 /-! # Equivalent CAT(0) comparisons for the metric ultralimits and the Euclidean pages -/
 

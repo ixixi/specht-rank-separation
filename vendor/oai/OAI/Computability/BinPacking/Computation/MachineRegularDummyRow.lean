@@ -1,6 +1,13 @@
-import Mathlib.Tactic.FinCases
-import OAI.Computability.BinPacking.Computation.MachineCloudPadding
-import OAI.Computability.BinPacking.PCP.PreprocessingLazyWords
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Tactic.FinCases
+public import OAI.Computability.BinPacking.Computation.MachineCloudPadding
+public import OAI.Computability.BinPacking.PCP.PreprocessingLazyWords
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

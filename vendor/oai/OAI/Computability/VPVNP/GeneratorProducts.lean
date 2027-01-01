@@ -1,5 +1,9 @@
-import Mathlib.Data.Finsupp.Basic
-import Mathlib.Data.Fintype.BigOperators
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finsupp.Basic
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-!
 # Products of old and added generators in the exact extension proof

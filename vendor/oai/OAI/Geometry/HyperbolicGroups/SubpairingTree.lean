@@ -1,11 +1,15 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMap
-import OAI.Geometry.HyperbolicGroups.CycleCount
-import OAI.Geometry.HyperbolicGroups.InvolutionPairs
-import OAI.Geometry.HyperbolicGroups.PairingTreeCotree
-import OAI.Geometry.HyperbolicGroups.PictureDual
-import OAI.Geometry.HyperbolicGroups.PlanarSubpairing
-import OAI.Geometry.HyperbolicGroups.SubpairingGraph
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMap
+public import OAI.Geometry.HyperbolicGroups.CycleCount
+public import OAI.Geometry.HyperbolicGroups.InvolutionPairs
+public import OAI.Geometry.HyperbolicGroups.PairingTreeCotree
+public import OAI.Geometry.HyperbolicGroups.PictureDual
+public import OAI.Geometry.HyperbolicGroups.PlanarSubpairing
+public import OAI.Geometry.HyperbolicGroups.SubpairingGraph
+
+@[expose] public section
 
 namespace OAI
 

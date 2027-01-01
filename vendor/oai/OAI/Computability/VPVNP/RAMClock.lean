@@ -1,7 +1,14 @@
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Data.Nat.Log
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The word-step exponent for parsimonious RAM transcripts

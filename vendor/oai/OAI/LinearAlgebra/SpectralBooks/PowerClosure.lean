@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.BorderRank
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BorderRank
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Closure of the tensor-power span
 

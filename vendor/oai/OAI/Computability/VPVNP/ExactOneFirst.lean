@@ -1,6 +1,10 @@
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Basic
-import Mathlib.Data.List.FinRange
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Basic
+public import Mathlib.Data.List.FinRange
+
+@[expose] public section
 
 /-!
 # Selecting the first satisfied literal

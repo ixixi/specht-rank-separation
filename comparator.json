@@ -1,0 +1,19 @@
+{
+  "challenge_module": "PalomarA2.Challenge",
+  "solution_module": "PalomarA2.Solution",
+  "theorem_names": [
+    "PalomarA2.dimension",
+    "PalomarA2.flattenings_and_ranks",
+    "PalomarA2.separation",
+    "PalomarA2.invariant_forms",
+    "PalomarA2.rank_growth",
+    "PalomarA2.first_layer",
+    "PalomarA2.last_layer",
+    "PalomarA2.exponential_gap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

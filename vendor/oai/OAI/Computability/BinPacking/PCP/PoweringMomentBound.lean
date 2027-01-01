@@ -1,11 +1,15 @@
-import Lean.Elab.Tactic.Omega
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Intervals
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Ring
-import OAI.Computability.BinPacking.Expanders.LazySmoothing
-import OAI.Computability.BinPacking.Expanders.SpectralCut
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Lean.Elab.Tactic.Omega
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Ring
+public import OAI.Computability.BinPacking.Expanders.LazySmoothing
+public import OAI.Computability.BinPacking.Expanders.SpectralCut
+
+@[expose] public section
 
 namespace OAI
 

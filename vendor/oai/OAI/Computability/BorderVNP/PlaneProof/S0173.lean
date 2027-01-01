@@ -1,15 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0163
-import OAI.Computability.BorderVNP.PlaneProof.S0164
-import OAI.Computability.BorderVNP.PlaneProof.S0011
-import OAI.Computability.QuantumFactoring.BitStackBoundedUnary
-import Mathlib.Algebra.Polynomial.Eval.Degree
-import Mathlib.Algebra.Polynomial.Degree.Lemmas
-import Lean.Meta.Tactic.Apply
-import OAI.Computability.QuantumFactoring.BitStackWords
-import OAI.Computability.QuantumFactoring.BitStackBasicProcedures
-import OAI.Computability.QuantumFactoring.BitStackChoice
-import OAI.Computability.QuantumFactoring.BitStackNaturals
+public import OAI.Computability.BorderVNP.PlaneProof.S0163
+public import OAI.Computability.BorderVNP.PlaneProof.S0164
+public import OAI.Computability.BorderVNP.PlaneProof.S0011
+public import OAI.Computability.QuantumFactoring.BitStackBoundedUnary
+public import Mathlib.Algebra.Polynomial.Eval.Degree
+public import Mathlib.Algebra.Polynomial.Degree.Lemmas
+public import Lean.Meta.Tactic.Apply
+public import OAI.Computability.QuantumFactoring.BitStackWords
+public import OAI.Computability.QuantumFactoring.BitStackBasicProcedures
+public import OAI.Computability.QuantumFactoring.BitStackChoice
+public import OAI.Computability.QuantumFactoring.BitStackNaturals
+public meta import Lean
+
+set_option compiler.relaxedMetaCheck true
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

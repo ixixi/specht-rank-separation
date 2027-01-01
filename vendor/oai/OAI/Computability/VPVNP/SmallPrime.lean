@@ -1,4 +1,8 @@
-import Mathlib.NumberTheory.Chebyshev
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.NumberTheory.Chebyshev
+
+@[expose] public section
 
 /-!
 # A small characteristic preserving a nonzero integer minor

@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelLimit
-import OAI.LinearAlgebra.SpectralBooks.SpectrumExtension
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelOutput
-import OAI.LinearAlgebra.SpectralBooks.FinitePlacementDiameter
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelLimit
+public import OAI.LinearAlgebra.SpectralBooks.SpectrumExtension
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelOutput
+public import OAI.LinearAlgebra.SpectralBooks.FinitePlacementDiameter
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The copying inequality over arbitrary ground fields
 

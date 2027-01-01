@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.TagHeterogeneous
-import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialFiltration
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Permutations
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.PolynomialValues
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.TagHeterogeneous
+public import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialFiltration
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Permutations
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.PolynomialValues
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

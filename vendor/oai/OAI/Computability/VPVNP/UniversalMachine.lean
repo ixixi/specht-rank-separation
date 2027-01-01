@@ -1,5 +1,12 @@
-import Mathlib.Computability.TuringMachine.Tape
-import Mathlib.Data.List.OfFn
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Computability.TuringMachine.Tape
+public import Mathlib.Data.List.OfFn
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The coefficient machine of “VP and VNP differ over every field”, §1.1

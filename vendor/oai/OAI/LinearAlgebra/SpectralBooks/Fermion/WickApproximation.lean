@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
-import Mathlib.Algebra.Polynomial.Laurent
-import Mathlib.RingTheory.PowerSeries.Trunc
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+public import Mathlib.Algebra.Polynomial.Laurent
+public import Mathlib.RingTheory.PowerSeries.Trunc
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Stabilization of products of truncated fermionic kernels
 

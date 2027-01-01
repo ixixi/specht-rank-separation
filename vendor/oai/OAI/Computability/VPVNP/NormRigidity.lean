@@ -1,10 +1,17 @@
-import OAI.Computability.VPVNP.CrossingSpectralBound
-import OAI.Computability.VPVNP.SpectralRealizable
-import Mathlib.Analysis.Calculus.Deriv.Slope
-import Mathlib.Analysis.Calculus.FDeriv.Norm
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.InnerProductSpace.OfNorm
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CrossingSpectralBound
+public import OAI.Computability.VPVNP.SpectralRealizable
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.Analysis.Calculus.FDeriv.Norm
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.InnerProductSpace.OfNorm
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Norm rigidity from the shifted crossing

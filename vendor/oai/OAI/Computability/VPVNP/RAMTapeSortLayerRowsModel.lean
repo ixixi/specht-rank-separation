@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsPorts
-import OAI.Computability.VPVNP.RAMTapeSortRowModel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsPorts
+public import OAI.Computability.VPVNP.RAMTapeSortRowModel
+
+@[expose] public section
 
 /-!
 # Streams after a prefix of sorting rows

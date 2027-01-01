@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementNewWeightPadding
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmall
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementNewWeightPadding
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmall
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Factoring the accepted forward replacement weight along its paired stubs -/
 

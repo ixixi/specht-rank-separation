@@ -1,4 +1,8 @@
-import OAI.Computability.RationalHitting.BinaryDivision
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.RationalHitting.BinaryDivision
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.BookDilation
-import OAI.LinearAlgebra.SpectralBooks.FacetCube
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookDilation
+public import OAI.LinearAlgebra.SpectralBooks.FacetCube
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The bounded book in a doubled cube

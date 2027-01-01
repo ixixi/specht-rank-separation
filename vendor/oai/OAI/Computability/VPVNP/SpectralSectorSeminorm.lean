@@ -1,9 +1,16 @@
-import OAI.Computability.VPVNP.SectorSpeeds
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.Normed.Module.Seminorm.Basic
-import Mathlib.Tactic.Module
-import Mathlib.Tactic.FunProp
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SectorSpeeds
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.FunProp
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The pullback seminorm of a spectral sector

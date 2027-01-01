@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSortReplay
-import OAI.Computability.VPVNP.RAMTapeRecordBuffer
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortReplay
+public import OAI.Computability.VPVNP.RAMTapeRecordBuffer
+
+@[expose] public section
 
 /-! # Initial physical records of the sorting replay
 

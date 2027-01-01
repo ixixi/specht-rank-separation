@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeWordSlice
-import OAI.Computability.VPVNP.RAMProgram
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordSlice
+public import OAI.Computability.VPVNP.RAMProgram
+
+@[expose] public section
 
 /-!
 # Restoring binary division on a word tape

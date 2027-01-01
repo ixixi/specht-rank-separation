@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Install
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Passage
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Plan
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Terminal
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Log
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Majorants
-import OAI.LinearAlgebra.MatrixExponent.Routing.Dual
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Install
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Passage
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Plan
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Terminal
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Majorants
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Dual
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Exposed ports and the scalar case

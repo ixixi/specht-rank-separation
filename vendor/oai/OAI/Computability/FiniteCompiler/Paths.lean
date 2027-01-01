@@ -1,4 +1,8 @@
-import OAI.Computability.FiniteCompiler.Surface
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.FiniteCompiler.Surface
+
+@[expose] public section
 
 namespace OAI
 

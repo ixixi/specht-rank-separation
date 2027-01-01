@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Exterior.Signs
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Data.Fintype.Powerset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Exterior.Signs
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.Data.Fintype.Powerset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Creation and contraction in the ordered subset basis

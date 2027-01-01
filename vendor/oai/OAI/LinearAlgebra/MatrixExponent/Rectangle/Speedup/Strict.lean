@@ -1,15 +1,22 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Price
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Model
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-import Mathlib.Analysis.SpecificLimits.Basic
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Dual
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Directions
-import Mathlib.Analysis.Calculus.Deriv.Slope
-import Mathlib.Topology.Order.Monotone
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Model
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Dual
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Directions
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.Topology.Order.Monotone
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 universe u
 

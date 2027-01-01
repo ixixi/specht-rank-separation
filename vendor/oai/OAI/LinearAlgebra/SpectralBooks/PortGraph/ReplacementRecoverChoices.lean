@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceFamily
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecordRecovery
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPatchIds
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceFamily
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecordRecovery
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPatchIds
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Recovering the choices of a certified representative
 

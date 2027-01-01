@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeSitePostBank
-import OAI.Computability.VPVNP.RAMTapeSortStartup
-import OAI.Computability.VPVNP.RAMTapeSortReplayInput
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSitePostBank
+public import OAI.Computability.VPVNP.RAMTapeSortStartup
+public import OAI.Computability.VPVNP.RAMTapeSortReplayInput
+
+@[expose] public section
 
 /-!
 # Entering the sorting pass on a completed local record buffer

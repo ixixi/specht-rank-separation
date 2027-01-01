@@ -1,5 +1,9 @@
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.LinearAlgebra.Matrix.Permanent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.LinearAlgebra.Matrix.Permanent
+
+@[expose] public section
 
 /-!
 # The permanent as a squarefree column coefficient

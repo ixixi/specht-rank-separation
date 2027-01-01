@@ -1,12 +1,19 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Increased the local heartbeat limit for run_cheap. -/
-import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Shift
-import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Add
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Matching
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Edges
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Chart
-import OAI.LinearAlgebra.MatrixExponent.Routing.Parameters
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Shift
+public import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Add
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Matching
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Edges
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Chart
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Parameters
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Comparing the sizes of two colour classes -/

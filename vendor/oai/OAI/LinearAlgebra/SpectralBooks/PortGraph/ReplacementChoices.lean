@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabels
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.MapLabelTestsIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordIso
-import OAI.LinearAlgebra.SpectralBooks.DecoratedMaps.DecoratedMapClass
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchContraction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabels
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.MapLabelTestsIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordIso
+public import OAI.LinearAlgebra.SpectralBooks.DecoratedMaps.DecoratedMapClass
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchContraction
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Canonical old records and choices of replacement terms
 

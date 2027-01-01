@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.PrimedCounterStack
-import OAI.Computability.VPVNP.RAMWordBits
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedCounterStack
+public import OAI.Computability.VPVNP.RAMWordBits
+
+@[expose] public section
 
 /-!
 # Fixed-width binary choices for a primed node

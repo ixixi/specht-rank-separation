@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0440B
-import OAI.Computability.BorderVNP.PlaneProof.S0319
-import OAI.Computability.BorderVNP.PlaneProof.S0339
-import OAI.Computability.BorderVNP.PlaneProof.S0439
-import OAI.Computability.BorderVNP.PlaneProof.S0401B
-import OAI.Computability.BorderVNP.PlaneProof.S0219
-import OAI.Computability.BorderVNP.PlaneProof.S0438B
-import OAI.Computability.BorderVNP.PlaneProof.S0413
-import OAI.Computability.BorderVNP.PlaneProof.S0366
-import OAI.Computability.BorderVNP.PlaneProof.S0426B
-import OAI.Computability.BorderVNP.PlaneProof.S0413B
-import OAI.Computability.BorderVNP.PlaneProof.S0377
-import OAI.Computability.BorderVNP.PlaneProof.S0345
-import OAI.Computability.BorderVNP.PlaneProof.S0383
+public import OAI.Computability.BorderVNP.PlaneProof.S0440B
+public import OAI.Computability.BorderVNP.PlaneProof.S0319
+public import OAI.Computability.BorderVNP.PlaneProof.S0339
+public import OAI.Computability.BorderVNP.PlaneProof.S0439
+public import OAI.Computability.BorderVNP.PlaneProof.S0401B
+public import OAI.Computability.BorderVNP.PlaneProof.S0219
+public import OAI.Computability.BorderVNP.PlaneProof.S0438B
+public import OAI.Computability.BorderVNP.PlaneProof.S0413
+public import OAI.Computability.BorderVNP.PlaneProof.S0366
+public import OAI.Computability.BorderVNP.PlaneProof.S0426B
+public import OAI.Computability.BorderVNP.PlaneProof.S0413B
+public import OAI.Computability.BorderVNP.PlaneProof.S0377
+public import OAI.Computability.BorderVNP.PlaneProof.S0345
+public import OAI.Computability.BorderVNP.PlaneProof.S0383
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

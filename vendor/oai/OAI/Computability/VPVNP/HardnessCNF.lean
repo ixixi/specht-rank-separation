@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.QueryProgram
-import Mathlib.Data.Fintype.Card
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.QueryProgram
+public import Mathlib.Data.Fintype.Card
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Compiling a CNF test into a finite query program

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.GrammarCoefficientBounds
-import OAI.Computability.VPVNP.ParseTreeBits
-import OAI.Computability.VPVNP.ParseEventWeights
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GrammarCoefficientBounds
+public import OAI.Computability.VPVNP.ParseTreeBits
+public import OAI.Computability.VPVNP.ParseEventWeights
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A fixed flag table for the integer label coefficient oracle

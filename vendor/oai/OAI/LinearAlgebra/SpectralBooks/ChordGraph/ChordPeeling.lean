@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
-import Mathlib.Data.Finsupp.Basic
-import Mathlib.Data.Fintype.Prod
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
+public import Mathlib.Data.Finsupp.Basic
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-! # Removing crossing bundles
 

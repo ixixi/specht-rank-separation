@@ -28,3 +28,7 @@ srcDir = "vendor/fixed-point-theorems"
 [[lean_lib]]
 name = "Lemmata"
 srcDir = "vendor/lemmata"
+
+[[lean_lib]]
+name = "PalomarA2"
+globs = ["PalomarA2.+"]

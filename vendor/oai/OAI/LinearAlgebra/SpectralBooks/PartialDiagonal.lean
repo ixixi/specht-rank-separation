@@ -1,10 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
-import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.DiagonalRaw
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.DiagonalEmbedding
-import OAI.LinearAlgebra.SpectralBooks.TrivialSlots
-import OAI.LinearAlgebra.SpectralBooks.Spectrum
-import OAI.LinearAlgebra.SpectralBooks.NatSpectralExponent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+public import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.DiagonalRaw
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.DiagonalEmbedding
+public import OAI.LinearAlgebra.SpectralBooks.TrivialSlots
+public import OAI.LinearAlgebra.SpectralBooks.Spectrum
+public import OAI.LinearAlgebra.SpectralBooks.NatSpectralExponent
+
+@[expose] public section
 
 /-! # The value of a diagonal supported on a subset of sites
 

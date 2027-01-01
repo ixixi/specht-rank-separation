@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.Barycenter
-import Mathlib.Analysis.Real.Sqrt
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Barycenter
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 /-!
 # Four-point inequalities for Grassmannian distance arrays

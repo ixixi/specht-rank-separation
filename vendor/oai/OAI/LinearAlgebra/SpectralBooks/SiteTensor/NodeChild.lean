@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.MarkedRelocation
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nodes
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MarkedRelocation
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nodes
+
+@[expose] public section
 
 /-! # Reindexing an exterior child as a new two-mark node -/
 

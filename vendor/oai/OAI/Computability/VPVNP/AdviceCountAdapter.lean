@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.AdviceInterpreter
-import OAI.Computability.VPVNP.AdviceCircuitCompiler
-import OAI.Computability.VPVNP.AdviceReturnBit
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
-import OAI.Computability.VPVNP.UniversalCountStack
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.AdviceInterpreter
+public import OAI.Computability.VPVNP.AdviceCircuitCompiler
+public import OAI.Computability.VPVNP.AdviceReturnBit
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.VPVNP.UniversalCountStack
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Using the circuit-advice interpreter as a counting verifier
 

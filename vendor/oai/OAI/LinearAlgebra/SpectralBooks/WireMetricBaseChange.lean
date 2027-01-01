@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelGroundField
-import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
-import Mathlib.Algebra.Algebra.ZMod
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelGroundField
+public import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+public import Mathlib.Algebra.Algebra.ZMod
+
+@[expose] public section
 
 /-! # Characteristic invariance of the tree four-point condition
 

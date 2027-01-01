@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMSortReplay
-import OAI.Computability.VPVNP.RAMLayout
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortReplay
+public import OAI.Computability.VPVNP.RAMLayout
+
+@[expose] public section
 
 /-!
 # Sorting stages and the physical exchange fields

@@ -1,8 +1,15 @@
-import Mathlib.Data.List.FinRange
-import Mathlib.Data.List.OfFn
-import Mathlib.Data.Multiset.Defs
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Data.Multiset.Defs
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Matching terminal occurrences to query slots

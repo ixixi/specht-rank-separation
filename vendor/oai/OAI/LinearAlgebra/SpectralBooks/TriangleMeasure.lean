@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.TriangleDensity
-import OAI.LinearAlgebra.SpectralBooks.HemisphereMoments
-import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TriangleDensity
+public import OAI.LinearAlgebra.SpectralBooks.HemisphereMoments
+public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Hemisphere projections determined by triangle supports -/
 

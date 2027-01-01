@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSortReplaySlot
-import OAI.Computability.VPVNP.RAMTapeSortRowModel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortReplaySlot
+public import OAI.Computability.VPVNP.RAMTapeSortRowModel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Comparison outcomes and flags on one physical sorting row -/
 

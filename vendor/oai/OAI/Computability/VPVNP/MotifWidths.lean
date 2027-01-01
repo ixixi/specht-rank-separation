@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.MotifGrid
-import Mathlib.Data.Nat.Log
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MotifGrid
+public import Mathlib.Data.Nat.Log
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selector and payload widths in a fixed motif

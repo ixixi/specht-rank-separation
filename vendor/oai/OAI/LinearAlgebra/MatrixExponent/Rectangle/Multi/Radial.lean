@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Multi.Count
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Price
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Root
-import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Multi.Count
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Profile.Root
+public import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Packing independent cubes into a degree simplex

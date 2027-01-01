@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoveredIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecodedChoices
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoveredIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecodedChoices
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Decoding a forward replacement recovers the chosen old summand
 

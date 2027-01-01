@@ -1,8 +1,12 @@
-import OAI.Computability.VPVNP.CircuitSize
-import OAI.Computability.VPVNP.Hamiltonian
-import OAI.Computability.VPVNP.PermanentPadding
-import Mathlib.Algebra.Algebra.ZMod
-import Mathlib.Algebra.Field.ZMod
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CircuitSize
+public import OAI.Computability.VPVNP.Hamiltonian
+public import OAI.Computability.VPVNP.PermanentPadding
+public import Mathlib.Algebra.Algebra.ZMod
+public import Mathlib.Algebra.Field.ZMod
+
+@[expose] public section
 
 /-!
 # Uniformity across fields of a fixed characteristic

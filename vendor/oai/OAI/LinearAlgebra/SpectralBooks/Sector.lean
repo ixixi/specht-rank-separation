@@ -1,5 +1,12 @@
-import OAI.Geometry.HyperbolicGroups.Basic
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.Basic
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Affine segments in a sector

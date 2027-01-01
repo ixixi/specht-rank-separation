@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.Book.BookTangentLimit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookTangentLimit
+
+@[expose] public section
 
 /-! # A spectral plane from a nonhorizontal tangent direction
 

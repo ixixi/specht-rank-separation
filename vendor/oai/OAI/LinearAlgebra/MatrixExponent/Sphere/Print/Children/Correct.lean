@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Presentation
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Initial
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Presentation
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Addressing child hosts by a parent and a fixed trie slot -/
 

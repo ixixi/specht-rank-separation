@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Book.BookOutward
-import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookOutward
+public import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+
+@[expose] public section
 
 /-!
 # Outward comparison for spectral placement prices

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubic
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetIncidence
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetPadding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubic
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetIncidence
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetPadding
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Projection from a prescribed-size bipartite subcubic graph
 

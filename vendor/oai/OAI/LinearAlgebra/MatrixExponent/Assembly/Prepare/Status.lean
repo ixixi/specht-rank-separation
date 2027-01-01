@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Contacts
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Contacts
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Preparing the common pattern and host chart for local concentration -/
 

@@ -1,11 +1,18 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Tags
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
-import OAI.LinearAlgebra.MatrixExponent.Tagged.ColumnNetwork
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortBack
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Hard
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Tags
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.ColumnNetwork
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortBack
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Hard
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Width and sorting costs for many independent lists -/

@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementNewWeight
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementNewWeight
+
+@[expose] public section
 
 /-! # Weight of the concrete replacement selected on an old map -/
 

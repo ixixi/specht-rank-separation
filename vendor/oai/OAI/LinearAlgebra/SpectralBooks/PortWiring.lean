@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortNetwork
-import OAI.LinearAlgebra.SpectralBooks.Crossing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortNetwork
+public import OAI.LinearAlgebra.SpectralBooks.Crossing
+
+@[expose] public section
 
 /-!
 # Contracting the wiring tensor against vertex tables

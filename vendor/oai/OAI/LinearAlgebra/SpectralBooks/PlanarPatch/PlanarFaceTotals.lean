@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarCertificateCounts
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarCertificateCounts
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
+
+@[expose] public section
 
 /-! # The root Euler test from local port counts
 

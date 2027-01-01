@@ -1,10 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
-import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialTensor
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Dots
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Multiset.AddSub
-import Mathlib.Tactic.FinCases
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
+public import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialTensor
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Dots
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Multiset.AddSub
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

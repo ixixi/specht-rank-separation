@@ -4,6 +4,21 @@ The Lean files in this directory and the proof of the paper use the
 same Lean 4.35.0 toolchain and the same mathlib revision. Run
 `sha256sum -c SHA256SUMS` in this directory to check the files.
 
+## Lean modules
+
+In this distribution the OAI and FixedPointTheorems files use
+`module`, public imports and exposed public definitions. This preserves
+the definitions that later files unfold. In the OAI files that access
+private helpers, Lean's `backward.privateInPublic` compatibility option
+keeps those helpers available under their original private names.
+The corresponding visibility warnings are disabled locally.
+Files that extend the Lean elaborator use explicit meta imports.
+In the grouped proofs, `compiler.relaxedMetaCheck` allows elaborators
+to call local helper definitions in the same file. These settings
+affect visibility and compilation. The mathematical statements and
+proofs are retained. The license notices and original source revisions
+below apply to the adapted files.
+
 ## The restriction order and spectral points
 
 The eight files in `SpechtRankExponents/Duality` are unchanged copies
@@ -30,8 +45,7 @@ The source toolchain was Lean 4.34.1. Six proof files in
   `Batteries.Tactic.OpenPrivate` explicitly to enable the existing
   `open private` commands.
 
-The statements of the imported results are unchanged. The modules
-retain their original import syntax. The main project imports the
+The statements of the imported results are unchanged. The files now use Lean modules. The main project imports the
 lower bound and the criterion for a finite decomposition directly.
 
 ## Balanced partitions

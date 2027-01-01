@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineDecodeFinish
-import OAI.Computability.VPVNP.VerifierMachineNetwork
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineDecodeFinish
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Boolean circuit for decoding a literal transition table

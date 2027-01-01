@@ -1,5 +1,12 @@
-import OAI.Computability.BinPacking.CookLevin.ConfigIndex
-import OAI.Computability.VPVNP.BooleanTranscript
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.BinPacking.CookLevin.ConfigIndex
+public import OAI.Computability.VPVNP.BooleanTranscript
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Boolean circuits for the gate-transcript verifier

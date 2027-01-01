@@ -1,20 +1,27 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0006
-import OAI.Computability.BorderVNP.PlaneProof.S0004
-import Mathlib.GroupTheory.Perm.Basic
-import Mathlib.Topology.Algebra.ConstMulAction
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import Mathlib.Data.Finset.Sort
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Order.Fin.Tuple
-import Mathlib.Tactic
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import Mathlib.Data.List.MinMax
-import Mathlib.Data.List.FinRange
-import OAI.Computability.BorderVNP.PlaneProof.S0007
-import OAI.Computability.VPVNP.WireCATZero
-import OAI.Computability.VPVNP.MotifBase
-import OAI.Computability.BorderVNP.PlaneProof.S0000
+public import OAI.Computability.BorderVNP.PlaneProof.S0006
+public import OAI.Computability.BorderVNP.PlaneProof.S0004
+public import Mathlib.GroupTheory.Perm.Basic
+public import Mathlib.Topology.Algebra.ConstMulAction
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Order.Fin.Tuple
+public import Mathlib.Tactic
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import Mathlib.Data.List.MinMax
+public import Mathlib.Data.List.FinRange
+public import OAI.Computability.BorderVNP.PlaneProof.S0007
+public import OAI.Computability.VPVNP.WireCATZero
+public import OAI.Computability.VPVNP.MotifBase
+public import OAI.Computability.BorderVNP.PlaneProof.S0000
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.ExactOneFirst
-import OAI.Computability.VPVNP.ExactOneSize
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ExactOneFirst
+public import OAI.Computability.VPVNP.ExactOneSize
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Flattening exact-one literal occurrences for the graph reductions

@@ -1,8 +1,11 @@
-import SpechtRankSeparation.Sites.TrianglePrices.Extract
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
-import OAI.LinearAlgebra.SpectralBooks.Prices
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelOneShot
-import OAI.LinearAlgebra.SpectralBooks.TriangleSemiperimeter
+module
+public import SpechtRankSeparation.Sites.TrianglePrices.Extract
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelOneShot
+public import OAI.LinearAlgebra.SpectralBooks.TriangleSemiperimeter
+
+@[expose] public section
 
 /-! Price comparisons and the two elementary bounds for the excitation. -/
 noncomputable section

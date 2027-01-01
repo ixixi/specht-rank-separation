@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentContour
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
-import Mathlib.Logic.Equiv.Fin.Rotate
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentContour
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
+public import Mathlib.Logic.Equiv.Fin.Rotate
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Boundary names and numbered turns of a trivalent replacement
 

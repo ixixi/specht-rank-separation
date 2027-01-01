@@ -1,16 +1,23 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0015
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.Algebra.GroupWithZero.WithZero
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import OAI.Computability.BorderVNP.PlaneProof.S0016
-import Mathlib.Data.Fin.Embedding
-import OAI.Computability.BorderVNP.PlaneProof.S0004
-import Mathlib.GroupTheory.Index
-import OAI.Computability.BorderVNP.PlaneProof.S0017
-import Mathlib.Topology.Algebra.Group.Quotient
-import Mathlib.Combinatorics.SimpleGraph.Paths
-import Mathlib.Combinatorics.SimpleGraph.Walk.Maps
+public import OAI.Computability.BorderVNP.PlaneProof.S0015
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Algebra.GroupWithZero.WithZero
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import OAI.Computability.BorderVNP.PlaneProof.S0016
+public import Mathlib.Data.Fin.Embedding
+public import OAI.Computability.BorderVNP.PlaneProof.S0004
+public import Mathlib.GroupTheory.Index
+public import OAI.Computability.BorderVNP.PlaneProof.S0017
+public import Mathlib.Topology.Algebra.Group.Quotient
+public import Mathlib.Combinatorics.SimpleGraph.Paths
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Maps
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

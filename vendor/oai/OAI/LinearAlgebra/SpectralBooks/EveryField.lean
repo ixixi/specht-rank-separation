@@ -1,9 +1,16 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Retained the part of the argument used to construct the spectral plane. -/
-import OAI.Computability.BorderVNP.DiagonalPaidColumns
-import OAI.LinearAlgebra.SpectralBooks.CompanionBorderSize
-import OAI.LinearAlgebra.SpectralBooks.CompanionGeometry
-import OAI.LinearAlgebra.SpectralBooks.CompanionProfileScalarExtension
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.CompanionPstarGrid
+public import OAI.Computability.BorderVNP.DiagonalPaidColumns
+public import OAI.LinearAlgebra.SpectralBooks.CompanionBorderSize
+public import OAI.LinearAlgebra.SpectralBooks.CompanionGeometry
+public import OAI.LinearAlgebra.SpectralBooks.CompanionProfileScalarExtension
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.CompanionPstarGrid
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Matrix multiplication over every field
 

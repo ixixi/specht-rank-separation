@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementCircuit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementCircuit
+
+@[expose] public section
 
 /-! # The shared table circuit attached to a catalogue of actual record terms -/
 

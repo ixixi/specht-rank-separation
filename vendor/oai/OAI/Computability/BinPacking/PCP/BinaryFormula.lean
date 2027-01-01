@@ -1,6 +1,10 @@
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Tactic.Ring
-import OAI.Computability.BinPacking.Computation.Machine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Tactic.Ring
+public import OAI.Computability.BinPacking.Computation.Machine
+
+@[expose] public section
 
 namespace OAI
 

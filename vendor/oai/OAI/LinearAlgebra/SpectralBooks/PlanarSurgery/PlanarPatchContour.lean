@@ -1,6 +1,13 @@
-import OAI.Geometry.HyperbolicGroups.PairingForest
-import OAI.Geometry.HyperbolicGroups.PictureUnderlyingGraph
-import OAI.Geometry.HyperbolicGroups.BoundaryEnumeration
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.PairingForest
+public import OAI.Geometry.HyperbolicGroups.PictureUnderlyingGraph
+public import OAI.Geometry.HyperbolicGroups.BoundaryEnumeration
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Spanning-tree boundary orders in the patch replacement
 

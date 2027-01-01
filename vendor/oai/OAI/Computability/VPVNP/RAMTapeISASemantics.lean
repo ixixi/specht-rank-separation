@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMUniform
-import OAI.Computability.VPVNP.RAMTapeISAPorts
-import OAI.Computability.VPVNP.RAMTapeWordComparison
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMUniform
+public import OAI.Computability.VPVNP.RAMTapeISAPorts
+public import OAI.Computability.VPVNP.RAMTapeWordComparison
+
+@[expose] public section
 
 /-!
 # Instruction dispatch and its typed exits

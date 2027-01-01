@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.NativeAIGAdd
-import OAI.Computability.QuantumFactoring.NativeAIGBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.NativeAIGAdd
+public import OAI.Computability.QuantumFactoring.NativeAIGBounds
+
+@[expose] public section
 
 namespace OAI
 

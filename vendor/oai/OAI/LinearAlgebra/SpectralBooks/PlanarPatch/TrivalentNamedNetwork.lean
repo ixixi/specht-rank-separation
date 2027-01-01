@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedRead
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenNetwork
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedRead
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenNetwork
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+
+@[expose] public section
 
 /-! # Boundary names and external widths in a trivalent replacement
 

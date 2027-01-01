@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineDecodeRows
-import OAI.Computability.VPVNP.VerifierMachineDecodeWire
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineDecodeRows
+public import OAI.Computability.VPVNP.VerifierMachineDecodeWire
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A dynamic program for reading the table

@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.Barycenter
-import OAI.Computability.VPVNP.FractionalGeodesic
-import OAI.Computability.VPVNP.WireGeodesic
-import Mathlib.Topology.Order.Compact
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Barycenter
+public import OAI.Computability.VPVNP.FractionalGeodesic
+public import OAI.Computability.VPVNP.WireGeodesic
+public import Mathlib.Topology.Order.Compact
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # From midpoint comparison to CAT(0) comparison

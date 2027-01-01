@@ -1,6 +1,13 @@
-import OAI.Computability.BinPacking.CookLevin.ConfigIndex
-import OAI.Computability.VPVNP.VerifierMachineSimulation
-import OAI.Computability.VPVNP.VerifierMachineDecodeWire
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.BinPacking.CookLevin.ConfigIndex
+public import OAI.Computability.VPVNP.VerifierMachineSimulation
+public import OAI.Computability.VPVNP.VerifierMachineDecodeWire
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selecting one transition from the decoded program

@@ -1,8 +1,15 @@
-import Mathlib.Computability.TuringMachine.StackTuringMachine
-import Mathlib.Basic.Finite.Sigma
-import Mathlib.Logic.Equiv.Basic
-import Mathlib.Tactic.FinCases
-import OAI.Computability.BinPacking.Computation.MachineUnaryLessAt
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Computability.TuringMachine.StackTuringMachine
+public import Mathlib.Basic.Finite.Sigma
+public import Mathlib.Logic.Equiv.Basic
+public import Mathlib.Tactic.FinCases
+public import OAI.Computability.BinPacking.Computation.MachineUnaryLessAt
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

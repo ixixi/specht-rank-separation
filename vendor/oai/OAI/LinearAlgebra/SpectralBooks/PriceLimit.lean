@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.TangentApproximation
-import OAI.LinearAlgebra.SpectralBooks.Spectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TangentApproximation
+public import OAI.LinearAlgebra.SpectralBooks.Spectrum
+
+@[expose] public section
 
 /-!
 # Joint limits of placement prices in a pointed rescaling

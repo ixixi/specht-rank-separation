@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardTransport
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePairingIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardTransport
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePairingIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
+
+@[expose] public section
 
 /-! # Isomorphism invariance of the actual chosen tree replacement -/
 

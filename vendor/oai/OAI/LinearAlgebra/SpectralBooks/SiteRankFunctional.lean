@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
-import OAI.LinearAlgebra.SpectralBooks.SpectralPoint
-import OAI.LinearAlgebra.SpectralBooks.Spectrum
-import Mathlib.Data.Fin.VecNotation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+public import OAI.LinearAlgebra.SpectralBooks.SpectralPoint
+public import OAI.LinearAlgebra.SpectralBooks.Spectrum
+public import Mathlib.Data.Fin.VecNotation
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Evaluating three-site tensors at a finite-site spectral point
 

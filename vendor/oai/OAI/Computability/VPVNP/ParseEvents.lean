@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.OrderedParse
-import OAI.Computability.VPVNP.ParseIncidenceDefs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.OrderedParse
+public import OAI.Computability.VPVNP.ParseIncidenceDefs
+
+@[expose] public section
 
 /-! # Canonical interval tables of ordered parses -/
 

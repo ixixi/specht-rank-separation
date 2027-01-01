@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.PrimedInputRAM
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedInputRAM
+
+@[expose] public section
 
 /-!
 # Prescribed headers for the auxiliary RAM

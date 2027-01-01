@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.BorderCircuitProjection
-import OAI.LinearAlgebra.SpectralBooks.ProjectionGrowth
-import OAI.LinearAlgebra.SpectralBooks.SignedWitnessBorder
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.ChoiceTable
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetCompleteGraphs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BorderCircuitProjection
+public import OAI.LinearAlgebra.SpectralBooks.ProjectionGrowth
+public import OAI.LinearAlgebra.SpectralBooks.SignedWitnessBorder
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.ChoiceTable
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetCompleteGraphs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Stretched-exponential hardness of subcubic bipartite independent-set grids
 

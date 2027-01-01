@@ -1,4 +1,7 @@
-import SpechtRankSeparation.Sites.Endpoint
+module
+public import SpechtRankSeparation.Sites.Endpoint
+
+@[expose] public section
 
 /-! One equilateral triangle in the Euclidean plane, and its cyclic isometry. -/
 noncomputable section

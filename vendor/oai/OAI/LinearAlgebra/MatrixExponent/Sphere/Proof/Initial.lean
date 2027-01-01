@@ -1,14 +1,21 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.Sigma
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Choices
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Depth
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.Sigma
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Choices
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Checking regional budgets using a bounded alphabet

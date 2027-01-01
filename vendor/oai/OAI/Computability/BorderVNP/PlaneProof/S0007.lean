@@ -1,33 +1,40 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import Mathlib.Basic.Real.Basic
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import OAI.Computability.VPVNP.GrassmannGeometry
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Algebra.CharP.Two
-import Mathlib.Algebra.BigOperators.Pi
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.LinearAlgebra.Matrix.Nondegenerate
-import Mathlib.RingTheory.Unramified.Field
-import Mathlib.RingTheory.Derivation.Basic
-import Mathlib.Tactic
-import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
-import Mathlib.Algebra.Module.Submodule.Union
-import Mathlib.RingTheory.Ideal.Height
-import OAI.Computability.VPVNP.LinearNormalization
-import OAI.Computability.VPVNP.CircuitSize
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.Algebra.Polynomial.BigOperators
-import Mathlib.RingTheory.LaurentSeries
-import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import OAI.Computability.VPVNP.GrassmannGeometry
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Algebra.CharP.Two
+public import Mathlib.Algebra.BigOperators.Pi
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+public import Mathlib.RingTheory.Unramified.Field
+public import Mathlib.RingTheory.Derivation.Basic
+public import Mathlib.Tactic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
+public import Mathlib.Algebra.Module.Submodule.Union
+public import Mathlib.RingTheory.Ideal.Height
+public import OAI.Computability.VPVNP.LinearNormalization
+public import OAI.Computability.VPVNP.CircuitSize
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.Algebra.Polynomial.BigOperators
+public import Mathlib.RingTheory.LaurentSeries
+public import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

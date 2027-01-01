@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.PermanentEquality
-import OAI.Computability.VPVNP.PermanentRings
-import Mathlib.Algebra.MvPolynomial.Equiv
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentEquality
+public import OAI.Computability.VPVNP.PermanentRings
+public import Mathlib.Algebra.MvPolynomial.Equiv
+
+@[expose] public section
 
 /-!
 # The cycle-cover graph for exact-one clauses

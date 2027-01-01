@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TreeWirePacket
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TreeWirePacket
+
+@[expose] public section
 
 /-! # The four-point condition for finite wire prices
 

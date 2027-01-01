@@ -1,22 +1,29 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0227
-import OAI.Computability.BorderVNP.PlaneProof.S0228
-import OAI.Computability.BorderVNP.PlaneProof.S0223
-import OAI.Computability.BorderVNP.PlaneProof.S0186
-import OAI.Computability.BorderVNP.PlaneProof.S0157
-import OAI.Computability.BorderVNP.PlaneProof.S0176
-import OAI.Computability.BorderVNP.PlaneProof.S0215
-import OAI.Computability.BorderVNP.PlaneProof.S0188
-import OAI.Computability.BorderVNP.PlaneProof.S0224
-import OAI.Computability.BorderVNP.PlaneProof.S0209
-import OAI.Computability.BorderVNP.PlaneProof.S0201
-import OAI.Computability.BorderVNP.PlaneProof.S0206
-import OAI.Computability.BorderVNP.PlaneProof.S0117
-import OAI.Computability.BorderVNP.PlaneProof.S0079
-import OAI.Computability.BorderVNP.PlaneProof.S0220
-import OAI.Computability.BorderVNP.PlaneProof.S0175
-import OAI.Computability.BorderVNP.PlaneProof.S0195
-import OAI.Computability.BorderVNP.PlaneProof.S0173
+public import OAI.Computability.BorderVNP.PlaneProof.S0227
+public import OAI.Computability.BorderVNP.PlaneProof.S0228
+public import OAI.Computability.BorderVNP.PlaneProof.S0223
+public import OAI.Computability.BorderVNP.PlaneProof.S0186
+public import OAI.Computability.BorderVNP.PlaneProof.S0157
+public import OAI.Computability.BorderVNP.PlaneProof.S0176
+public import OAI.Computability.BorderVNP.PlaneProof.S0215
+public import OAI.Computability.BorderVNP.PlaneProof.S0188
+public import OAI.Computability.BorderVNP.PlaneProof.S0224
+public import OAI.Computability.BorderVNP.PlaneProof.S0209
+public import OAI.Computability.BorderVNP.PlaneProof.S0201
+public import OAI.Computability.BorderVNP.PlaneProof.S0206
+public import OAI.Computability.BorderVNP.PlaneProof.S0117
+public import OAI.Computability.BorderVNP.PlaneProof.S0079
+public import OAI.Computability.BorderVNP.PlaneProof.S0220
+public import OAI.Computability.BorderVNP.PlaneProof.S0175
+public import OAI.Computability.BorderVNP.PlaneProof.S0195
+public import OAI.Computability.BorderVNP.PlaneProof.S0173
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

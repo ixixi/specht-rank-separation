@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionFactor
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickClear
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionFactor
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickClear
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Coefficients of the clearing polynomial
 

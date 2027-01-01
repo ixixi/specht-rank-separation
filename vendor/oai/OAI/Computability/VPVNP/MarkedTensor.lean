@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.WireSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireSpectrum
+
+@[expose] public section
 
 /-!
 # Local operations on marked tensor indices

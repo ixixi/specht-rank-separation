@@ -1,14 +1,21 @@
-import Mathlib.Data.Nat.Log
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Sum
-import OAI.LinearAlgebra.MatrixExponent.Packing.Reservations
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Present
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
-import OAI.LinearAlgebra.MatrixExponent.Packing.Delivery
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Sum
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Reservations
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Present
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Delivery
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

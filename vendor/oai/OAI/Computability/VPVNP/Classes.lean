@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.CircuitSize
-import OAI.Computability.VPVNP.EventualBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CircuitSize
+public import OAI.Computability.VPVNP.EventualBounds
+
+@[expose] public section
 
 /-! # Nonuniform arithmetic complexity classes
 

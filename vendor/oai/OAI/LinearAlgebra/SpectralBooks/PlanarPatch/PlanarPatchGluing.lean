@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangulation
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangleTable
-import Mathlib.Order.Interval.Finset.Nat
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangulation
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangleTable
+public import Mathlib.Order.Interval.Finset.Nat
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Contracting tables across the dual tree of a triangulated patch
 

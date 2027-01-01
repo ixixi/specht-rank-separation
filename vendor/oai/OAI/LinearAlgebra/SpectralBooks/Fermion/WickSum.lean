@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFinite
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPoles
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPairing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFinite
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPoles
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPairing
+
+@[expose] public section
 
 /-! # Summation of the cleared matching coefficients -/
 

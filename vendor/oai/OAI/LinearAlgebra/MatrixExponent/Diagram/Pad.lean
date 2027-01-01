@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Basic
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.Input
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
-import OAI.LinearAlgebra.MatrixExponent.Tagged.ColumnNetwork
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.Input
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.ColumnNetwork
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Removing scalar stations from a diagram -/

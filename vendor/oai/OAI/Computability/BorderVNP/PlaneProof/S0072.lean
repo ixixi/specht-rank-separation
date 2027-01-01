@@ -1,15 +1,22 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0065
-import OAI.Computability.BorderVNP.PlaneProof.S0045
-import OAI.Computability.BorderVNP.PlaneProof.S0000
-import OAI.Computability.BorderVNP.PlaneProof.S0036
-import OAI.Computability.VPVNP.SliceArithmeticCallClear
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
-import OAI.Computability.BorderVNP.PlaneProof.S0054
-import OAI.Computability.VPVNP.RAMTapeSuccessorFields
-import OAI.Computability.VPVNP.RAMTapeISAPorts
-import OAI.Computability.VPVNP.RAMTapeInputFields
-import OAI.Computability.VPVNP.EvaluatorRadixDivision
+public import OAI.Computability.BorderVNP.PlaneProof.S0065
+public import OAI.Computability.BorderVNP.PlaneProof.S0045
+public import OAI.Computability.BorderVNP.PlaneProof.S0000
+public import OAI.Computability.BorderVNP.PlaneProof.S0036
+public import OAI.Computability.VPVNP.SliceArithmeticCallClear
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.BorderVNP.PlaneProof.S0054
+public import OAI.Computability.VPVNP.RAMTapeSuccessorFields
+public import OAI.Computability.VPVNP.RAMTapeISAPorts
+public import OAI.Computability.VPVNP.RAMTapeInputFields
+public import OAI.Computability.VPVNP.EvaluatorRadixDivision
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

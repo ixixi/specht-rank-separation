@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Prices
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Split
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Split
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # A finite marked basis for tensor powers
 

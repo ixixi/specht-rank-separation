@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Rounding the binary selector width in a network shortening

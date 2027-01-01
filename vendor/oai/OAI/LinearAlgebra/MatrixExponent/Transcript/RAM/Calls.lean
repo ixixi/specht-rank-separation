@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Vector
-import Mathlib.Data.Fin.VecNotation
-import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
-import OAI.LinearAlgebra.MatrixExponent.Install.Products
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Vector
+public import Mathlib.Data.Fin.VecNotation
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
+public import OAI.LinearAlgebra.MatrixExponent.Install.Products
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

@@ -1,16 +1,23 @@
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Attachment.WriteNet
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Carry
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Attachment.WriteNet
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Carry
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Load, width and table budgets of the elected reset -/
 

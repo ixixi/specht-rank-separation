@@ -1,7 +1,14 @@
-import Mathlib.Algebra.Order.Archimedean.Basic
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Compactness.Compact
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.Archimedean.Basic
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Compactness.Compact
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selecting a single spectral price

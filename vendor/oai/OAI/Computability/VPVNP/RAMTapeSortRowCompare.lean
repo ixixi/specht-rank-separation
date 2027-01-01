@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeSortCompare
-import OAI.Computability.VPVNP.RAMTapeSortRowProgram
-import OAI.Computability.VPVNP.StructuredStackRuns
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortCompare
+public import OAI.Computability.VPVNP.RAMTapeSortRowProgram
+public import OAI.Computability.VPVNP.StructuredStackRuns
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Executing a comparator at a local or cross-site sorting row

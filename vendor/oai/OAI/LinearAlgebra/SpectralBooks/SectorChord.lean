@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.Normed.Module.Seminorm.Basic
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Comparing affine chords with parallel displacements

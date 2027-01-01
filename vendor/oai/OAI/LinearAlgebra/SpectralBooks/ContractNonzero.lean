@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.ContractionPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ContractionPrice
+
+@[expose] public section
 
 /-! # Detecting a nonzero tensor by contraction at the new party -/
 

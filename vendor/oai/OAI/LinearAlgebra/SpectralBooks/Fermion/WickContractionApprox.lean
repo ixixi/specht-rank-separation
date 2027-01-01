@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickApproximation
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContractionForward
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContractionReverse
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickApproximation
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContractionForward
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContractionReverse
+
+@[expose] public section
 
 /-! # Pole approximation for a single contraction
 

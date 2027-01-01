@@ -1,7 +1,10 @@
-import SpechtRankSeparation.Flattenings
-import SpechtRankSeparation.PowerCoordinates
-import SpechtRankSeparation.MatrixCoordinates
-import OAI.LinearAlgebra.MatrixExponent.FieldFormula
+module
+public import SpechtRankSeparation.Flattenings
+public import SpechtRankSeparation.PowerCoordinates
+public import SpechtRankSeparation.MatrixCoordinates
+public import OAI.LinearAlgebra.MatrixExponent.FieldFormula
+
+@[expose] public section
 
 /-! Nonemptiness of the spectral set in the main theorem and the
 consequences for all three ranks over the complex numbers. -/

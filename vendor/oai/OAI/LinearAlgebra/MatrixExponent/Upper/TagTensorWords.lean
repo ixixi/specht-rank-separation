@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.Separation
-import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Powers
-import OAI.LinearAlgebra.TensorSpectrum.TagWords
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Separation
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Tensor.Powers
+public import OAI.LinearAlgebra.TensorSpectrum.TagWords
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

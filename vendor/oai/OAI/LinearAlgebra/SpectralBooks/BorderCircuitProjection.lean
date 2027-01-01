@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.BorderCircuit
-import OAI.LinearAlgebra.SpectralBooks.FormalPadding
-import OAI.LinearAlgebra.SpectralBooks.HomogeneousCircuit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BorderCircuit
+public import OAI.LinearAlgebra.SpectralBooks.FormalPadding
+public import OAI.LinearAlgebra.SpectralBooks.HomogeneousCircuit
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Polynomial projections in the degree-component border model
 

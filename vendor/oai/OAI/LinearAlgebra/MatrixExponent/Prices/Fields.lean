@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Prices.Space
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
-import OAI.LinearAlgebra.MatrixExponent.Spectrum.Extension
-import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometrySector
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
+public import OAI.LinearAlgebra.MatrixExponent.Spectrum.Extension
+public import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometrySector
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Normalization after changing the marked sites

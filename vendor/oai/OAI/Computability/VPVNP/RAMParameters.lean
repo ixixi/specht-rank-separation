@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.CompressionParameters
-import OAI.Computability.VPVNP.RAMSiteBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CompressionParameters
+public import OAI.Computability.VPVNP.RAMSiteBounds
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Integer computations of the transcript parameters

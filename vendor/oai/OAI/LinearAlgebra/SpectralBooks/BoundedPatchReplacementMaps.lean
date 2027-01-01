@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordStraightening
-import OAI.LinearAlgebra.SpectralBooks.PortWiring
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchRootCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordStraightening
+public import OAI.LinearAlgebra.SpectralBooks.PortWiring
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchRootCost
+
+@[expose] public section
 
 /-! # Uniform straightening maps for a bounded patch
 

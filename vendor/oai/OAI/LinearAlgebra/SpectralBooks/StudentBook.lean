@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.BookSpineBall
-import OAI.LinearAlgebra.SpectralBooks.Dimension
-import OAI.LinearAlgebra.SpectralBooks.SpineRadial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookSpineBall
+public import OAI.LinearAlgebra.SpectralBooks.Dimension
+public import OAI.LinearAlgebra.SpectralBooks.SpineRadial
+
+@[expose] public section
 
 /-! # The finite Student test in a spectral book
 

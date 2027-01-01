@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Programs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Programs
+
+@[expose] public section
 
 namespace OAI
 

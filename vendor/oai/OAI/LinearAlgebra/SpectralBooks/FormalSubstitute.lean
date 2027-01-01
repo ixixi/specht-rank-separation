@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
-import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
-import Mathlib.Algebra.MvPolynomial.Monad
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
+public import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
+public import Mathlib.Algebra.MvPolynomial.Monad
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Formal polynomial semantics of program substitution -/
 

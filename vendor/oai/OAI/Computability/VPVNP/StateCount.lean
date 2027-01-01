@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.ShiftedFactorization
-import Lemmata.FockCircuits.PartitionAnalysis
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Data.Finset.Fin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ShiftedFactorization
+public import Lemmata.FockCircuits.PartitionAnalysis
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Data.Finset.Fin
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # State counts for the shifted crossing

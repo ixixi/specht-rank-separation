@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.SpectralLocalizationRational
-import Mathlib.Geometry.Convex.Cone.Pointed
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralLocalizationRational
+public import Mathlib.Geometry.Convex.Cone.Pointed
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # The rational cone used for strict spectral comparison

@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ArithmeticExponent
-import OAI.LinearAlgebra.SpectralBooks.FormalPadding
-import OAI.LinearAlgebra.SpectralBooks.FormalBlockStep
-import OAI.LinearAlgebra.MatrixMultiplication.Rectangular.Growth
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ArithmeticExponent
+public import OAI.LinearAlgebra.SpectralBooks.FormalPadding
+public import OAI.LinearAlgebra.SpectralBooks.FormalBlockStep
+public import OAI.LinearAlgebra.MatrixMultiplication.Rectangular.Growth
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Formal circuit cost of powering a square rank decomposition -/
 

@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.ArithmeticExponent
-import OAI.LinearAlgebra.SpectralBooks.Book
-import OAI.LinearAlgebra.SpectralBooks.BorderComparison
-import OAI.LinearAlgebra.SpectralBooks.SpectralPoint
-import OAI.LinearAlgebra.SpectralBooks.WireProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ArithmeticExponent
+public import OAI.LinearAlgebra.SpectralBooks.Book
+public import OAI.LinearAlgebra.SpectralBooks.BorderComparison
+public import OAI.LinearAlgebra.SpectralBooks.SpectralPoint
+public import OAI.LinearAlgebra.SpectralBooks.WireProduct
+
+@[expose] public section
 
 /-! # The finite rank theorem from a spectral book
 

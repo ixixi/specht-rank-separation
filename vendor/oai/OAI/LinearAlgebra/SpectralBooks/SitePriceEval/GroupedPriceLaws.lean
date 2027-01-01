@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.SlicePrice
-import Mathlib.LinearAlgebra.Matrix.ToLin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SlicePrice
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Price invariance under grouping and monotonicity of grouped operations
 

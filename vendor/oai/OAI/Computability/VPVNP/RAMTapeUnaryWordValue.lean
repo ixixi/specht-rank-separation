@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeWordSlice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordSlice
+
+@[expose] public section
 
 /-!
 # Binary word increment for the unary input routine

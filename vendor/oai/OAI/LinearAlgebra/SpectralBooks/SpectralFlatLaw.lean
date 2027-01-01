@@ -1,8 +1,12 @@
-import OAI.Geometry.HyperbolicGroups.CATZero
-import OAI.LinearAlgebra.SpectralBooks.DiagonalMonotonicity
-import OAI.LinearAlgebra.SpectralBooks.FlatLaw
-import OAI.LinearAlgebra.SpectralBooks.IntersectingSubmodularity
-import OAI.LinearAlgebra.SpectralBooks.TriangleSemiperimeter
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.CATZero
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalMonotonicity
+public import OAI.LinearAlgebra.SpectralBooks.FlatLaw
+public import OAI.LinearAlgebra.SpectralBooks.IntersectingSubmodularity
+public import OAI.LinearAlgebra.SpectralBooks.TriangleSemiperimeter
+
+@[expose] public section
 
 /-! # The flat diagonal law for spectral placement prices
 

@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Matching
-import OAI.LinearAlgebra.MatrixExponent.Packing.ResetLocation
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Matching
+public import OAI.LinearAlgebra.MatrixExponent.Packing.ResetLocation
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Reading contact loads from local patterns

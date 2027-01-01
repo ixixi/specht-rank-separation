@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Move
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Raw.Local
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Move
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Raw.Local
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Old vertices and exterior spans resident at a reset station -/
 

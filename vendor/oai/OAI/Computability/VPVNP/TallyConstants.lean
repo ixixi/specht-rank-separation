@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.TallyPrograms
-import OAI.Computability.VPVNP.TallyConstantRoutines
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TallyPrograms
+public import OAI.Computability.VPVNP.TallyConstantRoutines
+
+@[expose] public section
 
 /-! # Constant writes and clearing for packaged tally programs -/
 

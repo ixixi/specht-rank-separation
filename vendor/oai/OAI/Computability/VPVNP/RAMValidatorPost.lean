@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.RAMValidatorRecords
-import OAI.Computability.VPVNP.RAMValidatorSuccessor
-import OAI.Computability.VPVNP.RAMValidatorBoundary
-import OAI.Computability.VPVNP.RAMSortScanMessages
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMValidatorRecords
+public import OAI.Computability.VPVNP.RAMValidatorSuccessor
+public import OAI.Computability.VPVNP.RAMValidatorBoundary
+public import OAI.Computability.VPVNP.RAMSortScanMessages
+
+@[expose] public section
 
 /-!
 # Deterministic memory pass of the site validator

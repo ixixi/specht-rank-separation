@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.GridTensorDoubling
-import OAI.LinearAlgebra.SpectralBooks.SpectralGridLimit
-import OAI.LinearAlgebra.SpectralBooks.SpectralBookOutward
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridTensorDoubling
+public import OAI.LinearAlgebra.SpectralBooks.SpectralGridLimit
+public import OAI.LinearAlgebra.SpectralBooks.SpectralBookOutward
+
+@[expose] public section
 
 /-! # The two doubled cubes with their spectral prices
 

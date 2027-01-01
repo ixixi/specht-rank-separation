@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.MapType
-import OAI.LinearAlgebra.SpectralBooks.PlanarCertSize.PlanarCertificateSize
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarNamingCertificates
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarNumberedRotation
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.MapType
+public import OAI.LinearAlgebra.SpectralBooks.PlanarCertSize.PlanarCertificateSize
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarNamingCertificates
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarNumberedRotation
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The finite set of rooted, numbered spherical maps
 

@@ -1,5 +1,9 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Extracted the required lemmas from IndexedFillingValue. -/
-import OAI.Geometry.HyperbolicGroups.Basic
+public import OAI.Geometry.HyperbolicGroups.Basic
+
+@[expose] public section
 
 /- Extracted from OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15,
    OAI/Geometry/HyperbolicGroups/IndexedFillingValue.lean. See LICENSE. -/

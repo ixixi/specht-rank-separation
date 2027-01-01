@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
+
+@[expose] public section
 
 /-! # Local table expansions of simultaneous wire demands -/
 

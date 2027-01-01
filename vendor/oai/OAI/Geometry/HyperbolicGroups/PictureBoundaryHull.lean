@@ -1,9 +1,13 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMap
-import OAI.Geometry.HyperbolicGroups.TreeHull
-import OAI.Geometry.HyperbolicGroups.SubpairingDarts
-import OAI.Geometry.HyperbolicGroups.SubpairingTree
-import OAI.Geometry.HyperbolicGroups.PictureBoundaryParity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMap
+public import OAI.Geometry.HyperbolicGroups.TreeHull
+public import OAI.Geometry.HyperbolicGroups.SubpairingDarts
+public import OAI.Geometry.HyperbolicGroups.SubpairingTree
+public import OAI.Geometry.HyperbolicGroups.PictureBoundaryParity
+
+@[expose] public section
 
 namespace OAI
 

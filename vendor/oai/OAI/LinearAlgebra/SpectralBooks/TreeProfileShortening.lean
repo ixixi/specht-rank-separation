@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
-import OAI.LinearAlgebra.SpectralBooks.SpectralAxisExtension
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+public import OAI.LinearAlgebra.SpectralBooks.SpectralAxisExtension
+
+@[expose] public section
 
 /-! # Profile shortening in the tree case
 

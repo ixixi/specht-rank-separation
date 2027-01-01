@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import Mathlib.Data.Nat.Log
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Runs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import Mathlib.Data.Nat.Log
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Runs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Decoding the weight of a contracted station

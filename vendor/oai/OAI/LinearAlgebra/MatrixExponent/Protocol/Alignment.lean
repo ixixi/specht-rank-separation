@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Frame
-import OAI.LinearAlgebra.MatrixExponent.Install.SumOut
-import OAI.LinearAlgebra.MatrixExponent.Routing.Round
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Install.SumOut
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Round
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Named tensor requests

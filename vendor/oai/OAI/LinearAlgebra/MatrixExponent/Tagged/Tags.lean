@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Network
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Network
+
+@[expose] public section
 
 section
 /-! # Independent flags on a binary tree of records -/

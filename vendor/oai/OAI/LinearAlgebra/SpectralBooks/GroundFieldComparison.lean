@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.ClassComparison
-import OAI.LinearAlgebra.SpectralBooks.ComparisonPreorder
-import OAI.LinearAlgebra.SpectralBooks.ComparisonStates
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.ComparisonBound
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ClassComparison
+public import OAI.LinearAlgebra.SpectralBooks.ComparisonPreorder
+public import OAI.LinearAlgebra.SpectralBooks.ComparisonStates
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.ComparisonBound
+
+@[expose] public section
 
 /-!
 # Strict spectral comparison over every field

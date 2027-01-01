@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.MovingNode
-import OAI.LinearAlgebra.SpectralBooks.CubeTable.ManyRelocationPricing
-import OAI.LinearAlgebra.SpectralBooks.Levels
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.EndpointPrices
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Select
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MovingNode
+public import OAI.LinearAlgebra.SpectralBooks.CubeTable.ManyRelocationPricing
+public import OAI.LinearAlgebra.SpectralBooks.Levels
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.EndpointPrices
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Select
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # One actual tensor step of the many-index relocation tree
 

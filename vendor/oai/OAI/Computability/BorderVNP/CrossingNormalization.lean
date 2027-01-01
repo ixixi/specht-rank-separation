@@ -1,6 +1,10 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Updated imports for grouped proofs. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0047
-import OAI.Computability.BorderVNP.PlaneProof.S0037
+public import OAI.Computability.BorderVNP.PlaneProof.S0047
+public import OAI.Computability.BorderVNP.PlaneProof.S0037
+
+@[expose] public section
 
 /-!
 # Normalizing the existence of a shortening

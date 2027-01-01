@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.GroupedProduct
-import OAI.LinearAlgebra.SpectralBooks.StretchProducts
-import OAI.LinearAlgebra.SpectralBooks.StretchPriceUpper
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroupedProduct
+public import OAI.LinearAlgebra.SpectralBooks.StretchProducts
+public import OAI.LinearAlgebra.SpectralBooks.StretchPriceUpper
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The sum of prices at the two collapsed placements
 

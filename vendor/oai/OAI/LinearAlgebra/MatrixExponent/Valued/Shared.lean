@@ -1,15 +1,22 @@
-import OAI.LinearAlgebra.MatrixExponent.Valued.Uniform
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
-import Mathlib.Analysis.Real.Cardinality
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.Algebra.MvPolynomial.Basic
-import OAI.LinearAlgebra.MatrixExponent.Valued.Continuity
-import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.Tripod
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Dual
-import Mathlib.RingTheory.Algebraic.Cardinality
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Uniform
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+public import Mathlib.Analysis.Real.Cardinality
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Continuity
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.Tripod
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Dual
+public import Mathlib.RingTheory.Algebraic.Cardinality
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Existence of a valued lift

@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Probability.Perceptron.Sphere.SphereBridge
-import OAI.Probability.Perceptron.Sphere.SphereHeat
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Probability.Perceptron.Sphere.SphereBridge
+public import OAI.Probability.Perceptron.Sphere.SphereHeat
+
+@[expose] public section
 
 namespace OAI
 

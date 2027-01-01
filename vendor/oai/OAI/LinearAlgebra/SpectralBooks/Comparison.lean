@@ -1,5 +1,9 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Import just the geometry lemmas used here. -/
-import OAI.Geometry.HyperbolicGroups.SpectralSegments
+public import OAI.Geometry.HyperbolicGroups.SpectralSegments
+
+@[expose] public section
 
 /-! # The squared midpoint comparison from tangent sectors
 

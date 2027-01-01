@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Ledger
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Inserting a finite family of isolated scalar tables -/
 

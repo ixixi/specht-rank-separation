@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.QueryPrefix
-import OAI.Computability.VPVNP.Pinning
-import OAI.Computability.VPVNP.PolynomialBounds
-import OAI.Computability.VPVNP.ProjectionComposition
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.QueryPrefix
+public import OAI.Computability.VPVNP.Pinning
+public import OAI.Computability.VPVNP.PolynomialBounds
+public import OAI.Computability.VPVNP.ProjectionComposition
+
+@[expose] public section
 
 /-!
 # Weighted Boolean predicates as projections of the universal family

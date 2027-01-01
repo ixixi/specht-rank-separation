@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.HamiltonianGadget
-import Mathlib.GroupTheory.Perm.Cycle.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.HamiltonianGadget
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
+
+@[expose] public section
 
 /-!
 # Directed traversal determined by an exact-one assignment

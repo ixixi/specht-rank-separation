@@ -1,5 +1,9 @@
-import OAI.Computability.BinPacking.CookLevin.ConfigIndex
-import OAI.Computability.VPVNP.VerifierMachineSimulation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.BinPacking.CookLevin.ConfigIndex
+public import OAI.Computability.VPVNP.VerifierMachineSimulation
+
+@[expose] public section
 
 /-!
 # Loading the coefficient machine's Boolean registers

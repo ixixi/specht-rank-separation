@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeTotals
-import OAI.LinearAlgebra.SpectralBooks.PlanarSlotIntervals
-import Mathlib.Order.Interval.Finset.Nat
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeTotals
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSlotIntervals
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 /-! # Preorder names from the local tree equations
 

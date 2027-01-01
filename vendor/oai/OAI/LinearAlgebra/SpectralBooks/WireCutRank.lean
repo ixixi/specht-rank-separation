@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
-import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
+public import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Matrix rank of a wire across a cut -/
 

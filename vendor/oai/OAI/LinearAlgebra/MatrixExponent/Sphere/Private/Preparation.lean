@@ -1,11 +1,18 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
-import Mathlib.Algebra.Polynomial.Reverse
-import Mathlib.Data.List.Sort
-import Mathlib.Data.Prod.Lex
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
+public import Mathlib.Algebra.Polynomial.Reverse
+public import Mathlib.Data.List.Sort
+public import Mathlib.Data.Prod.Lex
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

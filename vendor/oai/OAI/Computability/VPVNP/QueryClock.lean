@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.UniversalMachine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.UniversalMachine
+
+@[expose] public section
 
 /-!
 # Clock and length bounds for compiled payload queries

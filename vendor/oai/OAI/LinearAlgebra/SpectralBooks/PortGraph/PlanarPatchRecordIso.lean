@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordChecks
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordChecks
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+
+@[expose] public section
 
 /-! # Equality of canonically sorted patch records -/
 

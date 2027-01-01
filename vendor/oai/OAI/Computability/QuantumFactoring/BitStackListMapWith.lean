@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.BitStackTabulate
-import OAI.Computability.QuantumFactoring.NativeAIGAddWrapper
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.BitStackTabulate
+public import OAI.Computability.QuantumFactoring.NativeAIGAddWrapper
+
+@[expose] public section
 
 namespace OAI
 

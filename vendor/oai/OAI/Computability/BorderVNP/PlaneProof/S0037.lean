@@ -1,17 +1,24 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0025
-import Mathlib.Tactic.FinCases
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
-import OAI.Computability.BorderVNP.PlaneProof.S0026
-import OAI.Computability.BorderVNP.PlaneProof.S0013
-import OAI.Computability.VPVNP.RAMSerialization
-import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.Data.Finset.Card
-import OAI.Computability.BorderVNP.PlaneProof.S0015
-import OAI.Computability.VPVNP.LiveHeaderBits
-import Mathlib.Algebra.BigOperators.Fin
-import OAI.Computability.BorderVNP.PlaneProof.S0027
-import OAI.Computability.BorderVNP.PlaneProof.S0016
+public import OAI.Computability.BorderVNP.PlaneProof.S0025
+public import Mathlib.Tactic.FinCases
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.BorderVNP.PlaneProof.S0026
+public import OAI.Computability.BorderVNP.PlaneProof.S0013
+public import OAI.Computability.VPVNP.RAMSerialization
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.Data.Finset.Card
+public import OAI.Computability.BorderVNP.PlaneProof.S0015
+public import OAI.Computability.VPVNP.LiveHeaderBits
+public import Mathlib.Algebra.BigOperators.Fin
+public import OAI.Computability.BorderVNP.PlaneProof.S0027
+public import OAI.Computability.BorderVNP.PlaneProof.S0016
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

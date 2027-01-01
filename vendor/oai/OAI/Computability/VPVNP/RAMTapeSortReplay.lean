@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeSortReplayLayer
-import OAI.Computability.VPVNP.RAMTapeSortReplayFields
-import OAI.Computability.VPVNP.RAMSortScanMessages
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortReplayLayer
+public import OAI.Computability.VPVNP.RAMTapeSortReplayFields
+public import OAI.Computability.VPVNP.RAMSortScanMessages
+
+@[expose] public section
 
 /-! # Acceptance and output of the chronological physical sorting replay
 

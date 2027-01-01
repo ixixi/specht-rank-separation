@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PowerClosure
-import OAI.LinearAlgebra.SpectralBooks.RankGrowth
-import OAI.LinearAlgebra.SpectralBooks.RankProfiles
-import OAI.LinearAlgebra.SpectralBooks.RankSpan
-import OAI.LinearAlgebra.SpectralBooks.SpanDescent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PowerClosure
+public import OAI.LinearAlgebra.SpectralBooks.RankGrowth
+public import OAI.LinearAlgebra.SpectralBooks.RankProfiles
+public import OAI.LinearAlgebra.SpectralBooks.RankSpan
+public import OAI.LinearAlgebra.SpectralBooks.SpanDescent
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Asymptotic rank is bounded by geometric border rank over every field
 

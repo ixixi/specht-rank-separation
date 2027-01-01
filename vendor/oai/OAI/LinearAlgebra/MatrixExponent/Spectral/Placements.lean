@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rank
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.RingTheory.Jacobson.Ring
-import OAI.LinearAlgebra.MatrixExponent.Spectrum.Extension
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rank
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.RingTheory.Jacobson.Ring
+public import OAI.LinearAlgebra.MatrixExponent.Spectrum.Extension
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Extending the coefficient field

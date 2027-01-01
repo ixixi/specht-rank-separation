@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ProfileAmplification
-import OAI.LinearAlgebra.SpectralBooks.ProfileBroadcast
-import OAI.LinearAlgebra.SpectralBooks.ProfileNetworkGrouping
-import OAI.LinearAlgebra.SpectralBooks.ProfileWireCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ProfileAmplification
+public import OAI.LinearAlgebra.SpectralBooks.ProfileBroadcast
+public import OAI.LinearAlgebra.SpectralBooks.ProfileNetworkGrouping
+public import OAI.LinearAlgebra.SpectralBooks.ProfileWireCost
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Shortening with profiles from an exact sum of crossing networks
 

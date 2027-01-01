@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PermSwitch
-import OAI.Geometry.HyperbolicGroups.SetoidGlue
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PermSwitch
+public import OAI.Geometry.HyperbolicGroups.SetoidGlue
+
+@[expose] public section
 
 namespace OAI
 

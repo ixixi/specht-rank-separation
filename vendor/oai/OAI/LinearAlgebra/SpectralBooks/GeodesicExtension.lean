@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.MidpointTower.GeodesicExtensionUnion
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionUltrapower
-import OAI.LinearAlgebra.SpectralBooks.FiniteIntervalExtension
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MidpointTower.GeodesicExtensionUnion
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionUltrapower
+public import OAI.LinearAlgebra.SpectralBooks.FiniteIntervalExtension
+
+@[expose] public section
 
 /-! # Complete geodesic extensions of finite spectral configurations
 

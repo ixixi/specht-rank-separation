@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementOrder
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementOrder
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
+
+@[expose] public section
 
 /-! # Direct and trivalent terms in a patch record's tree list
 

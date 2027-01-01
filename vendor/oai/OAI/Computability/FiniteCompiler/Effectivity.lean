@@ -1,4 +1,8 @@
-import OAI.Computability.FiniteCompiler.Normalization
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.FiniteCompiler.Normalization
+
+@[expose] public section
 
 namespace OAI
 

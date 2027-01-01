@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
-import OAI.LinearAlgebra.MatrixExponent.Spectrum.Comparison
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryTerms
-import OAI.LinearAlgebra.MatrixExponent.Prices.Tensor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+public import OAI.LinearAlgebra.MatrixExponent.Spectrum.Comparison
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryTerms
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Tensor
+
+@[expose] public section
 
 /-!
 # Compactness of ordinary prices of bounded scale

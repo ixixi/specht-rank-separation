@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
-import OAI.LinearAlgebra.SpectralBooks.Tensor
-import Mathlib.Algebra.MvPolynomial.PDeriv
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
+public import OAI.LinearAlgebra.SpectralBooks.Tensor
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # From formal scalar circuits to tensor rank
 

@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.SpineNet
-import OAI.LinearAlgebra.SpectralBooks.SpineConditioning
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Probability.Distributions.Gaussian.Multivariate
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpineNet
+public import OAI.LinearAlgebra.SpectralBooks.SpineConditioning
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # The Gaussian cost of adjoining tips to the spine ball

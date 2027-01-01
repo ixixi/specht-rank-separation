@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelOneShot
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelPower
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelOneShot
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelPower
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Removing the bounded overhead in the copying degeneration
 

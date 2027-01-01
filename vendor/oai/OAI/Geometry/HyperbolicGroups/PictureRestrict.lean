@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.ColoredApex
-import OAI.Geometry.HyperbolicGroups.SetoidRestrict
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.ColoredApex
+public import OAI.Geometry.HyperbolicGroups.SetoidRestrict
+
+@[expose] public section
 
 namespace OAI
 

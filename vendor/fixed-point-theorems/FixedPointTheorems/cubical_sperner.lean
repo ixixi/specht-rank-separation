@@ -1,6 +1,10 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Adapted to Lean 4.35.0 and the corresponding mathlib API. -/
-import Mathlib
-import FixedPointTheorems.cubical_sperner_prep
+public import Mathlib
+public import FixedPointTheorems.cubical_sperner_prep
+
+@[expose] public section
 
 /-!
 # The cubical Sperner lemma

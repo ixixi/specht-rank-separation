@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Crossing
-import OAI.LinearAlgebra.SpectralBooks.PermutationStretch
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Crossing
+public import OAI.LinearAlgebra.SpectralBooks.PermutationStretch
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Restriction at the common site and the two private site families

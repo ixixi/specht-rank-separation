@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Averages
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Compactness
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Error
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Averages
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Compactness
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Error
+
+@[expose] public section
 
 /-!
 # A compact convex fixed-point theorem for normalized multiplication

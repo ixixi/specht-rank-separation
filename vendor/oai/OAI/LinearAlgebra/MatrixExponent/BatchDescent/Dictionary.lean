@@ -1,19 +1,26 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Pad
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Restore
-import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
-import OAI.LinearAlgebra.MatrixExponent.Batcher
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Bins
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Hard
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Single
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
-import Mathlib.Algebra.BigOperators.Fin
-import OAI.LinearAlgebra.MatrixExponent.Packing.Beat
-import OAI.LinearAlgebra.MatrixExponent.Packing.Budget
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Occupancy
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Pad
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
+public import OAI.LinearAlgebra.MatrixExponent.Batcher
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Bins
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Hard
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Single
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
+public import Mathlib.Algebra.BigOperators.Fin
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Beat
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Budget
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Compact initial stacks

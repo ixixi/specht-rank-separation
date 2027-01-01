@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMSortCost
-import OAI.Computability.VPVNP.RAMSortIncident
-import OAI.Computability.VPVNP.RAMSortBlockSlices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortCost
+public import OAI.Computability.VPVNP.RAMSortIncident
+public import OAI.Computability.VPVNP.RAMSortBlockSlices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Costed sorting replay on the validator's physical messages

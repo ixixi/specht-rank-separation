@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.MarkedRelocation
-import OAI.Computability.VPVNP.SpectralGeometry
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MarkedRelocation
+public import OAI.Computability.VPVNP.SpectralGeometry
+
+@[expose] public section
 
 /-!
 # Transporting two marked tensor indices

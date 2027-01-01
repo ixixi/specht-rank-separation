@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0153
-import OAI.Computability.BorderVNP.PlaneProof.S0116
-import OAI.Computability.BorderVNP.PlaneProof.S0154
-import OAI.Computability.BorderVNP.PlaneProof.S0128
-import OAI.Computability.BorderVNP.PlaneProof.S0133
-import OAI.Computability.BorderVNP.PlaneProof.S0125
-import OAI.Computability.BorderVNP.PlaneProof.S0147
-import OAI.Computability.BorderVNP.PlaneProof.S0152
-import OAI.Computability.BorderVNP.PlaneProof.S0050
-import OAI.Computability.BorderVNP.PlaneProof.S0111
-import OAI.Computability.BorderVNP.PlaneProof.S0134
-import OAI.Computability.BorderVNP.PlaneProof.S0145
-import OAI.Computability.BorderVNP.PlaneProof.S0155
-import OAI.Computability.QuantumFactoring.BitStackConstants
+public import OAI.Computability.BorderVNP.PlaneProof.S0153
+public import OAI.Computability.BorderVNP.PlaneProof.S0116
+public import OAI.Computability.BorderVNP.PlaneProof.S0154
+public import OAI.Computability.BorderVNP.PlaneProof.S0128
+public import OAI.Computability.BorderVNP.PlaneProof.S0133
+public import OAI.Computability.BorderVNP.PlaneProof.S0125
+public import OAI.Computability.BorderVNP.PlaneProof.S0147
+public import OAI.Computability.BorderVNP.PlaneProof.S0152
+public import OAI.Computability.BorderVNP.PlaneProof.S0050
+public import OAI.Computability.BorderVNP.PlaneProof.S0111
+public import OAI.Computability.BorderVNP.PlaneProof.S0134
+public import OAI.Computability.BorderVNP.PlaneProof.S0145
+public import OAI.Computability.BorderVNP.PlaneProof.S0155
+public import OAI.Computability.QuantumFactoring.BitStackConstants
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

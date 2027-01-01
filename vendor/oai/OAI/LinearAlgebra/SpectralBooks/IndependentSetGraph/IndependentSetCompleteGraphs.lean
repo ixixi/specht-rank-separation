@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetChoices
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetTours
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetSubcubicProjection
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetChoices
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetTours
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetSubcubicProjection
+
+@[expose] public section
 
 /-! # Bipartite subcubic projections for finite tables and Hamiltonian cycle -/
 

@@ -1,24 +1,31 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.Algebra.Algebra.ZMod
-import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import OAI.Computability.BorderVNP.PlaneProof.S0007
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Data.Finsupp.Weight
-import OAI.Computability.BorderVNP.PlaneProof.S0005
-import Mathlib.RingTheory.Ideal.Height
-import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
-import Mathlib.RingTheory.Ideal.Quotient.Basic
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.RingTheory.Algebraic.Basic
-import OAI.Computability.VPVNP.GrammarLabels
-import Mathlib.Algebra.Polynomial.Taylor
-import Mathlib.LinearAlgebra.Lagrange
-import OAI.Computability.BorderVNP.PlaneProof.S0008
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.Algebra.Algebra.ZMod
+public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import OAI.Computability.BorderVNP.PlaneProof.S0007
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Data.Finsupp.Weight
+public import OAI.Computability.BorderVNP.PlaneProof.S0005
+public import Mathlib.RingTheory.Ideal.Height
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
+public import Mathlib.RingTheory.Ideal.Quotient.Basic
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.RingTheory.Algebraic.Basic
+public import OAI.Computability.VPVNP.GrammarLabels
+public import Mathlib.Algebra.Polynomial.Taylor
+public import Mathlib.LinearAlgebra.Lagrange
+public import OAI.Computability.BorderVNP.PlaneProof.S0008
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

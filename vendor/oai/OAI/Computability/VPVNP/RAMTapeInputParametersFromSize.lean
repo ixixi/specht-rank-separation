@@ -1,9 +1,16 @@
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.RAMTapeInputParametersLog
-import OAI.Computability.VPVNP.RAMTapeInputParametersPower
-import OAI.Computability.VPVNP.RAMTapeInputParametersBucket
-import OAI.Computability.VPVNP.RAMTapeUnaryWord
-import OAI.Computability.VPVNP.RAMParameters
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.RAMTapeInputParametersLog
+public import OAI.Computability.VPVNP.RAMTapeInputParametersPower
+public import OAI.Computability.VPVNP.RAMTapeInputParametersBucket
+public import OAI.Computability.VPVNP.RAMTapeUnaryWord
+public import OAI.Computability.VPVNP.RAMParameters
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Computing the live bucket from the unary input length

@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Batcher
-import OAI.LinearAlgebra.MatrixExponent.BitonicMerge
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
-import OAI.LinearAlgebra.MatrixExponent.Control.Address
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
-import OAI.LinearAlgebra.MatrixExponent.Network.Dense
-import OAI.LinearAlgebra.MatrixExponent.Install.Weight
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Batcher
+public import OAI.LinearAlgebra.MatrixExponent.BitonicMerge
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+public import OAI.LinearAlgebra.MatrixExponent.Control.Address
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
+public import OAI.LinearAlgebra.MatrixExponent.Network.Dense
+public import OAI.LinearAlgebra.MatrixExponent.Install.Weight
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

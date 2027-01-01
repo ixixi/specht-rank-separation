@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
-import OAI.LinearAlgebra.SpectralBooks.SubsetNormalizedPoint
-import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+public import OAI.LinearAlgebra.SpectralBooks.SubsetNormalizedPoint
+public import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
+
+@[expose] public section
 
 /-! # Normalization of prices along finite placements
 

@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Processor.LocalReceive
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
-import OAI.LinearAlgebra.MatrixExponent.Processor.LocalBank
-import OAI.LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Processor.LocalReceive
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
+public import OAI.LinearAlgebra.MatrixExponent.Processor.LocalBank
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A compact index for the old processor inputs

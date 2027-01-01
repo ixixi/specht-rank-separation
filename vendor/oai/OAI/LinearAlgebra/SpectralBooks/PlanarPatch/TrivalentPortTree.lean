@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortTreeCover
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortTreeCover
+
+@[expose] public section
 
 /-! # Internal port graph of a pruned trivalent tensor tree
 

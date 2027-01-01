@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.NormalTail
-import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.NormalTail
+public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # A Gaussian first moment on a half-line
 

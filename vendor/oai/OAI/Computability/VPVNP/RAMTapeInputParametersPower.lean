@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeWordMul
-import OAI.Computability.VPVNP.RAMTapeStackLift
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWordMul
+public import OAI.Computability.VPVNP.RAMTapeStackLift
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Binary powers for the live bucket exponent

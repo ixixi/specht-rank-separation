@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementReverse
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementLeftRoundTrip
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementReverse
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementLeftRoundTrip
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
+
+@[expose] public section
 
 /-! # The old-map composite for the uniform replacement catalogue -/
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.StudentQuotient
-import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.StudentQuotient
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+
+@[expose] public section
 
 /-! # Convergence of Student upper tails to the Gaussian upper tail
 

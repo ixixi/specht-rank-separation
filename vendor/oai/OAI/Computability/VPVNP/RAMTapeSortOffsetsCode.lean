@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import Mathlib.Tactic.DeriveFintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import Mathlib.Tactic.DeriveFintype
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed stack controls for a physical sorting row counter

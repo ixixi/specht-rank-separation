@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.Algebra.Group.Pointwise.Finset.Basic
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Algebra.Group.Pointwise.Finset.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Consequences of convexity of placed diagonal prices
 

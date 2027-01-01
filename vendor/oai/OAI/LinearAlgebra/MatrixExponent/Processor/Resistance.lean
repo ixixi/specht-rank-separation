@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Processor.Handle
-import OAI.LinearAlgebra.MatrixExponent.Processor.WindowSize
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.Broadcast
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Handle
+public import OAI.LinearAlgebra.MatrixExponent.Processor.WindowSize
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.Broadcast
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Diagonal resistance over a finite field

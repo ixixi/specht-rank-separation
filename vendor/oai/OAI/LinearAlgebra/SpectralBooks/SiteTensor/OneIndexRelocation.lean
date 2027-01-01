@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Limit
-import OAI.LinearAlgebra.SpectralBooks.Levels
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.FiniteBound
-import OAI.LinearAlgebra.SpectralBooks.MarkedRelocation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Limit
+public import OAI.LinearAlgebra.SpectralBooks.Levels
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.FiniteBound
+public import OAI.LinearAlgebra.SpectralBooks.MarkedRelocation
+
+@[expose] public section
 
 /-! # Relocating one tensor index along a spectral interval
 

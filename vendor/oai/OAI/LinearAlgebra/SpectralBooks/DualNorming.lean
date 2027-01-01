@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Calculus.FDeriv.Norm
-import Mathlib.Analysis.Calculus.Rademacher
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Calculus.FDeriv.Norm
+public import Mathlib.Analysis.Calculus.Rademacher
+
+@[expose] public section
 
 /-! # Norming by derivatives of the norm
 

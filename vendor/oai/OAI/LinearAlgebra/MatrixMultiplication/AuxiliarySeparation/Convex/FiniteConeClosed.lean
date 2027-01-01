@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.ConeSupport
-import Mathlib.Geometry.Convex.Cone.Pointed
-import Mathlib.Topology.Algebra.Module.FiniteDimension
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.ConeSupport
+public import Mathlib.Geometry.Convex.Cone.Pointed
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace OAI
 

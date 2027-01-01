@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.BookRank
-import OAI.LinearAlgebra.SpectralBooks.WireEvaluation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookRank
+public import OAI.LinearAlgebra.SpectralBooks.WireEvaluation
+
+@[expose] public section
 
 /-! # Recovering placed wires from binary distances
 

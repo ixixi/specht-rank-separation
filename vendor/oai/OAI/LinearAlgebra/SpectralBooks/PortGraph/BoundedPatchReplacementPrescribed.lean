@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementOpen
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementOrder
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementOpen
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementOrder
+
+@[expose] public section
 
 /-! # Patch replacement with a prescribed cyclic order on the named stubs -/
 

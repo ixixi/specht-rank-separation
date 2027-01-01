@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
-import Mathlib.RingTheory.Localization.FractionRing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
+public import Mathlib.RingTheory.Localization.FractionRing
+
+@[expose] public section
 
 /-! # Straight-line programs with division
 

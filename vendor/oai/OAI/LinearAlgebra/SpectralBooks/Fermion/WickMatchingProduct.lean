@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPoles
-import Mathlib.Algebra.Polynomial.Laurent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickPoles
+public import Mathlib.Algebra.Polynomial.Laurent
+
+@[expose] public section
 
 /-!
 # Products of scalar contractions in a partial Wick matching

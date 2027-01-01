@@ -1,9 +1,16 @@
-import Mathlib.Computability.Encoding
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Tactic.FinCases
-import OAI.Computability.BinPacking.PCP.AlphabetRetraction
-import OAI.Computability.BinPacking.PCP.FiniteGraph
-import OAI.Computability.BinPacking.Reductions.BinaryCoordinates
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Computability.Encoding
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Tactic.FinCases
+public import OAI.Computability.BinPacking.PCP.AlphabetRetraction
+public import OAI.Computability.BinPacking.PCP.FiniteGraph
+public import OAI.Computability.BinPacking.Reductions.BinaryCoordinates
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

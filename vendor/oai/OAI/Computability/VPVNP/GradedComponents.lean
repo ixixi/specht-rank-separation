@@ -1,5 +1,9 @@
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import Mathlib.Algebra.BigOperators.NatAntidiagonal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.Algebra.BigOperators.NatAntidiagonal
+
+@[expose] public section
 
 /-! # Homogeneous components of the circuit grammar
 

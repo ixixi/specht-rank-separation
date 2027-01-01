@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMBoundary
-import OAI.Computability.VPVNP.RAMRecordIndex
-import OAI.Computability.VPVNP.RAMSortedRecords
-import OAI.Computability.VPVNP.RAMSortFieldEquiv
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMBoundary
+public import OAI.Computability.VPVNP.RAMRecordIndex
+public import OAI.Computability.VPVNP.RAMSortedRecords
+public import OAI.Computability.VPVNP.RAMSortFieldEquiv
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The memory checks in a single site's transcript

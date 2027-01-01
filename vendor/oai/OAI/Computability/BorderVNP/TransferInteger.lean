@@ -1,6 +1,10 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Updated imports for grouped proofs. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0022
-import OAI.Computability.BorderVNP.PlaneProof.S0034
+public import OAI.Computability.BorderVNP.PlaneProof.S0022
+public import OAI.Computability.BorderVNP.PlaneProof.S0034
+
+@[expose] public section
 
 /-!
 # Characteristic-independent projection orders for the signed witness

@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.LivePublicExpr
-import OAI.Computability.VPVNP.RAMTapeISAComparison
-import OAI.Computability.VPVNP.RAMTapeWordISAStage
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.LivePublicExpr
+public import OAI.Computability.VPVNP.RAMTapeISAComparison
+public import OAI.Computability.VPVNP.RAMTapeWordISAStage
+
+@[expose] public section
 
 /-! # Physical word operations for the length-only public expressions
 

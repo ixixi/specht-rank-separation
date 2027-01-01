@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Fragments
-import OAI.LinearAlgebra.MatrixExponent.Assembly.RetagStore
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Fragments
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.RetagStore
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Logical fragments at a slot and their packed coordinates -/
 

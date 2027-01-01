@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSortOffsetsCode
-import OAI.Computability.VPVNP.StructuredStackLoop
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortOffsetsCode
+public import OAI.Computability.VPVNP.StructuredStackLoop
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Visiting the physical rows of a sorting layer

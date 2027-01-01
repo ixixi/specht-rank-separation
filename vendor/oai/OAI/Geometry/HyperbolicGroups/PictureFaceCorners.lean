@@ -1,7 +1,11 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMap
-import OAI.Geometry.HyperbolicGroups.PictureCotreeColor
-import OAI.Geometry.HyperbolicGroups.PictureOutsideColor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMap
+public import OAI.Geometry.HyperbolicGroups.PictureCotreeColor
+public import OAI.Geometry.HyperbolicGroups.PictureOutsideColor
+
+@[expose] public section
 
 namespace OAI
 

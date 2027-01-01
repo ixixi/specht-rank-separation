@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.SlotGraph
-import Mathlib.Data.ZMod.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SlotGraph
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
 
 /-!
 # Positions, bundles and placements for the shrinking step

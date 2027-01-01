@@ -1,9 +1,16 @@
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.List.OfFn
-import Mathlib.Tactic.FieldSimp
-import OAI.Computability.BinPacking.Expanders.ExpanderTableEnumeration
-import OAI.Computability.BinPacking.PCP.PoweringMomentBound
-import OAI.Computability.BinPacking.PCP.RawInitialPredicate
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.List.OfFn
+public import Mathlib.Tactic.FieldSimp
+public import OAI.Computability.BinPacking.Expanders.ExpanderTableEnumeration
+public import OAI.Computability.BinPacking.PCP.PoweringMomentBound
+public import OAI.Computability.BinPacking.PCP.RawInitialPredicate
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

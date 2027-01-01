@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.LinearAlgebra.MatrixExponent.Prices.Space
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
-import OAI.LinearAlgebra.MatrixExponent.Sphere.TableMotion
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Width
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Coupled
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.TableMotion
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Width
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Coupled
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

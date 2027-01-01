@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.PascalBinet
-import OAI.LinearAlgebra.SpectralBooks.Fermion.PascalTriangular
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.PascalBinet
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.PascalTriangular
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Integral unimodularity of the fermion pairing
 

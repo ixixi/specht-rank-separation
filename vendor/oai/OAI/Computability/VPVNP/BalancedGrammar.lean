@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.ParseGrammar
-import OAI.Computability.VPVNP.GradedComponents
-import Mathlib.RingTheory.Ideal.Operations
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseGrammar
+public import OAI.Computability.VPVNP.GradedComponents
+public import Mathlib.RingTheory.Ideal.Operations
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Balanced degree factors of a graded circuit grammar
 

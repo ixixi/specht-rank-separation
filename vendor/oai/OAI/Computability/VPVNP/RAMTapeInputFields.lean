@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeInputPorts
-import OAI.Computability.VPVNP.StructuredStackLoop
-import OAI.Computability.VPVNP.StructuredStackRuns
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInputPorts
+public import OAI.Computability.VPVNP.StructuredStackLoop
+public import OAI.Computability.VPVNP.StructuredStackRuns
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Reading fixed-width fields with a finite stack control

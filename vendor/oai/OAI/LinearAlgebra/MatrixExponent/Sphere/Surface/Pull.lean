@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
-import Mathlib.Data.Fin.Tuple.Basic
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+public import Mathlib.Data.Fin.Tuple.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Sewn pairs of sphere forms

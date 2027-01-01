@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
-import Mathlib.LinearAlgebra.Dimension.Finrank
-import Mathlib.RingTheory.Finiteness.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.RingTheory.Finiteness.Defs
+
+@[expose] public section
 
 /-!
 # The two compression scales

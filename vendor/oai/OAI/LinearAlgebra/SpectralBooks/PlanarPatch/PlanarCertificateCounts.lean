@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeTotals
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeTotals
+
+@[expose] public section
 
 /-! # Bounds for the subtree counts in a planar map certificate
 

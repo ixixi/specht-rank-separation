@@ -1,7 +1,14 @@
-import Mathlib.FieldTheory.Finiteness
-import OAI.LinearAlgebra.MatrixExponent.Routing.Fixed
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryControl
-import Mathlib.Logic.Equiv.Fintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.FieldTheory.Finiteness
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Fixed
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryControl
+public import Mathlib.Logic.Equiv.Fintype
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

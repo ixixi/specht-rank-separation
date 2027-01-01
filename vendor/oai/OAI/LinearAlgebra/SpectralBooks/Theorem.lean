@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.ArbitrarySpectralExtension
-import OAI.LinearAlgebra.SpectralBooks.Curvature
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionExtract
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickIdentity
-import OAI.LinearAlgebra.SpectralBooks.SectorEquality
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ArbitrarySpectralExtension
+public import OAI.LinearAlgebra.SpectralBooks.Curvature
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionExtract
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickIdentity
+public import OAI.LinearAlgebra.SpectralBooks.SectorEquality
+
+@[expose] public section
 
 /-! # Shifted crossings, norm rigidity and spectral CAT(0) extensions -/
 

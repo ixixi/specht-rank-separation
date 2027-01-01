@@ -1,7 +1,14 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import OAI.LinearAlgebra.MatrixExponent.Packing.BadBases
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import OAI.LinearAlgebra.MatrixExponent.Packing.BadBases
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Matching whole items in a linear stream of bins -/
 

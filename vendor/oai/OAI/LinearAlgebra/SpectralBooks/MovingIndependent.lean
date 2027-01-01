@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.OneIndexRelocation
-import OAI.LinearAlgebra.SpectralBooks.IndependentRelocation
-import OAI.LinearAlgebra.SpectralBooks.MovingNode
-import OAI.LinearAlgebra.SpectralBooks.CubeTable.CubeCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.OneIndexRelocation
+public import OAI.LinearAlgebra.SpectralBooks.IndependentRelocation
+public import OAI.LinearAlgebra.SpectralBooks.MovingNode
+public import OAI.LinearAlgebra.SpectralBooks.CubeTable.CubeCost
+
+@[expose] public section
 
 /-! # The product endpoint bound for actual exterior splitting nodes
 

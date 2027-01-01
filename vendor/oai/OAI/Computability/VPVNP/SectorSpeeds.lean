@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.WireGeodesic
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Module
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireGeodesic
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Module
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Directional speeds on an affine sector

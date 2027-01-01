@@ -1,7 +1,14 @@
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Topology.MetricSpace.IsometricSMul
-import Mathlib.Topology.MetricSpace.Completion
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Topology.MetricSpace.IsometricSMul
+public import Mathlib.Topology.MetricSpace.Completion
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

@@ -1,9 +1,16 @@
-import OAI.Computability.VPVNP.PermanentCoefficient
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Algebra.CharP.Basic
-import Mathlib.LinearAlgebra.Matrix.Notation
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentCoefficient
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Algebra.CharP.Basic
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # An equality gadget for the permanent

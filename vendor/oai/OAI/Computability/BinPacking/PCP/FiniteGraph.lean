@@ -1,8 +1,12 @@
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.NormNum
-import OAI.Computability.BinPacking.PCP.CloudRounding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.NormNum
+public import OAI.Computability.BinPacking.PCP.CloudRounding
+
+@[expose] public section
 
 namespace OAI
 

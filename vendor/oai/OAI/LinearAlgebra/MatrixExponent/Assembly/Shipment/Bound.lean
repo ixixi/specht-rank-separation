@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
-import OAI.LinearAlgebra.MatrixExponent.Assembly.PayloadProgram
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.PayloadProgram
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Reuse one old label to program a station or a relay -/
 

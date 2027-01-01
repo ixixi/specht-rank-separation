@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.OuterRows
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.OuterRows
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! Permute whole padded chunks, fixing each zero-width or exterior span. -/
 

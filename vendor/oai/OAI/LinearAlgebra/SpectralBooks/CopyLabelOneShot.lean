@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelDegeneration
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelOutput
-import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
-import OAI.LinearAlgebra.SpectralBooks.SpectralSublevels
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelDegeneration
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelOutput
+public import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+public import OAI.LinearAlgebra.SpectralBooks.SpectralSublevels
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Spectral estimate for a single shared-label degeneration -/
 

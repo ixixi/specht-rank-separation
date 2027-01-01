@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.AdjacentDuplicates
-import Mathlib.Data.Prod.Lex
-import OAI.LinearAlgebra.MatrixExponent.BitonicMerge
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
-import Mathlib.Data.Fin.Tuple.Sort
-import Mathlib.Logic.Equiv.Fin.Basic
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Substitute
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Tags
-import OAI.LinearAlgebra.MatrixExponent.CompareExchange
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.AdjacentDuplicates
+public import Mathlib.Data.Prod.Lex
+public import OAI.LinearAlgebra.MatrixExponent.BitonicMerge
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Substitute
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Tags
+public import OAI.LinearAlgebra.MatrixExponent.CompareExchange
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

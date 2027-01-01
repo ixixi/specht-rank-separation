@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalCircuit
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
+
+@[expose] public section
 
 /-! # Zero padding preserves formal matrix identities -/
 

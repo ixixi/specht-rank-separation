@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.StretchPrice
-import OAI.LinearAlgebra.SpectralBooks.PermutationControl
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.StretchPrice
+public import OAI.LinearAlgebra.SpectralBooks.PermutationControl
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Pricing the independent diagonals
 

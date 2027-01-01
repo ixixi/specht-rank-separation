@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Alternative
-import OAI.LinearAlgebra.SpectralBooks.Crossing
-import OAI.LinearAlgebra.SpectralBooks.CrossingTensor
-import OAI.LinearAlgebra.SpectralBooks.AxisSites
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Alternative
+public import OAI.LinearAlgebra.SpectralBooks.Crossing
+public import OAI.LinearAlgebra.SpectralBooks.CrossingTensor
+public import OAI.LinearAlgebra.SpectralBooks.AxisSites
+
+@[expose] public section
 
 /-!
 # A fixed-format shortening from strict spectral comparison

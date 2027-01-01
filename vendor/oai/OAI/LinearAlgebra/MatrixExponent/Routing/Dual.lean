@@ -1,25 +1,32 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.PartitionsPlane
-import Mathlib.Data.Nat.Log
-import Mathlib.FieldTheory.Finiteness
-import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometrySharp
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryControl
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Run
-import Mathlib.FieldTheory.Finite.Extension
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import OAI.LinearAlgebra.MatrixExponent.Routing.SortSpec
-import OAI.LinearAlgebra.MatrixExponent.Radix.Budget
-import OAI.LinearAlgebra.MatrixExponent.Radix.Short
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Install
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Compatible
-import OAI.LinearAlgebra.MatrixExponent.Transport.Scale
-import OAI.LinearAlgebra.MatrixExponent.Install.SumOut
-import OAI.LinearAlgebra.MatrixExponent.Install.Close
-import OAI.LinearAlgebra.MatrixExponent.Radix.Estimate
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
-import OAI.LinearAlgebra.MatrixExponent.Valued.Shared
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
-import Mathlib.RingTheory.Algebraic.Cardinality
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.PartitionsPlane
+public import Mathlib.Data.Nat.Log
+public import Mathlib.FieldTheory.Finiteness
+public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometrySharp
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryControl
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Run
+public import Mathlib.FieldTheory.Finite.Extension
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import OAI.LinearAlgebra.MatrixExponent.Routing.SortSpec
+public import OAI.LinearAlgebra.MatrixExponent.Radix.Budget
+public import OAI.LinearAlgebra.MatrixExponent.Radix.Short
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Install
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Compatible
+public import OAI.LinearAlgebra.MatrixExponent.Transport.Scale
+public import OAI.LinearAlgebra.MatrixExponent.Install.SumOut
+public import OAI.LinearAlgebra.MatrixExponent.Install.Close
+public import OAI.LinearAlgebra.MatrixExponent.Radix.Estimate
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Shared
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+public import Mathlib.RingTheory.Algebraic.Cardinality
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Address length for plane motions

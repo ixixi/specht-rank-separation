@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Ring.Defs
-import Mathlib.Order.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Ring.Defs
+public import Mathlib.Order.Basic
+
+@[expose] public section
 
 /-!
 # Restriction after adjoining trivial legs

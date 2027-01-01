@@ -1,10 +1,14 @@
-import OAI.Computability.VPVNP.ConfigurationCompletion
-import OAI.Computability.VPVNP.FractionalGeodesic
-import OAI.Computability.VPVNP.MetricMidpoints
-import OAI.Computability.VPVNP.RealizedTransport
-import OAI.Computability.VPVNP.SpectralMidpointTower
-import OAI.Computability.VPVNP.WireCompletion
-import OAI.Computability.VPVNP.WireCoupling
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ConfigurationCompletion
+public import OAI.Computability.VPVNP.FractionalGeodesic
+public import OAI.Computability.VPVNP.MetricMidpoints
+public import OAI.Computability.VPVNP.RealizedTransport
+public import OAI.Computability.VPVNP.SpectralMidpointTower
+public import OAI.Computability.VPVNP.WireCompletion
+public import OAI.Computability.VPVNP.WireCoupling
+
+@[expose] public section
 
 /-!
 # The geodesic completion of a spectral wire pseudometric

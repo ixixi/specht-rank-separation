@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeRecords
-import OAI.Computability.VPVNP.RAMTapeRecordClose
-import OAI.Computability.VPVNP.RAMBitTranscript
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeRecords
+public import OAI.Computability.VPVNP.RAMTapeRecordClose
+public import OAI.Computability.VPVNP.RAMBitTranscript
+
+@[expose] public section
 
 /-!
 # Relating the emitted tape records to the site's initial sorting array

@@ -1,10 +1,14 @@
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.NormalizedStates
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.Farkas
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Catalyst
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Coordinates
-import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.NormalizedStates
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.Farkas
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Catalyst
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Coordinates
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace OAI
 

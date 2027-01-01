@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementSmallIso
+
+@[expose] public section
 
 /-! # Naturality of the cut pairing of checked old records -/
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Vector
-import OAI.LinearAlgebra.MatrixExponent.Transport.System
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Vector
+public import OAI.LinearAlgebra.MatrixExponent.Transport.System
+
+@[expose] public section
 
 section
 /-!

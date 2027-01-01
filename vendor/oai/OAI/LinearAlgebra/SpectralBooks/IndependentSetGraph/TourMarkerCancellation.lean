@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetPolynomial
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetPolynomial
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+
+@[expose] public section
 
 /-! # Forcing an occupied option at each position by signed markers -/
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsDecode
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTree
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsDecode
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTree
+
+@[expose] public section
 
 /-! # The tree and Euler part of the uniform vertex table -/
 

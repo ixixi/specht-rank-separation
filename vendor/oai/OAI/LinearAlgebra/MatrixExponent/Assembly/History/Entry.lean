@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Dense
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Dense
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Encoding the active atoms and local wire spans

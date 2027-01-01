@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPrivateWidth
-import OAI.LinearAlgebra.SpectralBooks.MetricLimitPrice
-import OAI.LinearAlgebra.SpectralBooks.WidthLimit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPrivateWidth
+public import OAI.LinearAlgebra.SpectralBooks.MetricLimitPrice
+public import OAI.LinearAlgebra.SpectralBooks.WidthLimit
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Diagonal prices in the ultralimit of the doubled grids
 

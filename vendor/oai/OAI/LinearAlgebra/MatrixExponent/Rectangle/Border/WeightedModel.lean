@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Model
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Model
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
+
+@[expose] public section
 
 
 /-! # The three tensor legs of a weighted product -/

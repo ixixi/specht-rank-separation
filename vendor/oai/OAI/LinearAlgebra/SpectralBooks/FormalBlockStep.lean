@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalBlockFamily
-import OAI.LinearAlgebra.SpectralBooks.Tensor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalBlockFamily
+public import OAI.LinearAlgebra.SpectralBooks.Tensor
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Formal correctness of one rank-based block recursion -/
 

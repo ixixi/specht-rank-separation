@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.GeometricRestriction
-import OAI.LinearAlgebra.SpectralBooks.IncrementRestriction
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GeometricRestriction
+public import OAI.LinearAlgebra.SpectralBooks.IncrementRestriction
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+
+@[expose] public section
 
 /-! # The common-label comparison over arbitrary ground fields
 

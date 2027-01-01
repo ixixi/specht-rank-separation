@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchContraction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchContraction
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Simultaneous substitution of open tensor networks

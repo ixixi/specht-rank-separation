@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeCeilLogCost
-import OAI.Computability.VPVNP.RAMTapeStacks
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Tactic.DeriveFintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeCeilLogCost
+public import OAI.Computability.VPVNP.RAMTapeStacks
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Tactic.DeriveFintype
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A finite stack control for the physical site address width

@@ -1,14 +1,21 @@
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Algebra.Polynomial.Taylor
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryTerms
-import Mathlib.Algebra.Module.Basic
-import Mathlib.Algebra.Polynomial.AlgebraMap
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
-import Mathlib.Algebra.Polynomial.Expand
-import Mathlib.RingTheory.AdjoinRoot
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Taylor
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryTerms
+public import Mathlib.Algebra.Module.Basic
+public import Mathlib.Algebra.Polynomial.AlgebraMap
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+public import Mathlib.Algebra.Polynomial.Expand
+public import Mathlib.RingTheory.AdjoinRoot
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selecting fusion terms by a common functional

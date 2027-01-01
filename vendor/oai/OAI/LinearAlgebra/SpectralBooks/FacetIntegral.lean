@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
-import OAI.LinearAlgebra.SpectralBooks.Facet
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
+public import OAI.LinearAlgebra.SpectralBooks.Facet
+
+@[expose] public section
 
 /-! # The cross-distance lower bound from the outward width increment
 

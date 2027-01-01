@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.OldSiteEmbedding
-import OAI.LinearAlgebra.SpectralBooks.ContractNonzero
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.OldSiteEmbedding
+public import OAI.LinearAlgebra.SpectralBooks.ContractNonzero
+
+@[expose] public section
 
 /-! # The old price of an embedded tensor factor
 

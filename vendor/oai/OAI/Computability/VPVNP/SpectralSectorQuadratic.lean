@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.NormRigidity
-import Mathlib.Topology.Algebra.SeparationQuotient.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.NormRigidity
+public import Mathlib.Topology.Algebra.SeparationQuotient.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Euclidean distances of possibly degenerate spectral sectors

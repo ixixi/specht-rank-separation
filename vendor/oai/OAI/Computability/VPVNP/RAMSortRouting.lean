@@ -1,6 +1,13 @@
-import Mathlib.Algebra.BigOperators.Intervals
-import Mathlib.Data.Nat.Bitwise
-import Mathlib.Data.Nat.Choose.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Data.Nat.Bitwise
+public import Mathlib.Data.Nat.Choose.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Routing comparator layers between sites

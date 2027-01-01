@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
-import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Growth
-import Mathlib.Analysis.SpecialFunctions.Log.Base
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
+public import OAI.LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Growth
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+
+@[expose] public section
 
 namespace OAI
 

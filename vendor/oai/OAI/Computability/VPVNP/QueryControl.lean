@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.QueryProgram
-import OAI.Computability.VPVNP.QueryTape
-import OAI.Computability.VPVNP.TableCompiler
-import Mathlib.Data.Fintype.Prod
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.QueryProgram
+public import OAI.Computability.VPVNP.QueryTape
+public import OAI.Computability.VPVNP.TableCompiler
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # Read a query bit on the literal machine's tape

@@ -1,4 +1,8 @@
-import Mathlib.Probability.Distributions.Gaussian.Multivariate
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+
+@[expose] public section
 
 /-!
 # The standard Gaussian on a page of the book

@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.EvaluatorIndexChoice
-import OAI.Computability.VPVNP.Evaluator
-import OAI.Computability.VPVNP.StructuredStackCount
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.EvaluatorIndexChoice
+public import OAI.Computability.VPVNP.Evaluator
+public import OAI.Computability.VPVNP.StructuredStackCount
+
+@[expose] public section
 
 /-!
 # Streaming one matrix-index path of the finite algebra evaluator

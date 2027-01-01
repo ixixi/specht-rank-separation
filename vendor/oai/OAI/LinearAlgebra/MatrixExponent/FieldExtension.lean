@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.RankCriterion
-import OAI.LinearAlgebra.MatrixExponent.Descent
-import OAI.LinearAlgebra.MatrixExponent.RankPower
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.RankCriterion
+public import OAI.LinearAlgebra.MatrixExponent.Descent
+public import OAI.LinearAlgebra.MatrixExponent.RankPower
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Invariance under field extension

@@ -1,10 +1,17 @@
-import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
-import OAI.Computability.VPVNP.RAMTapeStacks
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Tactic.DeriveFintype
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
+public import OAI.Computability.VPVNP.RAMTapeStacks
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Preparing the length and the unit as padded binary words

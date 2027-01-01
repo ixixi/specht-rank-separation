@@ -1,10 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.IncrementEmbedding
-import OAI.LinearAlgebra.SpectralBooks.IncrementFieldTransfer
-import OAI.LinearAlgebra.SpectralBooks.IncrementLimit
-import OAI.LinearAlgebra.SpectralBooks.IncrementRestriction
-import OAI.LinearAlgebra.SpectralBooks.MaskDiagonalPrice
-import OAI.LinearAlgebra.SpectralBooks.PlacementDiagonal
-import OAI.LinearAlgebra.SpectralBooks.SpectralSublevels
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IncrementEmbedding
+public import OAI.LinearAlgebra.SpectralBooks.IncrementFieldTransfer
+public import OAI.LinearAlgebra.SpectralBooks.IncrementLimit
+public import OAI.LinearAlgebra.SpectralBooks.IncrementRestriction
+public import OAI.LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+public import OAI.LinearAlgebra.SpectralBooks.PlacementDiagonal
+public import OAI.LinearAlgebra.SpectralBooks.SpectralSublevels
+
+@[expose] public section
 
 /-! # Intersecting submodularity at a spectral placement
 

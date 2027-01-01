@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Serial
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Merge.Program
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Rate
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Serial
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Merge.Program
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Rate
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 A map on border spans that respects the named bits and their offsets

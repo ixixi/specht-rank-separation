@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Select
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Select
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Local controller widths with the full border retained -/
 

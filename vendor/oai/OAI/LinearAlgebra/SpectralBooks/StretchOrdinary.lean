@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.StretchSelection
-import OAI.LinearAlgebra.SpectralBooks.StretchLimit
-import OAI.LinearAlgebra.SpectralBooks.StretchDiagonalControl
-import OAI.LinearAlgebra.SpectralBooks.SlicePrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.StretchSelection
+public import OAI.LinearAlgebra.SpectralBooks.StretchLimit
+public import OAI.LinearAlgebra.SpectralBooks.StretchDiagonalControl
+public import OAI.LinearAlgebra.SpectralBooks.SlicePrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The ordinary-sum estimate for a diagonal times two private tensors
 

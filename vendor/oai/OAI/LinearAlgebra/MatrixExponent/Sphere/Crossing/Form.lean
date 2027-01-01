@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
-import Mathlib.Algebra.BigOperators.Intervals
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Width
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Coupled
-import Mathlib.RingTheory.AdjoinRoot
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+public import Mathlib.Algebra.BigOperators.Intervals
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Interpolation
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Seam
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Width
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Coupled
+public import Mathlib.RingTheory.AdjoinRoot
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Splitting a binary form between its two affine charts -/

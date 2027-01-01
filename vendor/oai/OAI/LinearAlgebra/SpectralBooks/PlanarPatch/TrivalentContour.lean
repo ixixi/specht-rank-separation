@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
-import OAI.Geometry.HyperbolicGroups.BoundaryList
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
+public import OAI.Geometry.HyperbolicGroups.BoundaryList
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The oriented disk boundary of a trivalent tensor tree
 

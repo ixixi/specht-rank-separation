@@ -1,6 +1,10 @@
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Finset.Interval
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Finset.Interval
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Completing noncrossing wires to a triangulation
 

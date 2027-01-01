@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.DualNorming
-import OAI.LinearAlgebra.SpectralBooks.DualHull
-import Mathlib.Analysis.Convex.Combination
-import Mathlib.Analysis.Convex.Mul
-import Mathlib.Analysis.Normed.Module.Convex
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DualNorming
+public import OAI.LinearAlgebra.SpectralBooks.DualHull
+public import Mathlib.Analysis.Convex.Combination
+public import Mathlib.Analysis.Convex.Mul
+public import Mathlib.Analysis.Normed.Module.Convex
+
+@[expose] public section
 
 /-!
 # Extending the crossing inequality to the dual ball

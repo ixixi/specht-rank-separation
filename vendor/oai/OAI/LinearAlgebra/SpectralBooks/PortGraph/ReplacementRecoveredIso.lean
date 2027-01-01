@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
+
+@[expose] public section
 
 /-! # Comparing the recovered old decorated maps
 

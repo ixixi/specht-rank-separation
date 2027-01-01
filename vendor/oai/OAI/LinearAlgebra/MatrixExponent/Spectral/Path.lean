@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rank
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
-import Mathlib.Data.Fintype.Option
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rank
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+public import Mathlib.Data.Fintype.Option
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rule
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Direct sums as ordinary sums of restrictions

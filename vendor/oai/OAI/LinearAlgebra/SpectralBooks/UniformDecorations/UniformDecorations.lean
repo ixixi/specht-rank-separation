@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
-import OAI.LinearAlgebra.SpectralBooks.PortNetwork
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
-import OAI.LinearAlgebra.SpectralBooks.FormalBlockFamily
-import Mathlib.Data.Nat.Log
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+public import OAI.LinearAlgebra.SpectralBooks.PortNetwork
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchFormula
+public import OAI.LinearAlgebra.SpectralBooks.FormalBlockFamily
+public import Mathlib.Data.Nat.Log
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Uniform local tables on numbered port graphs

@@ -1,13 +1,20 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0039
-import OAI.Computability.BorderVNP.PlaneProof.S0004
-import OAI.Computability.BorderVNP.PlaneProof.S0005
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.Algebra.Polynomial.Roots
-import OAI.Computability.BorderVNP.PlaneProof.S0018
-import OAI.Computability.BorderVNP.PlaneProof.S0029
-import OAI.Computability.VPVNP.PerronBounds
-import Mathlib.Algebra.Module.ZMod
+public import OAI.Computability.BorderVNP.PlaneProof.S0039
+public import OAI.Computability.BorderVNP.PlaneProof.S0004
+public import OAI.Computability.BorderVNP.PlaneProof.S0005
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.Algebra.Polynomial.Roots
+public import OAI.Computability.BorderVNP.PlaneProof.S0018
+public import OAI.Computability.BorderVNP.PlaneProof.S0029
+public import OAI.Computability.VPVNP.PerronBounds
+public import Mathlib.Algebra.Module.ZMod
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

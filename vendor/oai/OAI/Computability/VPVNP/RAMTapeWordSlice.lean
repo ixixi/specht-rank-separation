@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeWord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWord
+
+@[expose] public section
 
 /-!
 # Low and high parts of a little-endian word

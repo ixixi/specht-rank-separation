@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Split
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Split
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+
+@[expose] public section
 
 /-! # The identity term of an exterior split
 

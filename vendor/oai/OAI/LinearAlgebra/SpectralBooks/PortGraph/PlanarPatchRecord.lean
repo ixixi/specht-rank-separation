@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMap
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Canonical records of bounded, numbered old patches
 

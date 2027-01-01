@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Pieces
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.PortRelay
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Header
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Strips
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Pieces
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.PortRelay
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Header
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Strips
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Checking short bin controls while hiding the unique anchor tape -/
 

@@ -1,7 +1,11 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMap
-import OAI.Geometry.HyperbolicGroups.PermEuler
-import OAI.Geometry.HyperbolicGroups.PictureUnderlyingGraph
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMap
+public import OAI.Geometry.HyperbolicGroups.PermEuler
+public import OAI.Geometry.HyperbolicGroups.PictureUnderlyingGraph
+
+@[expose] public section
 
 namespace OAI
 

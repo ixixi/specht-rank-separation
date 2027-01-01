@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.ParseOracleRun
-import OAI.Computability.VPVNP.GrammarSize
-import OAI.Computability.VPVNP.SpaceRunMonotone
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseOracleRun
+public import OAI.Computability.VPVNP.GrammarSize
+public import OAI.Computability.VPVNP.SpaceRunMonotone
+
+@[expose] public section
 
 /-!
 # Resource bounds for the grammar coefficient checker

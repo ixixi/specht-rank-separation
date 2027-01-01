@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Data.Nat.Choose.Vandermonde
-import Mathlib.Data.Finset.Sort
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Data.Nat.Choose.Vandermonde
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Pascal minors in the integral fermion pairing -/
 

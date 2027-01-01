@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalLinearExpr
-import OAI.LinearAlgebra.SpectralBooks.FormalSubstitute
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalLinearExpr
+public import OAI.LinearAlgebra.SpectralBooks.FormalSubstitute
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Polynomial output of recursive block program families -/
 

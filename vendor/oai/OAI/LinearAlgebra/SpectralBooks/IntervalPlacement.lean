@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.ExtensionContraction
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.ExtensionPlacement
-import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.ExtensionContraction
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.ExtensionPlacement
+public import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
+
+@[expose] public section
 
 /-! # Wire generators for inserting an interval point -/
 

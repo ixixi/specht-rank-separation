@@ -1,15 +1,22 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Move
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Length
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
-import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Move
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Length
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Passing the budget for old labels through a reset -/
 

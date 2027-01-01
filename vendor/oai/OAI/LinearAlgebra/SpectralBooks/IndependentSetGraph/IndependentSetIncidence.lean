@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetPolynomial
-import Mathlib.Logic.Equiv.Bool
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetPolynomial
+public import Mathlib.Logic.Equiv.Bool
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Incidence subdivision and the signed projection to independent sets
 

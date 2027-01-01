@@ -1,5 +1,9 @@
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Basic.Real.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
 
 /-!
 # Contraction bounds for polynomials in tensor generators

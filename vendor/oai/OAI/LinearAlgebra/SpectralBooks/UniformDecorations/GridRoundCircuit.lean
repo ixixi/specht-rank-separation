@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
-import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinInitial
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.GridPinEdgeless
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
+public import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinInitial
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.GridPinEdgeless
+
+@[expose] public section
 
 /-! # Gate and width accounting for the uniform planar compression round -/
 

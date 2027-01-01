@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
-import Mathlib.LinearAlgebra.Matrix.Rank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+@[expose] public section
 
 namespace OAI
 

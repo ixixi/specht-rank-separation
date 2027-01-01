@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTemplate
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordContourSmallReturn
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTemplate
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordContourSmallReturn
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The disk certificate of each actual replacement term
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PowerSpan
-import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PowerSpan
+public import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+
+@[expose] public section
 
 /-! # Tensor powers in a fixed coordinate representation
 

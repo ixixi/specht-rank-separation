@@ -1,22 +1,29 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0036
-import Mathlib.Data.Set.Finite.List
-import OAI.Computability.BorderVNP.PlaneProof.S0015
-import OAI.Computability.BorderVNP.PlaneProof.S0037
-import Mathlib.Order.Interval.Finset.Fin
-import OAI.Computability.BorderVNP.PlaneProof.S0027
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.RingTheory.Finiteness.Cardinality
-import Mathlib.Logic.Equiv.Fin.Basic
-import OAI.Computability.BorderVNP.PlaneProof.S0038
-import Mathlib.Algebra.Module.ZLattice.Basic
-import Mathlib.LinearAlgebra.Countable
-import Mathlib.MeasureTheory.Group.GeometryOfNumbers
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.NumberTheory.Niven
-import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
-import OAI.Computability.BorderVNP.PlaneProof.S0016
+public import OAI.Computability.BorderVNP.PlaneProof.S0036
+public import Mathlib.Data.Set.Finite.List
+public import OAI.Computability.BorderVNP.PlaneProof.S0015
+public import OAI.Computability.BorderVNP.PlaneProof.S0037
+public import Mathlib.Order.Interval.Finset.Fin
+public import OAI.Computability.BorderVNP.PlaneProof.S0027
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.RingTheory.Finiteness.Cardinality
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import OAI.Computability.BorderVNP.PlaneProof.S0038
+public import Mathlib.Algebra.Module.ZLattice.Basic
+public import Mathlib.LinearAlgebra.Countable
+public import Mathlib.MeasureTheory.Group.GeometryOfNumbers
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.NumberTheory.Niven
+public import Mathlib.Topology.Instances.AddCircle.DenseSubgroup
+public import OAI.Computability.BorderVNP.PlaneProof.S0016
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

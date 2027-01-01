@@ -1,9 +1,16 @@
-import OAI.Computability.VPVNP.Circuits
-import OAI.Computability.VPVNP.PairedFamily
-import OAI.Computability.VPVNP.Hamiltonian
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Circuits
+public import OAI.Computability.VPVNP.PairedFamily
+public import OAI.Computability.VPVNP.Hamiltonian
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Pinning the program bits

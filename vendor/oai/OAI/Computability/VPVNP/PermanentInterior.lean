@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.PermanentExpandedTerm
-import OAI.Computability.VPVNP.PermanentGraphRows
-import OAI.Computability.VPVNP.PermanentPortProduct
-import OAI.Computability.VPVNP.PermanentEntryProduct
-import OAI.Computability.VPVNP.PermanentClauseChoices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentExpandedTerm
+public import OAI.Computability.VPVNP.PermanentGraphRows
+public import OAI.Computability.VPVNP.PermanentPortProduct
+public import OAI.Computability.VPVNP.PermanentEntryProduct
+public import OAI.Computability.VPVNP.PermanentClauseChoices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The squarefree interior coefficient of a cycle-cover term

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.SectorChord
-import OAI.LinearAlgebra.SpectralBooks.SectorBoundary
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SectorChord
+public import OAI.LinearAlgebra.SpectralBooks.SectorBoundary
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A seminorm from parallel chords of a convex domain

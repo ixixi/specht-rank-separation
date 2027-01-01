@@ -1,9 +1,13 @@
-import Mathlib.GroupTheory.GroupAction.Quotient
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Fintype.BigOperators
-import OAI.LinearAlgebra.SpectralBooks.PermutationCoverBound
-import OAI.LinearAlgebra.SpectralBooks.BalancedWords
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.GroupTheory.GroupAction.Quotient
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import OAI.LinearAlgebra.SpectralBooks.PermutationCoverBound
+public import OAI.LinearAlgebra.SpectralBooks.BalancedWords
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Covering ordered pairs by permutations
 

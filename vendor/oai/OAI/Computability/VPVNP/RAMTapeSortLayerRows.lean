@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsProgram
-import OAI.Computability.VPVNP.RAMTapeSortRowCross
-import OAI.Computability.VPVNP.RAMTapeSortRowLocal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsProgram
+public import OAI.Computability.VPVNP.RAMTapeSortRowCross
+public import OAI.Computability.VPVNP.RAMTapeSortRowLocal
+
+@[expose] public section
 
 /-!
 # Physical execution of a complete sorting layer

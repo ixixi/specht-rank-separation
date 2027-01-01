@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMSharedFields
-import OAI.Computability.VPVNP.RAMSerialization
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSharedFields
+public import OAI.Computability.VPVNP.RAMSerialization
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The rectangle of primed input positions

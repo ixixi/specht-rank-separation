@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTreeRoot
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTreeRoot
+
+@[expose] public section
 
 /-! # Arithmetic input cost and height of a rooted triangulation
 

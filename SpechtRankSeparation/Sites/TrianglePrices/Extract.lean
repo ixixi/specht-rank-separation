@@ -1,6 +1,9 @@
-import SpechtRankSeparation.Sites.TrianglePrices.Gate
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelTensor
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+module
+public import SpechtRankSeparation.Sites.TrianglePrices.Gate
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelTensor
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+
+@[expose] public section
 
 /-! Read the copied bit, correct the sign on the last leg, and recover a
 diagonal on sites 123 times the excitation on 023. -/

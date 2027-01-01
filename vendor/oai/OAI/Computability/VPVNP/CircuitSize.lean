@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.CircuitComposition
-import OAI.Computability.VPVNP.CircuitDescent
-import Mathlib.Data.Nat.Find
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CircuitComposition
+public import OAI.Computability.VPVNP.CircuitDescent
+public import Mathlib.Data.Nat.Find
+
+@[expose] public section
 
 /-!
 # Minimum exact circuit size

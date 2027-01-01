@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickResidual
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversalSign
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickResidual
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversalSign
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Lengths of the unmatched Wick blocks -/
 

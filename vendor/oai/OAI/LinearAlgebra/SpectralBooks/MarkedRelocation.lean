@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.MarkedPower
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MarkedPower
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+
+@[expose] public section
 
 /-! # Separating a distinguished factor of a placed tensor
 

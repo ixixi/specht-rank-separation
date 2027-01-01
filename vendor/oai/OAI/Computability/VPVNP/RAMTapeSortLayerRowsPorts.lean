@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeSortOffsets
-import OAI.Computability.VPVNP.RAMTapeSortRowAddress
-import OAI.Computability.VPVNP.RAMTapeSortRowPorts
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortOffsets
+public import OAI.Computability.VPVNP.RAMTapeSortRowAddress
+public import OAI.Computability.VPVNP.RAMTapeSortRowPorts
+
+@[expose] public section
 
 /-!
 # Stack assignments inside a sorting layer

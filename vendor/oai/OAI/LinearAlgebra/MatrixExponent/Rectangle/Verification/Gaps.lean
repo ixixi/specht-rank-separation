@@ -1,6 +1,13 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Model
-import Mathlib.Data.Fin.Tuple.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Model
+public import Mathlib.Data.Fin.Tuple.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Restricting a public seed to finitely many outcomes

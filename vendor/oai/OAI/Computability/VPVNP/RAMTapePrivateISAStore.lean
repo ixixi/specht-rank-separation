@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapePrivateISAKernels
-import OAI.Computability.VPVNP.RAMTapeISAOperand
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapePrivateISAKernels
+public import OAI.Computability.VPVNP.RAMTapeISAOperand
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A private store on the architectural stack bank

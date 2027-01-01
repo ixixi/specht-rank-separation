@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ClassComparison
-import OAI.LinearAlgebra.SpectralBooks.BookRaw
-import OAI.LinearAlgebra.SpectralBooks.TrivialSlots
-import Mathlib.Analysis.SpecialFunctions.Log.Base
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ClassComparison
+public import OAI.LinearAlgebra.SpectralBooks.BookRaw
+public import OAI.LinearAlgebra.SpectralBooks.TrivialSlots
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Applying a coefficient sum estimate to a sum of restriction classes
 

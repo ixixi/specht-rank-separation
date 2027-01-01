@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSortOneStagePorts
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsModel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortOneStagePorts
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsModel
+
+@[expose] public section
 
 /-! # The incident stream and cost of one physical sorting layer -/
 

@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
-import OAI.LinearAlgebra.MatrixExponent.Spectrum.Gadget
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+public import OAI.LinearAlgebra.MatrixExponent.Spectrum.Gadget
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # A strict comparison at six sites -/

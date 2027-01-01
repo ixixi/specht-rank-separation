@@ -1,35 +1,45 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0688
-import OAI.Computability.BorderVNP.PlaneProof.S0521B
-import OAI.Computability.BorderVNP.PlaneProof.S0106
-import OAI.Computability.BorderVNP.PlaneProof.S0685B
-import OAI.Computability.BorderVNP.PlaneProof.S0490B
-import OAI.Computability.BorderVNP.PlaneProof.S0570B
-import OAI.Computability.BorderVNP.PlaneProof.S0564B
-import OAI.Computability.BorderVNP.PlaneProof.S0504B
-import OAI.Computability.BorderVNP.PlaneProof.S0646B
-import OAI.Computability.BorderVNP.PlaneProof.S0676
-import OAI.Computability.BorderVNP.PlaneProof.S0010
-import OAI.Computability.BorderVNP.PlaneProof.S0682
-import OAI.Computability.BorderVNP.PlaneProof.S0678B
-import OAI.Computability.BorderVNP.PlaneProof.S0685
-import OAI.Computability.BorderVNP.PlaneProof.S0620B
-import OAI.Computability.BorderVNP.PlaneProof.S0675B
-import OAI.Computability.BorderVNP.PlaneProof.S0662B
-import OAI.Computability.BorderVNP.PlaneProof.S0655
-import OAI.Computability.BorderVNP.PlaneProof.S0660
-import OAI.Computability.BorderVNP.PlaneProof.S0649B
-import OAI.Computability.BorderVNP.PlaneProof.S0679
-import OAI.Computability.BorderVNP.PlaneProof.S0557B
-import OAI.Computability.BorderVNP.PlaneProof.S0326
-import OAI.Computability.BorderVNP.PlaneProof.S0515B
-import OAI.Computability.BorderVNP.PlaneProof.S0653B
-import OAI.Computability.BorderVNP.PlaneProof.S0601
-import OAI.Computability.BorderVNP.PlaneProof.S0595
-import OAI.Computability.BorderVNP.PlaneProof.S0660B
-import OAI.Computability.BorderVNP.PlaneProof.S0687B
-import OAI.Computability.BorderVNP.PlaneProof.S0643B
-import OAI.Computability.BorderVNP.PlaneProof.S0635B
+public import OAI.Computability.BorderVNP.PlaneProof.S0688
+public import OAI.Computability.BorderVNP.PlaneProof.S0521B
+public import OAI.Computability.BorderVNP.PlaneProof.S0106
+public import OAI.Computability.BorderVNP.PlaneProof.S0685B
+public import OAI.Computability.BorderVNP.PlaneProof.S0490B
+public import OAI.Computability.BorderVNP.PlaneProof.S0570B
+public import OAI.Computability.BorderVNP.PlaneProof.S0564B
+public import OAI.Computability.BorderVNP.PlaneProof.S0504B
+public import OAI.Computability.BorderVNP.PlaneProof.S0646B
+public import OAI.Computability.BorderVNP.PlaneProof.S0676
+public import OAI.Computability.BorderVNP.PlaneProof.S0010
+public import OAI.Computability.BorderVNP.PlaneProof.S0682
+public import OAI.Computability.BorderVNP.PlaneProof.S0678B
+public import OAI.Computability.BorderVNP.PlaneProof.S0685
+public import OAI.Computability.BorderVNP.PlaneProof.S0620B
+public import OAI.Computability.BorderVNP.PlaneProof.S0675B
+public import OAI.Computability.BorderVNP.PlaneProof.S0662B
+public import OAI.Computability.BorderVNP.PlaneProof.S0655
+public import OAI.Computability.BorderVNP.PlaneProof.S0660
+public import OAI.Computability.BorderVNP.PlaneProof.S0649B
+public import OAI.Computability.BorderVNP.PlaneProof.S0679
+public import OAI.Computability.BorderVNP.PlaneProof.S0557B
+public import OAI.Computability.BorderVNP.PlaneProof.S0326
+public import OAI.Computability.BorderVNP.PlaneProof.S0515B
+public import OAI.Computability.BorderVNP.PlaneProof.S0653B
+public import OAI.Computability.BorderVNP.PlaneProof.S0601
+public import OAI.Computability.BorderVNP.PlaneProof.S0595
+public import OAI.Computability.BorderVNP.PlaneProof.S0660B
+public import OAI.Computability.BorderVNP.PlaneProof.S0687B
+public import OAI.Computability.BorderVNP.PlaneProof.S0643B
+public import OAI.Computability.BorderVNP.PlaneProof.S0635B
+public meta import Lean
+
+set_option compiler.relaxedMetaCheck true
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

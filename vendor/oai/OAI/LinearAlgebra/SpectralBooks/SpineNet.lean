@@ -1,8 +1,12 @@
-import Mathlib.Analysis.InnerProductSpace.Continuous
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Analysis.Normed.Module.Normalize
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Topology.Order.Lattice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Topology.Order.Lattice
+
+@[expose] public section
 
 /-!
 # Approximation of the support of the spine ball

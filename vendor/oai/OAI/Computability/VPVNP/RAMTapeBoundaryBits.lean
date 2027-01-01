@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeWord
-import OAI.Computability.VPVNP.RAMValidatorBoundaryWord
-import Mathlib.Tactic.DeriveFintype
-import Mathlib.Data.Fintype.Sigma
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWord
+public import OAI.Computability.VPVNP.RAMValidatorBoundaryWord
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Data.Fintype.Sigma
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Bit-by-bit checks of adjacent RAM records

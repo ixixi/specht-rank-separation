@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSortRowPorts
-import OAI.Computability.VPVNP.RAMTapeSortField
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortRowPorts
+public import OAI.Computability.VPVNP.RAMTapeSortField
+
+@[expose] public section
 
 /-!
 # Register layout and outcomes for a physical compare-exchange row

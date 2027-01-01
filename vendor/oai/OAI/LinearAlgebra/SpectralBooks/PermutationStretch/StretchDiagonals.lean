@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.StretchProducts
-import OAI.LinearAlgebra.SpectralBooks.DimensionLaw
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.StretchProducts
+public import OAI.LinearAlgebra.SpectralBooks.DimensionLaw
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Diagonal price as a function of the label count
 

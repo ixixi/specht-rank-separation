@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.BookCAT0
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookCAT0
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Finite approximations to the doubled coordinate cube
 

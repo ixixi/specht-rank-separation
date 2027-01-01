@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinUniformCover
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinUniformCover
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Pinning a finite map inside the universal spherical-map polynomial
 

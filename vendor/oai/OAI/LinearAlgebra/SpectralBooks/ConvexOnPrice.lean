@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.JointConvexity
-import Mathlib.Analysis.Convex.Function
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.JointConvexity
+public import Mathlib.Analysis.Convex.Function
+
+@[expose] public section
 
 /-! # Joint convexity of tensor prices in a normed real spectral space -/
 

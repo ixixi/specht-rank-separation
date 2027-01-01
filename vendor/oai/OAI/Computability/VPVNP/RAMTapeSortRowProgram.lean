@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSortRowModel
-import OAI.Computability.VPVNP.RAMTapeSortRecordCode
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortRowModel
+public import OAI.Computability.VPVNP.RAMTapeSortRecordCode
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The fixed finite stack control for one sorting row

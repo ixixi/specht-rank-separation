@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelTensor
-import OAI.LinearAlgebra.SpectralBooks.Prices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelTensor
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Copying a coefficient label in a tensor power
 

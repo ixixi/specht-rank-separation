@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.ParseOracleFlags
-import OAI.Computability.VPVNP.OracleTallyCircuit
-import OAI.Computability.VPVNP.OracleBinaryTarget
-import OAI.Computability.VPVNP.OracleCNFExpr
-import OAI.Computability.VPVNP.VerifierMachineSplice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseOracleFlags
+public import OAI.Computability.VPVNP.OracleTallyCircuit
+public import OAI.Computability.VPVNP.OracleBinaryTarget
+public import OAI.Computability.VPVNP.OracleCNFExpr
+public import OAI.Computability.VPVNP.VerifierMachineSplice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A polynomial-size Boolean checker for coefficient queries

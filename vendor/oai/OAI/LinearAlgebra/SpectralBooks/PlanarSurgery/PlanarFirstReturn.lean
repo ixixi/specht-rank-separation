@@ -1,5 +1,12 @@
-import OAI.Geometry.HyperbolicGroups.CycleCount
-import OAI.Geometry.HyperbolicGroups.PermEuler
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.CycleCount
+public import OAI.Geometry.HyperbolicGroups.PermEuler
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Face cycles after suppressing the internal ports of a patch
 

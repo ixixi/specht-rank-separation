@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.StarEmbedding
-import OAI.Computability.VPVNP.TensorFlatteningPoint
-import OAI.Computability.VPVNP.TensorRestrictionSpectrum
-import OAI.Computability.VPVNP.SpectralStrictComparison
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.StarEmbedding
+public import OAI.Computability.VPVNP.TensorFlatteningPoint
+public import OAI.Computability.VPVNP.TensorRestrictionSpectrum
+public import OAI.Computability.VPVNP.SpectralStrictComparison
+
+@[expose] public section
 
 /-!
 # Strict spectral comparison for tensor restrictions

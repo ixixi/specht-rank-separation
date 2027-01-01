@@ -1,14 +1,21 @@
-import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
-import OAI.LinearAlgebra.MatrixExponent.Install.Products
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Finset.Powerset
-import OAI.LinearAlgebra.MatrixExponent.Install.Weight
-import OAI.LinearAlgebra.MatrixExponent.Radix.Protocol
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import OAI.LinearAlgebra.MatrixExponent.Control.Address
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
+public import OAI.LinearAlgebra.MatrixExponent.Install.Products
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Finset.Powerset
+public import OAI.LinearAlgebra.MatrixExponent.Install.Weight
+public import OAI.LinearAlgebra.MatrixExponent.Radix.Protocol
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import OAI.LinearAlgebra.MatrixExponent.Control.Address
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

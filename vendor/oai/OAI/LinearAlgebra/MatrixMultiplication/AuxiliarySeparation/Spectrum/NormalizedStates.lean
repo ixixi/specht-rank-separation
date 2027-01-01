@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Topology.Algebra.Order.Field
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Topology.Algebra.Order.Field
+
+@[expose] public section
 
 namespace OAI
 

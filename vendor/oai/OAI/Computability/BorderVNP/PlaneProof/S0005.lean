@@ -1,30 +1,37 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Order.Interval.Finset.Fin
-import Mathlib.Tactic
-import Mathlib.Algebra.MvPolynomial.SchwartzZippel
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.RingTheory.MvPolynomial.Basic
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-import Mathlib.RingTheory.Ideal.Quotient.Operations
-import Mathlib.RingTheory.Algebraic.Integral
-import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
-import OAI.Computability.VPVNP.LinearNormalization
-import OAI.Computability.VPVNP.MonicGraphRelation
-import OAI.Computability.VPVNP.PerronRelation
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Algebra.Polynomial.BigOperators
-import Mathlib.Data.Nat.Digits.Defs
-import Mathlib.Data.Nat.Size
-import OAI.Computability.VPVNP.CertificateReduction
-import Mathlib.RingTheory.LaurentSeries
-import Mathlib.RingTheory.PowerSeries.Expand
-import Mathlib.FieldTheory.Finite.Trace
-import Mathlib.RingTheory.Teichmuller
-import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Order.Interval.Finset.Fin
+public import Mathlib.Tactic
+public import Mathlib.Algebra.MvPolynomial.SchwartzZippel
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.MvPolynomial.Degrees
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.RingTheory.MvPolynomial.Basic
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Algebraic.Integral
+public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
+public import OAI.Computability.VPVNP.LinearNormalization
+public import OAI.Computability.VPVNP.MonicGraphRelation
+public import OAI.Computability.VPVNP.PerronRelation
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Algebra.Polynomial.BigOperators
+public import Mathlib.Data.Nat.Digits.Defs
+public import Mathlib.Data.Nat.Size
+public import OAI.Computability.VPVNP.CertificateReduction
+public import Mathlib.RingTheory.LaurentSeries
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import Mathlib.FieldTheory.Finite.Trace
+public import Mathlib.RingTheory.Teichmuller
+public import Mathlib.FieldTheory.Finite.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

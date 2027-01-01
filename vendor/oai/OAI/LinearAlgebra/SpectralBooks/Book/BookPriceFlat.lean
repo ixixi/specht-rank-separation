@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Book.BookMarginal
-import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookMarginal
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The increment on the old page
 

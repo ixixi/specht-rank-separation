@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Subdivision preserves the contraction in every characteristic -/

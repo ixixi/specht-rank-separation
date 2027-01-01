@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.NodeSplit
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireRoot
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireIndependent
-import OAI.LinearAlgebra.SpectralBooks.EndpointTable.Recursion
-import OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.Wire
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.NodeSplit
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireRoot
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireIndependent
+public import OAI.LinearAlgebra.SpectralBooks.EndpointTable.Recursion
+public import OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.Wire
+
+@[expose] public section
 
 /-! # Coupled wire transport at a spectral point
 

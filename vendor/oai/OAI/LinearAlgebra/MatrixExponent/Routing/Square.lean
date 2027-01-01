@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Dual
-import OAI.LinearAlgebra.MatrixExponent.Valued.Shared
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Dual
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Shared
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Stable sorting under a strict square saving -/
 

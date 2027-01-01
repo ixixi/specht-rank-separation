@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.TensorDiagonalCopies
-import OAI.LinearAlgebra.SpectralBooks.ScalarExtensionSpectrum
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
-import OAI.LinearAlgebra.SpectralBooks.PolynomialOverhead
-import Mathlib.LinearAlgebra.Dimension.Free
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TensorDiagonalCopies
+public import OAI.LinearAlgebra.SpectralBooks.ScalarExtensionSpectrum
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+public import OAI.LinearAlgebra.SpectralBooks.PolynomialOverhead
+public import Mathlib.LinearAlgebra.Dimension.Free
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Descending tensor restriction along finite scalar extensions -/
 

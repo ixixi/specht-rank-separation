@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.ChannelPlan
-import OAI.LinearAlgebra.MatrixExponent.Control.Ranks
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Add
-import Mathlib.Algebra.Group.Fin.Basic
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Serial
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.ChannelPlan
+public import OAI.LinearAlgebra.MatrixExponent.Control.Ranks
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Hold
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Add
+public import Mathlib.Algebra.Group.Fin.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Serial
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Pinning the unused suffix of each payload slot -/
 

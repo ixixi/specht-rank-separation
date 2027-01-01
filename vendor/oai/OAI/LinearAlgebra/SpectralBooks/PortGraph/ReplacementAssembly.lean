@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchSubstitution
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPinning
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchSubstitution
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPinning
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Assembling patches by their named boundary ports

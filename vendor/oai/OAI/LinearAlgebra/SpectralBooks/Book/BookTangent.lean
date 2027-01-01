@@ -1,6 +1,13 @@
-import OAI.Geometry.HyperbolicGroups.CATZero
-import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
-import Mathlib.Analysis.Calculus.Gradient.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.CATZero
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Tangent distances from an isometric patch to an ambient geodesic

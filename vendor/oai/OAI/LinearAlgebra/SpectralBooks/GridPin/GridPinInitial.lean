@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinCost
-import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinUniform
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinCost
+public import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinUniform
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
+
+@[expose] public section
 
 /-! # Initializing the map sum with a bipartite independent-set grid -/
 

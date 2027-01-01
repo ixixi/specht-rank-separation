@@ -1,9 +1,12 @@
-import Mathlib.Analysis.Complex.Basic
-import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
-import OAI.LinearAlgebra.SpectralBooks.ZariskiCurve
+module
+public import Mathlib.Analysis.Complex.Basic
+public import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+public import OAI.LinearAlgebra.SpectralBooks.ZariskiCurve
+
+@[expose] public section
 
 /-! A four-site specialization of the two-site uncrossing operation.
 The input triangles have vertices 012 and 123. Keep only the excitation

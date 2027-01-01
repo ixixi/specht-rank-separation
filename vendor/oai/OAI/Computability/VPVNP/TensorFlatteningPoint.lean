@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.FlatteningKronecker
-import OAI.Computability.VPVNP.TensorFlatteningSum
-import OAI.Computability.VPVNP.TensorRestrictionSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.FlatteningKronecker
+public import OAI.Computability.VPVNP.TensorFlatteningSum
+public import OAI.Computability.VPVNP.TensorRestrictionSpectrum
+
+@[expose] public section
 
 /-!
 # Flattening rank as a tensor spectral point

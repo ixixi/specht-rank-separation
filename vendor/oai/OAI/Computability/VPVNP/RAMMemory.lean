@@ -1,6 +1,13 @@
-import Mathlib.Data.List.Sort
-import Mathlib.Data.Prod.Lex
-import Mathlib.Order.WithBot
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.List.Sort
+public import Mathlib.Data.Prod.Lex
+public import Mathlib.Order.WithBot
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Memory checks in the distributed RAM transcript

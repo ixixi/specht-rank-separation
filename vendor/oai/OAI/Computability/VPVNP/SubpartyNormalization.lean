@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.SubpartyEmbedding
-import OAI.Computability.VPVNP.Normalization
-import OAI.Computability.VPVNP.TensorRestrictionSemiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SubpartyEmbedding
+public import OAI.Computability.VPVNP.Normalization
+public import OAI.Computability.VPVNP.TensorRestrictionSemiring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Normalizing a spectral point on fewer parties

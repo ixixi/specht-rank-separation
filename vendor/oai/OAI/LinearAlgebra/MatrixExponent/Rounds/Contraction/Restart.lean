@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Cost
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Recovery.Run
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Cost
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Recovery.Run
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Admission fits the three boundary budgets -/
 

@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0446B
-import OAI.Computability.BorderVNP.PlaneProof.S0445
-import OAI.Computability.BorderVNP.PlaneProof.S0444
-import OAI.Computability.BorderVNP.PlaneProof.S0373
-import OAI.Computability.BorderVNP.PlaneProof.S0449
-import OAI.Computability.BorderVNP.PlaneProof.S0421
-import OAI.Computability.BorderVNP.PlaneProof.S0408
-import OAI.Computability.BorderVNP.PlaneProof.S0410B
-import OAI.Computability.BorderVNP.PlaneProof.S0448
-import OAI.Computability.BorderVNP.PlaneProof.S0399Part05
-import OAI.Computability.BorderVNP.PlaneProof.S0446
-import OAI.Computability.BorderVNP.PlaneProof.S0273
-import OAI.Computability.BorderVNP.PlaneProof.S0447
-import OAI.Computability.BorderVNP.PlaneProof.S0316
+public import OAI.Computability.BorderVNP.PlaneProof.S0446B
+public import OAI.Computability.BorderVNP.PlaneProof.S0445
+public import OAI.Computability.BorderVNP.PlaneProof.S0444
+public import OAI.Computability.BorderVNP.PlaneProof.S0373
+public import OAI.Computability.BorderVNP.PlaneProof.S0449
+public import OAI.Computability.BorderVNP.PlaneProof.S0421
+public import OAI.Computability.BorderVNP.PlaneProof.S0408
+public import OAI.Computability.BorderVNP.PlaneProof.S0410B
+public import OAI.Computability.BorderVNP.PlaneProof.S0448
+public import OAI.Computability.BorderVNP.PlaneProof.S0399Part05
+public import OAI.Computability.BorderVNP.PlaneProof.S0446
+public import OAI.Computability.BorderVNP.PlaneProof.S0273
+public import OAI.Computability.BorderVNP.PlaneProof.S0447
+public import OAI.Computability.BorderVNP.PlaneProof.S0316
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

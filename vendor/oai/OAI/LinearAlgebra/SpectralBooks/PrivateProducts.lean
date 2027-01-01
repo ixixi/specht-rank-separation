@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ClassComparison
-import OAI.LinearAlgebra.SpectralBooks.BookRaw
-import OAI.LinearAlgebra.SpectralBooks.StretchProducts
-import OAI.LinearAlgebra.SpectralBooks.TrivialSlots
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ClassComparison
+public import OAI.LinearAlgebra.SpectralBooks.BookRaw
+public import OAI.LinearAlgebra.SpectralBooks.StretchProducts
+public import OAI.LinearAlgebra.SpectralBooks.TrivialSlots
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Private products in the proof of doubling
 

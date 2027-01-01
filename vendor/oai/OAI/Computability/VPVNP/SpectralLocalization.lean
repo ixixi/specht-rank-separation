@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.SpectralLocalizationCone
-import OAI.Computability.VPVNP.SpectralLocalizationRing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralLocalizationCone
+public import OAI.Computability.VPVNP.SpectralLocalizationRing
+
+@[expose] public section
 
 /-!
 # Clearing spectral comparison in the tensor semiring

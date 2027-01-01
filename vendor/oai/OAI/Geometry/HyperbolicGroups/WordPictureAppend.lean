@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.FaceSplice
-import OAI.Geometry.HyperbolicGroups.BoundarySplice
-import OAI.Geometry.HyperbolicGroups.WordPicture
-import OAI.Geometry.HyperbolicGroups.PictureSum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.FaceSplice
+public import OAI.Geometry.HyperbolicGroups.BoundarySplice
+public import OAI.Geometry.HyperbolicGroups.WordPicture
+public import OAI.Geometry.HyperbolicGroups.PictureSum
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeSortGatherPreserve
-import OAI.Computability.VPVNP.RAMTapeBoundaryDecision
-import OAI.Computability.VPVNP.StructuredStackLoop
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortGatherPreserve
+public import OAI.Computability.VPVNP.RAMTapeBoundaryDecision
+public import OAI.Computability.VPVNP.StructuredStackLoop
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fetching comparison operands at one physical sorting row

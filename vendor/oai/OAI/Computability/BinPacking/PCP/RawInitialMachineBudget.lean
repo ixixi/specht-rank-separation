@@ -1,8 +1,15 @@
-import Mathlib.Algebra.Polynomial.Eval.Defs
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
-import OAI.Computability.BinPacking.PCP.RawInitialPredicate
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import OAI.Computability.BinPacking.PCP.RawInitialPredicate
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

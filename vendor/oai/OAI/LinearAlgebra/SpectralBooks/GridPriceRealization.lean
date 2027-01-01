@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.FinitePriceSpace
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionTower
-import OAI.LinearAlgebra.SpectralBooks.GridPriceSelection
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FinitePriceSpace
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+public import OAI.LinearAlgebra.SpectralBooks.GridPriceSelection
+
+@[expose] public section
 
 /-! # Realizing the selected grid prices as metric spaces
 

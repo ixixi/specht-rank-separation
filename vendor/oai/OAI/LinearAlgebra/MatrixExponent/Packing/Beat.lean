@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
-import OAI.LinearAlgebra.MatrixExponent.Packing.TetherHost
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Hard
-import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
-import Mathlib.Data.Nat.Log
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
+public import OAI.LinearAlgebra.MatrixExponent.Packing.TetherHost
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Hard
+public import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
+public import Mathlib.Data.Nat.Log
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Quantitative reduction bounds for one subround and one reset -/
 

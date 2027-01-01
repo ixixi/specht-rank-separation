@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Degeneration
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.DotsPower
-import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialFiltrationFamily
-import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialSectorFamily
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Degeneration
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.DotsPower
+public import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialFiltrationFamily
+public import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialSectorFamily
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

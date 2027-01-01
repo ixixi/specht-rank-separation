@@ -1,14 +1,21 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Combinatorics.Hall.Finite
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
-import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
-import OAI.LinearAlgebra.MatrixExponent.Spectral.CubeGadget
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Packets
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Combinatorics.Hall.Finite
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.CubeGadget
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Packets
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Algebra.Order.Floor.Semiring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Placing bundles on permutation layers

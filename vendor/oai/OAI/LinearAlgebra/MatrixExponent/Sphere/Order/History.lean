@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.Hub
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Angular
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.Hub
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Angular
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite keys for the motion history

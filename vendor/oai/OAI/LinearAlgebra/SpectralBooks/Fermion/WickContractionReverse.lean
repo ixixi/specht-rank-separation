@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContraction
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContraction
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickKernel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Reverse Laurent expansion of a truncated contraction
 

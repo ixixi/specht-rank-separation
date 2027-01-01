@@ -1,5 +1,12 @@
-import Mathlib.Computability.TuringMachine.Computable
-import OAI.Computability.BinPacking.PCP.RawInitialMachineBudget
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Computability.TuringMachine.Computable
+public import OAI.Computability.BinPacking.PCP.RawInitialMachineBudget
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

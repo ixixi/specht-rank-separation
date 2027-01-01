@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Increment
-import Mathlib.Analysis.Convex.Hull
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Increment
+public import Mathlib.Analysis.Convex.Hull
+
+@[expose] public section
 
 /-! # Bounding the price of an insertion by its price on an inner patch -/
 

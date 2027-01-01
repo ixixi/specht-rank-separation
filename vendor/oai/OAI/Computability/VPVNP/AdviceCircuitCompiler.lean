@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.AdviceCircuitProgram
-import OAI.Computability.VPVNP.BooleanTranscript
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.AdviceCircuitProgram
+public import OAI.Computability.VPVNP.BooleanTranscript
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Translating coefficient verifiers to bit-stack interpreter advice

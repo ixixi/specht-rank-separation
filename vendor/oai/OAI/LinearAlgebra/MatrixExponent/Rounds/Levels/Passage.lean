@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Stack.Mates
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Scale
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Canonical
-import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Log
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Stack.Mates
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Scale
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Canonical
+public import OAI.LinearAlgebra.MatrixExponent.Transcript.Seats
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # A short record at each station in an initial board -/
 

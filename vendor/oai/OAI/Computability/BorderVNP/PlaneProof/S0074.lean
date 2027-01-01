@@ -1,21 +1,28 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0066
-import OAI.Computability.BorderVNP.PlaneProof.S0016
-import Mathlib.Data.Prod.Lex
-import OAI.Computability.BorderVNP.PlaneProof.S0027
-import OAI.Computability.BorderVNP.PlaneProof.S0047
-import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
-import Mathlib.Topology.Metrizable.Urysohn
-import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
-import OAI.Computability.BorderVNP.PlaneProof.S0067
-import OAI.Computability.BorderVNP.PlaneProof.S0039
-import OAI.Computability.BorderVNP.PlaneProof.S0012
-import OAI.Computability.BorderVNP.PlaneProof.S0049
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import OAI.Computability.BorderVNP.PlaneProof.S0018
-import Mathlib.Data.Sigma.Order
-import Mathlib.Order.Preorder.Finite
-import OAI.Computability.BorderVNP.PlaneProof.S0004
+public import OAI.Computability.BorderVNP.PlaneProof.S0066
+public import OAI.Computability.BorderVNP.PlaneProof.S0016
+public import Mathlib.Data.Prod.Lex
+public import OAI.Computability.BorderVNP.PlaneProof.S0027
+public import OAI.Computability.BorderVNP.PlaneProof.S0047
+public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
+public import Mathlib.Topology.Metrizable.Urysohn
+public import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
+public import OAI.Computability.BorderVNP.PlaneProof.S0067
+public import OAI.Computability.BorderVNP.PlaneProof.S0039
+public import OAI.Computability.BorderVNP.PlaneProof.S0012
+public import OAI.Computability.BorderVNP.PlaneProof.S0049
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import OAI.Computability.BorderVNP.PlaneProof.S0018
+public import Mathlib.Data.Sigma.Order
+public import Mathlib.Order.Preorder.Finite
+public import OAI.Computability.BorderVNP.PlaneProof.S0004
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

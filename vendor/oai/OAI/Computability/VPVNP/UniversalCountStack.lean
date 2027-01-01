@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
-import OAI.Computability.VPVNP.StructuredStackLink
-import Mathlib.Tactic.DeriveFintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeUnaryWordValue
+public import OAI.Computability.VPVNP.StructuredStackLink
+public import Mathlib.Tactic.DeriveFintype
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Deterministic enumeration of fixed-length Boolean witnesses

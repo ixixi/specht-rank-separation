@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionCrossing
-import OAI.LinearAlgebra.SpectralBooks.Rigidity
-import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShiftedCost
-import OAI.LinearAlgebra.SpectralBooks.WireRecursion
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionCrossing
+public import OAI.LinearAlgebra.SpectralBooks.Rigidity
+public import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShiftedCost
+public import OAI.LinearAlgebra.SpectralBooks.WireRecursion
+
+@[expose] public section
 
 /-! # Curvature of geodesic spectral spaces from the integral crossing identity -/
 

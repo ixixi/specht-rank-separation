@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PrimedInputRAMLayout
-import OAI.Computability.VPVNP.RAMSiteInput
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedInputRAMLayout
+public import OAI.Computability.VPVNP.RAMSiteInput
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Full coefficient-machine inputs of the two primed groups

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Rigidity
-import OAI.LinearAlgebra.SpectralBooks.SectorTriangleMetric
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Rigidity
+public import OAI.LinearAlgebra.SpectralBooks.SectorTriangleMetric
+
+@[expose] public section
 
 /-! # The equality case of the squared midpoint inequality -/
 

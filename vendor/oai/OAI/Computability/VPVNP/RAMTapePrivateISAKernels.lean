@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapePrivateISABank
-import OAI.Computability.VPVNP.RAMTapeAddressLogLoad
-import OAI.Computability.VPVNP.RAMTapeAddressLogStore
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapePrivateISABank
+public import OAI.Computability.VPVNP.RAMTapeAddressLogLoad
+public import OAI.Computability.VPVNP.RAMTapeAddressLogStore
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Private load and store kernels in the RAM instruction bank

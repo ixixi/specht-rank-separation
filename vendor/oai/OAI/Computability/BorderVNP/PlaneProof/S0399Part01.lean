@@ -1,7 +1,11 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Isolated one source file and updated its imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0392
-import OAI.Computability.BorderVNP.PlaneProof.S0349
-import OAI.Computability.BorderVNP.PlaneProof.S0383
+public import OAI.Computability.BorderVNP.PlaneProof.S0392
+public import OAI.Computability.BorderVNP.PlaneProof.S0349
+public import OAI.Computability.BorderVNP.PlaneProof.S0383
+
+@[expose] public section
 
 section
 -- Source: OAI.Computability.BorderVNP.PackedHistoryNormalizedProcessor

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.AdviceBitLookup
-import OAI.Computability.VPVNP.AdviceCircuitProgram
-import OAI.Computability.VPVNP.StructuredStackLoop
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.AdviceBitLookup
+public import OAI.Computability.VPVNP.AdviceCircuitProgram
+public import OAI.Computability.VPVNP.StructuredStackLoop
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A fixed bit-stack interpreter for Boolean circuit advice

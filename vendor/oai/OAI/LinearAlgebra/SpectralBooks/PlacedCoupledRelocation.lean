@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Joint
-import OAI.LinearAlgebra.SpectralBooks.Prices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Joint
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+
+@[expose] public section
 
 /-! # Joint convexity for arbitrary tensors placed in a spectral space
 

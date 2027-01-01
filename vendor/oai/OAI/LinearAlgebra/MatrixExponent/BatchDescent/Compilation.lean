@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Encoded
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Strips
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Fields
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Encoding
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Rule
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Replacement
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Encoded
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Strips
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Fields
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Encoding
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Restore.Rule
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Batching all small labels in a network

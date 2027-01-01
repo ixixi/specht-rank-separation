@@ -1,7 +1,11 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.BitStackListOps
-import OAI.Computability.QuantumFactoring.BitStackDivision
-import OAI.Computability.QuantumFactoring.BitStackOptions
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.BitStackListOps
+public import OAI.Computability.QuantumFactoring.BitStackDivision
+public import OAI.Computability.QuantumFactoring.BitStackOptions
+
+@[expose] public section
 
 namespace OAI
 

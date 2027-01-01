@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.TensorSpectrum.SeparationWeights
-import OAI.LinearAlgebra.MatrixExponent.Fourier
-import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
-import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.TensorSpectrum.SeparationWeights
+public import OAI.LinearAlgebra.MatrixExponent.Fourier
+public import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
+public import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum.Separation
 

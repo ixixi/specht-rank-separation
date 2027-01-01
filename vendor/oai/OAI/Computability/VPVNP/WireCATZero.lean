@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.GeodesicExtension
-import OAI.Computability.VPVNP.SpectralCurvature
-import OAI.Computability.VPVNP.SpectralGeometry
-import OAI.Computability.VPVNP.WireCoupling
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GeodesicExtension
+public import OAI.Computability.VPVNP.SpectralCurvature
+public import OAI.Computability.VPVNP.SpectralGeometry
+public import OAI.Computability.VPVNP.WireCoupling
+
+@[expose] public section
 
 /-!
 # CAT(0) completion and the six-party wire inequality

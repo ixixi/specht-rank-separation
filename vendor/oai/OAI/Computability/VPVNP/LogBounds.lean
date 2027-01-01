@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.PolynomialBounds
-import Mathlib.Data.Nat.Log
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PolynomialBounds
+public import Mathlib.Data.Nat.Log
+
+@[expose] public section
 
 /-!
 # Polynomial bit-length bounds for natural arithmetic

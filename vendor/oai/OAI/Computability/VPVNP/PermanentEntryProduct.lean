@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.PermanentDirect
-import OAI.Computability.VPVNP.PermanentRegroup
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentDirect
+public import OAI.Computability.VPVNP.PermanentRegroup
+
+@[expose] public section
 
 /-!
 # Separating exterior ring edges from occurrence ports

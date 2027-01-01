@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.PrimeFields
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Degree
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Folding.Swap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.PrimeFields
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Degree
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Folding.Swap
+
+@[expose] public section
 
 /-!
 # The upper bound over every field

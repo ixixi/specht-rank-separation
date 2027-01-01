@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.BookFlat
-import OAI.LinearAlgebra.SpectralBooks.FlatHullDistance
-import OAI.LinearAlgebra.SpectralBooks.FlatHullEmbedding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookFlat
+public import OAI.LinearAlgebra.SpectralBooks.FlatHullDistance
+public import OAI.LinearAlgebra.SpectralBooks.FlatHullEmbedding
+
+@[expose] public section
 
 /-!
 # The Euclidean hull of a flat and a tangent point

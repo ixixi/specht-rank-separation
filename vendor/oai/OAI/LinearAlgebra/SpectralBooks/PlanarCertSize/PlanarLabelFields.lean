@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
+
+@[expose] public section
 
 /-! # Numbered darts in vertex face certificates
 

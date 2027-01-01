@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMLayout
-import OAI.Computability.VPVNP.RAMWordBounds
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fin.VecNotation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMLayout
+public import OAI.Computability.VPVNP.RAMWordBounds
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fin.VecNotation
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Binary messages of the RAM transcript

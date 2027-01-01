@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Increment
-import Mathlib.Algebra.Polynomial.Eval.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Increment
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Local diagonal specializations for the common-label increment

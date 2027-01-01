@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PriceBlowup
-import OAI.LinearAlgebra.SpectralBooks.FinitePriceSpace
-import OAI.LinearAlgebra.SpectralBooks.FiniteMetricModel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PriceBlowup
+public import OAI.LinearAlgebra.SpectralBooks.FinitePriceSpace
+public import OAI.LinearAlgebra.SpectralBooks.FiniteMetricModel
+
+@[expose] public section
 
 /-! # Finite spectral realizations on an open patch of a normed space -/
 

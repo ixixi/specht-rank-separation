@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridRoundCircuit
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CheckedRoleHeader
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridRoundCircuit
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CheckedRoleHeader
+
+@[expose] public section
 
 /-! # One arithmetic circuit for every output of a replacement round -/
 

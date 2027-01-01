@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceFamily
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceFamily
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
+
+@[expose] public section
 
 /-! # Pairing the canonical record occurrences of an old map -/
 

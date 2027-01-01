@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.TensorRestriction
-import OAI.Computability.VPVNP.TensorDistributivity
-import OAI.Computability.VPVNP.TensorUnitLaws
-import OAI.Computability.VPVNP.WireSpectrum
-import OAI.Computability.VPVNP.SpectralLocalizationCone
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TensorRestriction
+public import OAI.Computability.VPVNP.TensorDistributivity
+public import OAI.Computability.VPVNP.TensorUnitLaws
+public import OAI.Computability.VPVNP.WireSpectrum
+public import OAI.Computability.VPVNP.SpectralLocalizationCone
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The restriction semiring on a finite party set

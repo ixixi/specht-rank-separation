@@ -1,4 +1,8 @@
-import OAI.Geometry.HyperbolicGroups.MetricProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.MetricProduct
+
+@[expose] public section
 
 /-! # Completeness of the countable pointed ultralimit
 

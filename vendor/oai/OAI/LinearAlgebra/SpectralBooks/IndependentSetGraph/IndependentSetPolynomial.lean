@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import Mathlib.Data.Fintype.EquivFin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /-! # Independent-set polynomials and their projections
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Shorten
-import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Shorten
+public import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
+
+@[expose] public section
 
 /-! # Passing to normalized rates in the shifted crossing
 

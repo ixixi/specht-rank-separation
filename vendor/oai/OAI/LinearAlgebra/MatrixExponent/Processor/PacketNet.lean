@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
-import OAI.LinearAlgebra.MatrixExponent.Control.Named
-import OAI.LinearAlgebra.MatrixExponent.Install.Products
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
-import OAI.LinearAlgebra.MatrixExponent.Processor.Guard
-import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
+public import OAI.LinearAlgebra.MatrixExponent.Control.Named
+public import OAI.LinearAlgebra.MatrixExponent.Install.Products
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Guard
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

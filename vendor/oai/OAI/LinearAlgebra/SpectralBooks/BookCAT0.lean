@@ -1,6 +1,13 @@
-import OAI.Geometry.IntegralFillings.Geometry.Comparison
-import OAI.LinearAlgebra.SpectralBooks.FacetCube
-import Mathlib.Analysis.Convex.Strong
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.IntegralFillings.Geometry.Comparison
+public import OAI.LinearAlgebra.SpectralBooks.FacetCube
+public import Mathlib.Analysis.Convex.Strong
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Geodesic uniqueness and squared-distance convexity on the doubled cubes

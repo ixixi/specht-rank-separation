@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Push
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Push
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+
+@[expose] public section
 
 /-! # A uniform dyadic format for finite-site tensors
 

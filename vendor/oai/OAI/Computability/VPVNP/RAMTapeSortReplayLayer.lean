@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSortReplayRow
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsModel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortReplayRow
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsModel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # One materialized sorting layer agrees with the checked RAM replay
 

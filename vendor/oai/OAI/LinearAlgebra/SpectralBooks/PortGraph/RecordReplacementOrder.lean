@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+
+@[expose] public section
 
 /-! # Numbered old patch inputs and the stub names in polygon order -/
 

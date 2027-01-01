@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+
+@[expose] public section
 
 /-! # Determining a sphere measure from half-line projections -/
 

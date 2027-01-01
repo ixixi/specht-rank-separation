@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeSortBoundary
-import OAI.Computability.VPVNP.RAMTapeSortLayerDispatch
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsPorts
-import OAI.Computability.VPVNP.RAMTapeSortSchedule
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortBoundary
+public import OAI.Computability.VPVNP.RAMTapeSortLayerDispatch
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsPorts
+public import OAI.Computability.VPVNP.RAMTapeSortSchedule
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Registers shared by the boundary moves and row traversal of a sorting stage
 

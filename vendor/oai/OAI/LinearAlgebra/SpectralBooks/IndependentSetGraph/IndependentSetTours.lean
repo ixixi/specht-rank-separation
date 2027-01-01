@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.RootedHamiltonian
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.TourMarkerCancellation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.RootedHamiltonian
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.TourMarkerCancellation
+
+@[expose] public section
 
 /-! # The option-and-marker graph projects onto Hamiltonian cycle
 

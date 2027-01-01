@@ -1,6 +1,10 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
-import Mathlib.Data.Finset.Piecewise
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+public import Mathlib.Data.Finset.Piecewise
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Independent endpoint choices in placement interpolation
 

@@ -1,5 +1,9 @@
-import Mathlib.Topology.MetricSpace.Pseudo.Defs
-import Mathlib.Data.Finset.Lattice.Fold
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Data.Finset.Lattice.Fold
+
+@[expose] public section
 
 /-!
 # Distances in the union of midpoint extensions

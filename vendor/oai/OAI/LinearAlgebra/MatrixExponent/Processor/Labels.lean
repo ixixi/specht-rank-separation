@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Install.ControlWeight
-import OAI.LinearAlgebra.MatrixExponent.Install.Products
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortBack
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Add
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Install.ControlWeight
+public import OAI.LinearAlgebra.MatrixExponent.Install.Products
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortBack
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Add
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.AlphabetCode
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Products of weights on disjoint sets of named bits -/

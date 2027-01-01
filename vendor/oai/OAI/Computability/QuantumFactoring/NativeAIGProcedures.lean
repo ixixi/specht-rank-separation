@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.BitStackListIndex
-import OAI.Computability.QuantumFactoring.BitStackListLength
-import OAI.Computability.QuantumFactoring.NativeAIGModel
-import OAI.Computability.QuantumFactoring.BitStackAssociation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.BitStackListIndex
+public import OAI.Computability.QuantumFactoring.BitStackListLength
+public import OAI.Computability.QuantumFactoring.NativeAIGModel
+public import OAI.Computability.QuantumFactoring.BitStackAssociation
+
+@[expose] public section
 
 namespace OAI
 

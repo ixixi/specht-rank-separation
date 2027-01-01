@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Update
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Update
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A fixed number of waves independent of the host size

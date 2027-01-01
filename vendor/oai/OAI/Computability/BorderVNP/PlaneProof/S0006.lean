@@ -1,27 +1,34 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import Mathlib.Data.List.Basic
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Finset.Max
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.MeasureTheory.Measure.Portmanteau
-import Mathlib.MeasureTheory.Group.Action
-import Mathlib.Topology.Algebra.ConstMulAction
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Data.Nat.Log
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import Mathlib.Data.List.FinRange
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Nat.Cast.Field
-import Mathlib.Data.Rat.BigOperators
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+public import Mathlib.Data.List.Basic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+public import Mathlib.MeasureTheory.Group.Action
+public import Mathlib.Topology.Algebra.ConstMulAction
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Data.Nat.Log
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Nat.Cast.Field
+public import Mathlib.Data.Rat.BigOperators
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Width
-import OAI.LinearAlgebra.SpectralBooks.GaussianAbsolute
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Width
+public import OAI.LinearAlgebra.SpectralBooks.GaussianAbsolute
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Gaussian mean width of segments and triangles -/
 

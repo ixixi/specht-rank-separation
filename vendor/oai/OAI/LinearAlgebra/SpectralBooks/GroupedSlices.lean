@@ -1,4 +1,8 @@
-import Mathlib.LinearAlgebra.Basis.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.LinearAlgebra.Basis.Defs
+
+@[expose] public section
 
 /-!
 # Changing the grouped site to a basis of slices

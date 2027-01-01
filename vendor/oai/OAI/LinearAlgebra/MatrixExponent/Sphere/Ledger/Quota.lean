@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Shows
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Debit.Legs
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Proof.Initial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Debit.Legs
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Proof.Initial
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Counting linked spans and exterior pins at one station -/
 

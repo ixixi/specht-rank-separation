@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.TallyStacks
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TallyStacks
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Computing the triangular sorting-layer count on unary stacks

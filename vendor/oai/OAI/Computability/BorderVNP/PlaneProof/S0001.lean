@@ -1,15 +1,22 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
-import OAI.Computability.VPVNP.RAMTapeWord
-import OAI.Computability.VPVNP.StructuredStackTotal
-import OAI.Computability.VPVNP.ChoiceWitness
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.Order.Group.Unbundled.Int
-import Mathlib.Algebra.Order.Ring.Int
-import OAI.Computability.VPVNP.SliceArithmeticCallClear
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.RAMBuckets
-import Mathlib.Algebra.BigOperators.Group.List.Basic
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.VPVNP.RAMTapeWord
+public import OAI.Computability.VPVNP.StructuredStackTotal
+public import OAI.Computability.VPVNP.ChoiceWitness
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.Order.Group.Unbundled.Int
+public import Mathlib.Algebra.Order.Ring.Int
+public import OAI.Computability.VPVNP.SliceArithmeticCallClear
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.RAMBuckets
+public import Mathlib.Algebra.BigOperators.Group.List.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

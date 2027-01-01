@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PatchIncrement
-import OAI.LinearAlgebra.SpectralBooks.WidthPartition
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PatchIncrement
+public import OAI.LinearAlgebra.SpectralBooks.WidthPartition
+
+@[expose] public section
 
 /-!
 # Local comparison at a site of a convex Euclidean patch

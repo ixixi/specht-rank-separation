@@ -1,19 +1,26 @@
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.RingTheory.Valuation.LocalSubring
-import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
-import OAI.LinearAlgebra.MatrixExponent.Spectrum.Comparison
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Model
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.Algebra.MvPolynomial.Monad
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
-import Mathlib.Algebra.Polynomial.Roots
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
-import Mathlib.Algebra.BigOperators.Fin
-import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.WeightedModel
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.RingTheory.Valuation.LocalSubring
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
+public import OAI.LinearAlgebra.MatrixExponent.Spectrum.Comparison
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Model
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.Algebra.MvPolynomial.Monad
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
+public import Mathlib.Algebra.Polynomial.Roots
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
+public import Mathlib.Algebra.BigOperators.Fin
+public import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.WeightedModel
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 universe u
 

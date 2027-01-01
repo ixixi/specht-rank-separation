@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.State
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Guard
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Prefix
-import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Radius
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.State
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Guard
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Prefix
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Radius
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The opposite end of an emitted wire

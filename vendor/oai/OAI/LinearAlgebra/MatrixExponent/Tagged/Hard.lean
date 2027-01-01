@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Tags
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Tags
+
+@[expose] public section
 
 /-! # Power-of-logarithm lower bound for verifying one permutation -/
 

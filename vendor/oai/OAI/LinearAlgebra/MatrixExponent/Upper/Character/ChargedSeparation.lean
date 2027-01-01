@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Degeneration
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.DirectSum
-import OAI.LinearAlgebra.MatrixExponent.Upper.Separation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Degeneration
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.DirectSum
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Separation
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

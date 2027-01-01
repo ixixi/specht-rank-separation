@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.SpectralTangentRay
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralTangentRay
+
+@[expose] public section
 
 /-! # Opposite rays in the spectral tangent space
 

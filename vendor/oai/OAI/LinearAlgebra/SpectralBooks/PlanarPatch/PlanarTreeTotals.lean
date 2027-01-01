@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
+
+@[expose] public section
 
 /-! # Certifying totals and preorder labels by parent and child equations
 

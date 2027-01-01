@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.ParseOracleResources
-import OAI.Computability.VPVNP.LiveHeaderBits
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseOracleResources
+public import OAI.Computability.VPVNP.LiveHeaderBits
+
+@[expose] public section
 
 /-!
 # Gates and bit addresses of the joint scalar query

@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.RAMProgram
-import OAI.Computability.VPVNP.RAMTapeStacks
-import OAI.Computability.VPVNP.RAMTapeWordMulValue
-import Mathlib.Tactic.DeriveFintype
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMProgram
+public import OAI.Computability.VPVNP.RAMTapeStacks
+public import OAI.Computability.VPVNP.RAMTapeWordMulValue
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed bit-stack control for word multiplication

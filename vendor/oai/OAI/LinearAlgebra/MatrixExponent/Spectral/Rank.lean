@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
-import Mathlib.Logic.Equiv.Prod
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Logic.Equiv.Fin.Basic
-import OAI.LinearAlgebra.MatrixExponent.Prices.Padding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
+public import Mathlib.Logic.Equiv.Prod
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Padding
+
+@[expose] public section
 
 /-!
 # Adding trivial sites and closing them with local covectors

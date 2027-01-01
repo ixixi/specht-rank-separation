@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordContourReturnForest
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
-import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnWord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordContourReturnForest
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnWord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # First return of a numbered record in assembly coordinates
 

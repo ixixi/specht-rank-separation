@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTemplate
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedNetwork
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmall
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTemplate
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedNetwork
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmall
+
+@[expose] public section
 
 /-! # Padded local tables on the tree selected by a patch record -/
 

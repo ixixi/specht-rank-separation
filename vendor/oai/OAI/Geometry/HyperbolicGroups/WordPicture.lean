@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureEuler
-import OAI.Geometry.HyperbolicGroups.PictureMirror
-import OAI.Geometry.HyperbolicGroups.WordDisk
-import OAI.Geometry.HyperbolicGroups.BoundaryList
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureEuler
+public import OAI.Geometry.HyperbolicGroups.PictureMirror
+public import OAI.Geometry.HyperbolicGroups.WordDisk
+public import OAI.Geometry.HyperbolicGroups.BoundaryList
+
+@[expose] public section
 
 namespace OAI
 

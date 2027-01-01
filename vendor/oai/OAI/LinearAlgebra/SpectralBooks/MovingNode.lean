@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.MovingTensor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.MovingTensor
+
+@[expose] public section
 
 /-! # The normalized log price at an exterior splitting node
 

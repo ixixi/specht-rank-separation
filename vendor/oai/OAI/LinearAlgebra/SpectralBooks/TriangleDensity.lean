@@ -1,9 +1,16 @@
-import Mathlib.Probability.Distributions.Gaussian.Multivariate
-import Mathlib.RingTheory.Polynomial.Hermite.Gaussian
-import Mathlib.Probability.Distributions.Gaussian.Fernique
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Calculus.Deriv.Abs
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.RingTheory.Polynomial.Hermite.Gaussian
+public import Mathlib.Probability.Distributions.Gaussian.Fernique
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Calculus.Deriv.Abs
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Gaussian smoothing of the absolute projections in the triangle-density argument -/
 

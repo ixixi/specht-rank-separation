@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Prices.Space
-import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
-import Mathlib.Algebra.Group.Subgroup.Pointwise
-import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
+public import Mathlib.Algebra.Group.Subgroup.Pointwise
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

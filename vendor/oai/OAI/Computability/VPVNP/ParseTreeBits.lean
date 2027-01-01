@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.ParseEventBounds
-import OAI.Computability.VPVNP.ParseIncidence
-import OAI.Computability.VPVNP.ParseEventValidity
-import OAI.Computability.VPVNP.ParseIncidenceCNF
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseEventBounds
+public import OAI.Computability.VPVNP.ParseIncidence
+public import OAI.Computability.VPVNP.ParseEventValidity
+public import OAI.Computability.VPVNP.ParseIncidenceCNF
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Parsimonious Boolean encoding of an ordered parse
 

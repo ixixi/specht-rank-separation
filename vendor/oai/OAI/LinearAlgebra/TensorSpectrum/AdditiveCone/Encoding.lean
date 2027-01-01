@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.TensorSpectrum.Additive.Finite
-import OAI.LinearAlgebra.TensorSpectrum.AdditiveCone.Stable
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.EquivFin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Additive.Finite
+public import OAI.LinearAlgebra.TensorSpectrum.AdditiveCone.Stable
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /-!
 # From absence of additive states to an actual catalyst

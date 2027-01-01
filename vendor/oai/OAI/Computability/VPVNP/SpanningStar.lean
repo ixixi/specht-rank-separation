@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.WireSpectrum
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Data.Finset.CastCard
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireSpectrum
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Data.Finset.CastCard
+
+@[expose] public section
 
 /-! # Diameter of a spectral configuration on all parties
 

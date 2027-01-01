@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.ProfileShortening
-import OAI.Computability.BorderVNP.CrossingNormalization
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ProfileShortening
+public import OAI.Computability.BorderVNP.CrossingNormalization
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! Convert the original crossing's explicit selectors and shared wire strings to
 the companion's paid identity at the original block width. -/

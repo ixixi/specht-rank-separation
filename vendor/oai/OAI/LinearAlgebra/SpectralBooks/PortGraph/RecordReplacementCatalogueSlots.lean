@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardMap
+
+@[expose] public section
 
 /-! # Agreement of the forward and local port tests on the record catalogue -/
 

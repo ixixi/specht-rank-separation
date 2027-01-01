@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.BookRaw
-import OAI.LinearAlgebra.SpectralBooks.StretchProducts
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
-import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookRaw
+public import OAI.LinearAlgebra.SpectralBooks.StretchProducts
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+public import OAI.LinearAlgebra.SpectralBooks.TensorSemiring
+
+@[expose] public section
 
 /-! # Identifying the common book diagonal with the full diagonal on its sites -/
 

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Counter
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Counter
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Uniqueness of the guessed multiplicities and their product -/

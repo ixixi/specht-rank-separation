@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Group.Equiv.Basic
-import Mathlib.Data.Fintype.Card
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Group.Equiv.Basic
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-!
 # Indexed directed regular wire graphs

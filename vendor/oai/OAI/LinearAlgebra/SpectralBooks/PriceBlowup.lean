@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
-import OAI.LinearAlgebra.SpectralBooks.PriceLimit
-import OAI.LinearAlgebra.SpectralBooks.ConcreteSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
+public import OAI.LinearAlgebra.SpectralBooks.PriceLimit
+public import OAI.LinearAlgebra.SpectralBooks.ConcreteSpectrum
+
+@[expose] public section
 
 /-!
 # Spectral prices on metric blowups

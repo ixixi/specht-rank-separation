@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.ShiftedPairing
-import OAI.Computability.VPVNP.StateCount
-import Lemmata.FockCircuits.FiniteIdentity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ShiftedPairing
+public import OAI.Computability.VPVNP.StateCount
+public import Lemmata.FockCircuits.FiniteIdentity
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Dimensions of the two wires in the shifted crossing

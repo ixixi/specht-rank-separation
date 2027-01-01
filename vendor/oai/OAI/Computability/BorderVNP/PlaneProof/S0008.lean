@@ -1,30 +1,37 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.RingTheory.Localization.FractionRing
-import Mathlib.RingTheory.MvPolynomial.Ideal
-import Mathlib.RingTheory.Ideal.Quotient.Operations
-import Mathlib.Tactic
-import Mathlib.LinearAlgebra.Matrix.Transvection
-import Mathlib.Algebra.CharP.Lemmas
-import Mathlib.Algebra.Ring.GeomSum
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.Algebra.Polynomial.Degree.Lemmas
-import OAI.Computability.VPVNP.ProjectionClosure
-import Mathlib.Algebra.Polynomial.Bivariate
-import Mathlib.Algebra.Polynomial.BigOperators
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Algebra.Polynomial.Eval.Defs
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Set.Finite.Basic
-import Mathlib.Algebra.Polynomial.Derivative
-import Mathlib.Algebra.Polynomial.Div
-import Mathlib.Algebra.CharP.Basic
-import OAI.Computability.VPVNP.ShiftedCrossing
-import OAI.Computability.VPVNP.StateCount
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.RingTheory.Localization.FractionRing
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.Tactic
+public import Mathlib.LinearAlgebra.Matrix.Transvection
+public import Mathlib.Algebra.CharP.Lemmas
+public import Mathlib.Algebra.Ring.GeomSum
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.Algebra.Polynomial.Degree.Lemmas
+public import OAI.Computability.VPVNP.ProjectionClosure
+public import Mathlib.Algebra.Polynomial.Bivariate
+public import Mathlib.Algebra.Polynomial.BigOperators
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Algebra.MvPolynomial.Degrees
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Set.Finite.Basic
+public import Mathlib.Algebra.Polynomial.Derivative
+public import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.Algebra.CharP.Basic
+public import OAI.Computability.VPVNP.ShiftedCrossing
+public import OAI.Computability.VPVNP.StateCount
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

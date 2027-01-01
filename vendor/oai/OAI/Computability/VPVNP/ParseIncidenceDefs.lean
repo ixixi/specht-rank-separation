@@ -1,4 +1,8 @@
-import Mathlib.Data.Finset.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Basic
+
+@[expose] public section
 
 /-! # Local incidence conditions for ordered grammar parses
 

@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeCeilLog
-import OAI.Computability.VPVNP.RAMTapeSortOffsets
-import OAI.Computability.VPVNP.RAMTapeSortSchedule
-import OAI.Computability.VPVNP.RAMTapeValidatorSetup
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeCeilLog
+public import OAI.Computability.VPVNP.RAMTapeSortOffsets
+public import OAI.Computability.VPVNP.RAMTapeSortSchedule
+public import OAI.Computability.VPVNP.RAMTapeValidatorSetup
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Preparing the bitonic sorter from the site's public registers
 

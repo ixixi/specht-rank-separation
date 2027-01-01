@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PermanentEquality
-import OAI.Computability.VPVNP.PermanentFactors
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentEquality
+public import OAI.Computability.VPVNP.PermanentFactors
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Coefficient of a product of equality gadgets

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
-import OAI.LinearAlgebra.MatrixExponent.Processor.DispatchSize
-import OAI.LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Labels
+public import OAI.LinearAlgebra.MatrixExponent.Processor.DispatchSize
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Numbering a pair's virtual bits by whole channels -/
 

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortNetwork
-import Mathlib.Logic.Relation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortNetwork
+public import Mathlib.Logic.Relation
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Pinning a connected rooted port graph by local names

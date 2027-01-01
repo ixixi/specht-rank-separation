@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.LinearNormalizationDimension
-import OAI.Computability.VPVNP.LinearNormalizationStep
-import OAI.Computability.VPVNP.LinearNormalizationTower
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.LinearNormalizationDimension
+public import OAI.Computability.VPVNP.LinearNormalizationStep
+public import OAI.Computability.VPVNP.LinearNormalizationTower
+
+@[expose] public section
 
 /-!
 # Noether normalization by linear combinations of specified generators

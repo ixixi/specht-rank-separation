@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.AffinePatch
-import OAI.LinearAlgebra.SpectralBooks.AngularWidth
-import OAI.LinearAlgebra.SpectralBooks.PatchPullback
-import OAI.LinearAlgebra.SpectralBooks.CenteredFlatLaw
-import Mathlib.Data.Finset.Preimage
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.AffinePatch
+public import OAI.LinearAlgebra.SpectralBooks.AngularWidth
+public import OAI.LinearAlgebra.SpectralBooks.PatchPullback
+public import OAI.LinearAlgebra.SpectralBooks.CenteredFlatLaw
+public import Mathlib.Data.Finset.Preimage
+
+@[expose] public section
 
 /-! # The flat diagonal law on an arbitrary convex Euclidean patch -/
 

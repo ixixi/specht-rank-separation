@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundIdentity
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementCatalogueCircuit
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridAllFamilies
-import OAI.LinearAlgebra.SpectralBooks.TreeProfileShortening
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetHardness
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundIdentity
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementCatalogueCircuit
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridAllFamilies
+public import OAI.LinearAlgebra.SpectralBooks.TreeProfileShortening
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetHardness
+
+@[expose] public section
 
 /-! # Uniform planar compression and the independent-set obstruction to the tree case
 

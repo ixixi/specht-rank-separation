@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordPeeling
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.NoPlaneChordPacket
-import OAI.LinearAlgebra.SpectralBooks.StraighteningCount
-import OAI.LinearAlgebra.SpectralBooks.ClassComparison
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordPeeling
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.NoPlaneChordPacket
+public import OAI.LinearAlgebra.SpectralBooks.StraighteningCount
+public import OAI.LinearAlgebra.SpectralBooks.ClassComparison
+
+@[expose] public section
 
 /-!
 # Straightening a graph of wires in cyclic order

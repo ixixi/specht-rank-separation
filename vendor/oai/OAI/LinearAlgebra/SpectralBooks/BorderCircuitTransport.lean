@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.BorderCircuitShapes
-import OAI.LinearAlgebra.SpectralBooks.BorderBaseChange
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BorderCircuitShapes
+public import OAI.LinearAlgebra.SpectralBooks.BorderBaseChange
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Scalar extension for degree-component border circuits -/
 

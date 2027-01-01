@@ -1,6 +1,13 @@
-import Mathlib.Data.Finset.Lattice.Fold
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Exterior splitting of a many-index endpoint price table
 

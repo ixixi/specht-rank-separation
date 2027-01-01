@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMap
-import OAI.Geometry.HyperbolicGroups.BFSTree
-import OAI.Geometry.HyperbolicGroups.TreeSubpairingLift
-import OAI.Geometry.HyperbolicGroups.PictureRadiusSeparator
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMap
+public import OAI.Geometry.HyperbolicGroups.BFSTree
+public import OAI.Geometry.HyperbolicGroups.TreeSubpairingLift
+public import OAI.Geometry.HyperbolicGroups.PictureRadiusSeparator
+
+@[expose] public section
 
 namespace OAI
 

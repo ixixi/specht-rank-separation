@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionCutoff
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionTensor
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionScales
-import OAI.LinearAlgebra.SpectralBooks.Fermion.PascalInverse
-import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenLimits
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionCutoff
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionTensor
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionScales
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.PascalInverse
+public import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenLimits
+
+@[expose] public section
 
 /-! # From the integral field identity to the shifted crossing over every field -/
 

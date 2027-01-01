@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapeInput
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.RAMTapeNamed
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInput
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.RAMTapeNamed
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Sequencing input measurement, public parameters and field parsing

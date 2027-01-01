@@ -1,8 +1,12 @@
-import OAI.Computability.VPVNP.RAMClock
-import OAI.Computability.VPVNP.Compression
-import OAI.Computability.VPVNP.CompressionParameters
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Analysis.Asymptotics.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMClock
+public import OAI.Computability.VPVNP.Compression
+public import OAI.Computability.VPVNP.CompressionParameters
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Asymptotics.Defs
+
+@[expose] public section
 
 /-!
 # Communication budgets for a compressed pair of groups

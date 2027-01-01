@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Gaps
-import Mathlib.Algebra.MvPolynomial.Equiv
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Jacobian
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Cuts
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Ray
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Algebra.MvPolynomial.Rename
-import Mathlib.Algebra.MvPolynomial.Funext
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Gaps
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Jacobian
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Cuts
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Ray
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.MvPolynomial.Rename
+public import Mathlib.Algebra.MvPolynomial.Funext
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 universe u
 

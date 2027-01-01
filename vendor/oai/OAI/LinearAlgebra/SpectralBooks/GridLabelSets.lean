@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPlacementWidth
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPlacementWidth
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The occupied labels for the private and joint doubled-grid tensors -/
 

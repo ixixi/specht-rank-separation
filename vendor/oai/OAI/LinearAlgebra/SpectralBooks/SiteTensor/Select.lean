@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Identity
-import OAI.LinearAlgebra.SpectralBooks.Prices
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Identity
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.WireProduct
+
+@[expose] public section
 
 /-! # Following a nonzero child of an exterior split
 

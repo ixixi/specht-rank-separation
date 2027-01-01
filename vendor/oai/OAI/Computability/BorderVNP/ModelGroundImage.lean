@@ -1,5 +1,12 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Updated imports for grouped proofs. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0053
+public import OAI.Computability.BorderVNP.PlaneProof.S0053
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Border size using circuits with constants in the ground field

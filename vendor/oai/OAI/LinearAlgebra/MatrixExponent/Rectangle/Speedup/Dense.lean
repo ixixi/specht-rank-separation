@@ -1,15 +1,22 @@
-import Mathlib.InformationTheory.Hamming
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Finset.Powerset
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Algebra.BigOperators.Field
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.InformationTheory.Hamming
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Finset.Powerset
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Algebra.BigOperators.Field
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Span
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

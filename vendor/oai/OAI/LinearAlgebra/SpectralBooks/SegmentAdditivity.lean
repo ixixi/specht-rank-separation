@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.Increment
-import Mathlib.Analysis.Normed.Module.Basic
-import Mathlib.Algebra.Group.Pointwise.Finset.Basic
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Increment
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Algebra.Group.Pointwise.Finset.Basic
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Adding a segment to a polytope
 

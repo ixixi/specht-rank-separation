@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteSpectrum
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteSpectrum
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+
+@[expose] public section
 
 /-! # The compact spectrum of actual finite-party tensors -/
 

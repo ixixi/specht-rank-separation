@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.IntervalPlacement
-import OAI.LinearAlgebra.SpectralBooks.IntervalWireBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IntervalPlacement
+public import OAI.LinearAlgebra.SpectralBooks.IntervalWireBounds
+
+@[expose] public section
 
 /-!
 # An interval point preserving every old tensor evaluation

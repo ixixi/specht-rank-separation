@@ -1,13 +1,20 @@
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Linarith
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Linarith
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Boundary
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Fan-in two formulas on a finite alphabet -/

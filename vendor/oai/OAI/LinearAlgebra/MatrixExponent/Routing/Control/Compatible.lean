@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Focus
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Rig
-import OAI.LinearAlgebra.MatrixExponent.Protocol.ReplayRel
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Install
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Alignment
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Replay
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Focus
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Rig
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.ReplayRel
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Install
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Alignment
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Replay
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Identifying incident charts by finite tokens

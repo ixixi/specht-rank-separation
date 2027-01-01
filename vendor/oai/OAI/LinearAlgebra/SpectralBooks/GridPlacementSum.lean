@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPlacement
-import OAI.LinearAlgebra.SpectralBooks.BookCubePrices
-import OAI.LinearAlgebra.SpectralBooks.TriangleWidth
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPlacement
+public import OAI.LinearAlgebra.SpectralBooks.BookCubePrices
+public import OAI.LinearAlgebra.SpectralBooks.TriangleWidth
+
+@[expose] public section
 
 /-! # The three original diagonal prices of a family of grid labels -/
 

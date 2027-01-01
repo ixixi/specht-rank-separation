@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.PolynomialBounds
-import OAI.Computability.VPVNP.ProjectionDegree
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PolynomialBounds
+public import OAI.Computability.VPVNP.ProjectionDegree
+
+@[expose] public section
 
 /-!
 # Closure of VP and VNP under p-projections

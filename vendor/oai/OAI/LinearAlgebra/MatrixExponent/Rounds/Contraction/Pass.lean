@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.Label
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
-import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.Label
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Volumes
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Transferring the exterior after a change of host or station -/
 

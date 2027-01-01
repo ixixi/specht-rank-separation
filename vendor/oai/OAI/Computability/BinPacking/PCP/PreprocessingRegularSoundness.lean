@@ -1,8 +1,12 @@
-import Mathlib.Data.List.FinRange
-import Mathlib.Data.List.Nodup
-import Mathlib.Data.List.ProdSigma
-import OAI.Computability.BinPacking.Expanders.ExpanderTableEnumeration
-import OAI.Computability.BinPacking.PCP.RawInitialPredicate
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Data.List.Nodup
+public import Mathlib.Data.List.ProdSigma
+public import OAI.Computability.BinPacking.Expanders.ExpanderTableEnumeration
+public import OAI.Computability.BinPacking.PCP.RawInitialPredicate
+
+@[expose] public section
 
 namespace OAI
 

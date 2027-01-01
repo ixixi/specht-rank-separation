@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Plan
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Beat.Rule
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Plan
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Beat.Rule
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The common template and label capacity for a reset -/
 

@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.PerronSimplex
-import OAI.Computability.VPVNP.LogBounds
-import OAI.Computability.VPVNP.MacaulayRows
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PerronSimplex
+public import OAI.Computability.VPVNP.LogBounds
+public import OAI.Computability.VPVNP.MacaulayRows
+
+@[expose] public section
 
 /-!
 # Bit lengths of Perron degrees and Macaulay dimensions

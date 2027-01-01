@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Travel
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Restore.Travel
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Assigning canonical slots and outlets

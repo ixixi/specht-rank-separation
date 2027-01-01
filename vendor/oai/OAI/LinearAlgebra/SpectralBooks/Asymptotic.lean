@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Rank
-import OAI.LinearAlgebra.SpectralBooks.Scaling
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Rank
+public import OAI.LinearAlgebra.SpectralBooks.Scaling
+
+@[expose] public section
 
 /-! # From finite height bounds to arithmetic exponents
 

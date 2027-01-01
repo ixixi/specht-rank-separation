@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.GaussianRadiusLaw
-import OAI.LinearAlgebra.SpectralBooks.StudentTail
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GaussianRadiusLaw
+public import OAI.LinearAlgebra.SpectralBooks.StudentTail
+
+@[expose] public section
 
 /-! # Student tails as probabilities of Gaussian ratios -/
 

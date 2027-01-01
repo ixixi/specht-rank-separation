@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+
+@[expose] public section
 
 /-! # Geometric closure of the rank locus in the full coefficient space -/
 

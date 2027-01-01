@@ -1,5 +1,8 @@
-import SpechtRankSeparation.Sites.TrianglePrices.Bounds
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelLimit
+module
+public import SpechtRankSeparation.Sites.TrianglePrices.Bounds
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelLimit
+
+@[expose] public section
 
 /-! Subtract the price of the diagonal returned by the four-site restriction. -/
 noncomputable section

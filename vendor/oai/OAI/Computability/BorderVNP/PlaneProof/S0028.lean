@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0017
-import Mathlib.Logic.Equiv.Sum
-import Mathlib.Algebra.Order.Floor.Div
-import Mathlib.Data.Fin.Embedding
-import OAI.Computability.BorderVNP.PlaneProof.S0012
-import OAI.Computability.BorderVNP.PlaneProof.S0015
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import OAI.Computability.BorderVNP.PlaneProof.S0004
-import Mathlib.Data.List.Sort
-import Mathlib.Data.Multiset.Sort
-import OAI.Computability.BorderVNP.PlaneProof.S0013
-import Mathlib.Data.Nat.Log
-import Mathlib.Algebra.Order.Antidiag.FinsuppEquiv
-import Mathlib.Data.Nat.Choose.Sum
+public import OAI.Computability.BorderVNP.PlaneProof.S0017
+public import Mathlib.Logic.Equiv.Sum
+public import Mathlib.Algebra.Order.Floor.Div
+public import Mathlib.Data.Fin.Embedding
+public import OAI.Computability.BorderVNP.PlaneProof.S0012
+public import OAI.Computability.BorderVNP.PlaneProof.S0015
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import OAI.Computability.BorderVNP.PlaneProof.S0004
+public import Mathlib.Data.List.Sort
+public import Mathlib.Data.Multiset.Sort
+public import OAI.Computability.BorderVNP.PlaneProof.S0013
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Algebra.Order.Antidiag.FinsuppEquiv
+public import Mathlib.Data.Nat.Choose.Sum
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

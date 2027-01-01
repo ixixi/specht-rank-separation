@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
-import OAI.LinearAlgebra.MatrixExponent.Prices.Space
-import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Data.Fin.VecNotation
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryPrices
-import OAI.LinearAlgebra.MatrixExponent.Prices.MovingForms
-import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Space
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Data.Fin.VecNotation
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryPrices
+public import OAI.LinearAlgebra.MatrixExponent.Prices.MovingForms
+public import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Compatible ordinary prices

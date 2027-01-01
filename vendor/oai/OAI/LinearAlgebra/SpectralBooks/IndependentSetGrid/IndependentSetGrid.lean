@@ -1,6 +1,13 @@
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.Data.Fintype.Pi
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Data.Fintype.Pi
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The bit-wire grid for a bipartite independent-set polynomial
 

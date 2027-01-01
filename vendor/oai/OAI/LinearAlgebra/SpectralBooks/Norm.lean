@@ -1,7 +1,11 @@
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.Analysis.InnerProductSpace.OfNorm
-import Mathlib.Analysis.Normed.Module.DoubleDual
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Analysis.InnerProductSpace.OfNorm
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! # Recovering the norm from the dual parallelogram bound -/
 

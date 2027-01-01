@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.MacaulayRows
-import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.LinearAlgebra.Basis.VectorSpace
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MacaulayRows
+public import Mathlib.FieldTheory.Finite.Basic
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+
+@[expose] public section
 
 /-!
 # Linear relations in the reduced slice algebra

@@ -1,8 +1,15 @@
-import Mathlib.Data.Set.PowersetCard
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
-import Mathlib.Order.Interval.Finset.Fin
-import Mathlib.RingTheory.Finiteness.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Set.PowersetCard
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+public import Mathlib.Order.Interval.Finset.Fin
+public import Mathlib.RingTheory.Finiteness.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The isolated minimum-weight basis in the rank query

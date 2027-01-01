@@ -1,24 +1,31 @@
-import Mathlib.Algebra.Algebra.Subalgebra.Basic
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.RingTheory.Nullstellensatz
-import Mathlib.Algebra.MvPolynomial.Funext
-import Mathlib.RingTheory.AlgebraicIndependent.Basic
-import Mathlib.RingTheory.Localization.Ideal
-import Mathlib.RingTheory.MvPolynomial.Localization
-import Mathlib.RingTheory.FiniteType
-import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-import Mathlib.RingTheory.Derivation.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Algebra.TrivSqZeroExt.Basic
-import Mathlib.RingTheory.Smooth.Field
-import Mathlib.Algebra.TrivSqZeroExt.Ideal
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.Algebra.MvPolynomial.PDeriv
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
-import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-import Mathlib.RingTheory.DedekindDomain.Dvr
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Algebra.Subalgebra.Basic
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+public import Mathlib.RingTheory.Localization.Ideal
+public import Mathlib.RingTheory.MvPolynomial.Localization
+public import Mathlib.RingTheory.FiniteType
+public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
+public import Mathlib.RingTheory.Derivation.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.RingTheory.Smooth.Field
+public import Mathlib.Algebra.TrivSqZeroExt.Ideal
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
+public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
+public import Mathlib.RingTheory.DedekindDomain.Dvr
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 universe u w
 

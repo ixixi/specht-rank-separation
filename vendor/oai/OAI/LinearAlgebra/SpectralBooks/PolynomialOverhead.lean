@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Removing polynomial overheads from tensor-power inequalities -/
 

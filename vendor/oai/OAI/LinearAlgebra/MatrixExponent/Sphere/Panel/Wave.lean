@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Finset.Card
-import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Update
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Finset.Card
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.View
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Control.Update
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Emission of a terminal configuration

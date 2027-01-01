@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.TensorSpectrum.Additive.Catalyst
-import Mathlib.Data.Quot
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Additive.Catalyst
+public import Mathlib.Data.Quot
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The stable additive group of a commutative semiring

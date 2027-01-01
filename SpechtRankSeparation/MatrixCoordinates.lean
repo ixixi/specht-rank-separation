@@ -1,6 +1,9 @@
-import SpechtRankSeparation.SpectralMatrix
-import SpechtRankSeparation.DirectSum
-import OAI.LinearAlgebra.MatrixExponent.RankCriterion
+module
+public import SpechtRankSeparation.SpectralMatrix
+public import SpechtRankSeparation.DirectSum
+public import OAI.LinearAlgebra.MatrixExponent.RankCriterion
+
+@[expose] public section
 
 /-! The coefficient equations for the square matrix product.
 Tensor powers use a cyclic third edge, while RankLE uses the output position. -/

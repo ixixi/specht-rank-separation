@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.ParseEventValidity
-import Mathlib.Data.Finset.Lattice.Fold
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseEventValidity
+public import Mathlib.Data.Finset.Lattice.Fold
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Reconstructing ordered parses from their incidence tables
 

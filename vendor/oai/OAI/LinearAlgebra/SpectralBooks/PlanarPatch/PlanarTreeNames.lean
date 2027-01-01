@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
-import OAI.LinearAlgebra.SpectralBooks.PortNetwork
-import Mathlib.Combinatorics.SimpleGraph.Metric
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
+public import OAI.LinearAlgebra.SpectralBooks.PortNetwork
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Canonical rooted tree certificates for planar port graphs
 

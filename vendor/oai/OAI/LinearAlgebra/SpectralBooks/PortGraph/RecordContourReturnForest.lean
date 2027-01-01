@@ -1,7 +1,11 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Import just the geometry lemmas used here. -/
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourForest
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
-import OAI.Geometry.HyperbolicGroups.SpectralPictureEquiv
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourForest
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+public import OAI.Geometry.HyperbolicGroups.SpectralPictureEquiv
+
+@[expose] public section
 
 /-! # The record contour on the assembled piece's port names
 

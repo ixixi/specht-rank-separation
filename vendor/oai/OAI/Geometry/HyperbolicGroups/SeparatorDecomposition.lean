@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.SeparatorRecursion
-import OAI.Geometry.HyperbolicGroups.SeparatorBudget
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.SeparatorRecursion
+public import OAI.Geometry.HyperbolicGroups.SeparatorBudget
+
+@[expose] public section
 
 namespace OAI
 

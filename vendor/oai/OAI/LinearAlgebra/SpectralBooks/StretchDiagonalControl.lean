@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.StretchPriceUpper
-import OAI.LinearAlgebra.SpectralBooks.StretchProducts
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.StretchPriceUpper
+public import OAI.LinearAlgebra.SpectralBooks.StretchProducts
+
+@[expose] public section
 
 /-! # Price of the diagonal used to control the tagged permutations -/
 

@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.Increment
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Increment
+
+@[expose] public section
 
 /-!
 # Independence across the two doubled cubes

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.DoublingTheorem
-import OAI.LinearAlgebra.SpectralBooks.PlacementPullback
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DoublingTheorem
+public import OAI.LinearAlgebra.SpectralBooks.PlacementPullback
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Doubling three lists of placements in a spectral space -/
 

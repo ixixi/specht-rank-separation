@@ -1,5 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import SpechtRankSeparation.Sites.PointAdapter
+module
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import SpechtRankSeparation.Sites.PointAdapter
+
+@[expose] public section
 
 /-! Normalized prices on equilateral placements. -/
 noncomputable section

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+
+@[expose] public section
 
 /-! # Re-extraction recovers the literal patch record
 

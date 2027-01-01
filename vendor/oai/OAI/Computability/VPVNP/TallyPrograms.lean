@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeInputParametersMultiply
-import OAI.Computability.VPVNP.RAMTapeInputParametersTriangle
-import Mathlib.Data.Fintype.Sum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInputParametersMultiply
+public import OAI.Computability.VPVNP.RAMTapeInputParametersTriangle
+public import Mathlib.Data.Fintype.Sum
+
+@[expose] public section
 
 /-!
 # Composing the fixed tally programs for the input widths

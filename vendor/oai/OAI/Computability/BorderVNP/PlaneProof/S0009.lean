@@ -1,22 +1,29 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Tactic
-import OAI.Computability.VPVNP.ShiftedCrossing
-import Lemmata.FockCircuits.Families
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import OAI.Computability.VPVNP.BooleanTranscript
-import OAI.Computability.VPVNP.HardnessWeights
-import OAI.Computability.VPVNP.MatchClauses
-import Mathlib.Algebra.Order.Ring.Nat
-import Mathlib.Tactic.GCongr
-import Mathlib.Tactic.Ring
-import Mathlib.Data.Nat.Find
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.List.Sort
-import Mathlib.Data.List.FinRange
-import Mathlib.Init
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Tactic
+public import OAI.Computability.VPVNP.ShiftedCrossing
+public import Lemmata.FockCircuits.Families
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import OAI.Computability.VPVNP.BooleanTranscript
+public import OAI.Computability.VPVNP.HardnessWeights
+public import OAI.Computability.VPVNP.MatchClauses
+public import Mathlib.Algebra.Order.Ring.Nat
+public import Mathlib.Tactic.GCongr
+public import Mathlib.Tactic.Ring
+public import Mathlib.Data.Nat.Find
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.List.Sort
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Init
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

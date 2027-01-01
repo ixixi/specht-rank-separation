@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeBoundaryRecord
-import OAI.Computability.VPVNP.RAMTapeBoundaryEnds
-import OAI.Computability.VPVNP.RAMTapeBoundaryDecision
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeBoundaryRecord
+public import OAI.Computability.VPVNP.RAMTapeBoundaryEnds
+public import OAI.Computability.VPVNP.RAMTapeBoundaryDecision
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite stack execution of the local predecessor and last-record checks

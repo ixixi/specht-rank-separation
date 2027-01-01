@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchLocality
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchLocality
+
+@[expose] public section
 
 /-! # Canonical small-boundary patch partitions of spherical port graphs -/
 

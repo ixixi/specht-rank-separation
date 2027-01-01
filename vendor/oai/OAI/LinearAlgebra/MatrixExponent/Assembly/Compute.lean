@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Vector
-import Mathlib.Data.Fintype.EquivFin
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
-import Mathlib.Data.Fintype.Option
-import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
-import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Vector
+public import Mathlib.Data.Fintype.EquivFin
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
+public import Mathlib.Data.Fintype.Option
+public import OAI.LinearAlgebra.MatrixExponent.Control.BucketNet
+public import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Navigation on a symmetric host -/
 

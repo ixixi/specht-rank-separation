@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionFactor
-import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionFactor
+public import OAI.LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
+
+@[expose] public section
 
 /-! # The two integral fermionic channels over every coefficient field -/
 

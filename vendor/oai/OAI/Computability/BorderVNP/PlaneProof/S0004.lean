@@ -1,38 +1,45 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Tactic.Linarith
-import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
-import Mathlib.Analysis.Calculus.Deriv.Slope
-import Mathlib.Tactic
-import Mathlib.Algebra.Quaternion
-import Mathlib.Data.ZMod.Basic
-import Mathlib.GroupTheory.Coset.Basic
-import Mathlib.Algebra.Group.End
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Basic.Real.Basic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Group
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Rat.Cast.Order
-import Mathlib.Algebra.Group.Hom.Defs
-import Mathlib.Tactic.Positivity
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.Analysis.Normed.Operator.Basic
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
-import Mathlib.Topology.Sequences
-import Mathlib.Analysis.Complex.UpperHalfPlane.Measure
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Algebra.Group.Action.Defs
-import Mathlib.Algebra.Group.Equiv.Basic
-import OAI.Computability.VPVNP.BooleanTranscript
-import OAI.Computability.VPVNP.JointScalarCore
-import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import Mathlib.Analysis.Calculus.Deriv.Slope
+public import Mathlib.Tactic
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.GroupTheory.Coset.Basic
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Group
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Rat.Cast.Order
+public import Mathlib.Algebra.Group.Hom.Defs
+public import Mathlib.Tactic.Positivity
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
+public import Mathlib.Topology.Sequences
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Measure
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Algebra.Group.Action.Defs
+public import Mathlib.Algebra.Group.Equiv.Basic
+public import OAI.Computability.VPVNP.BooleanTranscript
+public import OAI.Computability.VPVNP.JointScalarCore
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

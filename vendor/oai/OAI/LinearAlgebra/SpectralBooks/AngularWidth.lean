@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.TriangleWidth
-import OAI.LinearAlgebra.SpectralBooks.WidthSphere
-import OAI.Probability.Perceptron.Sphere.GaussianPolar
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TriangleWidth
+public import OAI.LinearAlgebra.SpectralBooks.WidthSphere
+public import OAI.Probability.Perceptron.Sphere.GaussianPolar
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Gaussian and spherical forms of mean width -/
 

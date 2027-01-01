@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.CopyLabelGroundField
-import OAI.LinearAlgebra.SpectralBooks.Prices
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CopyLabelGroundField
+public import OAI.LinearAlgebra.SpectralBooks.Prices
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
+
+@[expose] public section
 
 /-! # Cost of copying a label at a spectral placement
 

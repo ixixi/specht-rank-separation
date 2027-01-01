@@ -1,7 +1,14 @@
-import Mathlib.Data.List.FinRange
-import Mathlib.Tactic.DeriveFintype
-import OAI.Computability.BinPacking.Computation.MachineHorner
-import OAI.Computability.BinPacking.CookLevin.ConfigIndex
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Tactic.DeriveFintype
+public import OAI.Computability.BinPacking.Computation.MachineHorner
+public import OAI.Computability.BinPacking.CookLevin.ConfigIndex
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

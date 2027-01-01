@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+
+@[expose] public section
 
 /-! # The reconstructed assembly of a passing decorated map
 

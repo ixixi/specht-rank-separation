@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Projective
-import Mathlib.Tactic.Linarith
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Projective
+public import Mathlib.Tactic.Linarith
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Compactness for approximate projective eigenstates

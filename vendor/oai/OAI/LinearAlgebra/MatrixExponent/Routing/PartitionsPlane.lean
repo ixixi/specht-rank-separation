@@ -1,14 +1,21 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
-import Mathlib.LinearAlgebra.Projection
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import OAI.LinearAlgebra.MatrixExponent.Routing.Packets
-import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.GroupTheory.Coset.Basic
-import Mathlib.Algebra.Module.Submodule.Union
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
+public import Mathlib.LinearAlgebra.Projection
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Packets
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.GroupTheory.Coset.Basic
+public import Mathlib.Algebra.Module.Submodule.Union
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! A motion along a subspace may freely permute the auxiliary labels. -/

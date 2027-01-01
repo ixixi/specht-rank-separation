@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import Mathlib.Algebra.BigOperators.Fin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import Mathlib.Algebra.BigOperators.Fin
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Boolean circuit checking row counts

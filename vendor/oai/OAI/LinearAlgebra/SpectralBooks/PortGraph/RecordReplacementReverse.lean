@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoderIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoderIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
+
+@[expose] public section
 
 /-! # The reverse map for the checked replacement catalogue
 

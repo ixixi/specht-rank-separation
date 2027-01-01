@@ -1,14 +1,21 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.QuantumFactoring.BooleanNetworkFurther
-import OAI.Computability.VPVNP.BooleanTranscript
-import OAI.Computability.QuantumFactoring.BooleanAlgebra
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import OAI.Computability.BinPacking.CookLevin.BoundedExecution
-import OAI.Computability.FiniteCompiler.Machines
-import OAI.Computability.RationalHitting.Procedures
-import OAI.Computability.QuantumFactoring.BitStackListMapIdx
-import OAI.Computability.QuantumFactoring.BitStackListMapWith
-import OAI.Computability.QuantumFactoring.BitStackListWords
+public import OAI.Computability.QuantumFactoring.BooleanNetworkFurther
+public import OAI.Computability.VPVNP.BooleanTranscript
+public import OAI.Computability.QuantumFactoring.BooleanAlgebra
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import OAI.Computability.BinPacking.CookLevin.BoundedExecution
+public import OAI.Computability.FiniteCompiler.Machines
+public import OAI.Computability.RationalHitting.Procedures
+public import OAI.Computability.QuantumFactoring.BitStackListMapIdx
+public import OAI.Computability.QuantumFactoring.BitStackListMapWith
+public import OAI.Computability.QuantumFactoring.BitStackListWords
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

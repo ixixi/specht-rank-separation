@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.ConcreteSpectrum
-import OAI.LinearAlgebra.SpectralBooks.ClassComparison
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ConcreteSpectrum
+public import OAI.LinearAlgebra.SpectralBooks.ClassComparison
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Old tensor prices after contracting a new party

@@ -1,4 +1,8 @@
-import OAI.Computability.RationalHitting.Tabulation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.RationalHitting.Tabulation
+
+@[expose] public section
 
 namespace OAI
 

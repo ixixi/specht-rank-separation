@@ -1,21 +1,28 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import OAI.Computability.BorderVNP.PlaneProof.S0013
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.LinearAlgebra.Basis.Defs
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Algebra.MonoidAlgebra.Module
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.Algebra.MonoidAlgebra.Lift
-import OAI.Computability.BorderVNP.ModelGateExtension
-import OAI.Computability.VPVNP.CircuitSize
-import Mathlib.Data.Nat.Size
-import OAI.Computability.BorderVNP.PlaneProof.S0015
-import OAI.Computability.VPVNP.RAMSerialization
-import Mathlib.Data.Fin.VecNotation
-import OAI.Computability.BorderVNP.PlaneProof.S0012
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import OAI.Computability.BorderVNP.PlaneProof.S0013
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.LinearAlgebra.Basis.Defs
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.Algebra.MonoidAlgebra.Module
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.Algebra.MonoidAlgebra.Lift
+public import OAI.Computability.BorderVNP.ModelGateExtension
+public import OAI.Computability.VPVNP.CircuitSize
+public import Mathlib.Data.Nat.Size
+public import OAI.Computability.BorderVNP.PlaneProof.S0015
+public import OAI.Computability.VPVNP.RAMSerialization
+public import Mathlib.Data.Fin.VecNotation
+public import OAI.Computability.BorderVNP.PlaneProof.S0012
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

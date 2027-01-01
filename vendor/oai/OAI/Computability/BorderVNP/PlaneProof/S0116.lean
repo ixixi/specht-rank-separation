@@ -1,17 +1,24 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0107
-import OAI.Computability.BorderVNP.PlaneProof.S0088
-import OAI.Computability.BorderVNP.PlaneProof.S0080
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.StructuredStackLoop
-import OAI.Computability.BorderVNP.PlaneProof.S0077
-import OAI.Computability.BorderVNP.PlaneProof.S0030
-import OAI.Computability.BorderVNP.PlaneProof.S0085
-import OAI.Computability.VPVNP.VerifierMachineSplice
-import OAI.Computability.BorderVNP.PlaneProof.S0090
-import OAI.Computability.RationalHitting.UnaryArithmetic
-import Mathlib.Data.Nat.Bitwise
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0107
+public import OAI.Computability.BorderVNP.PlaneProof.S0088
+public import OAI.Computability.BorderVNP.PlaneProof.S0080
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.StructuredStackLoop
+public import OAI.Computability.BorderVNP.PlaneProof.S0077
+public import OAI.Computability.BorderVNP.PlaneProof.S0030
+public import OAI.Computability.BorderVNP.PlaneProof.S0085
+public import OAI.Computability.VPVNP.VerifierMachineSplice
+public import OAI.Computability.BorderVNP.PlaneProof.S0090
+public import OAI.Computability.RationalHitting.UnaryArithmetic
+public import Mathlib.Data.Nat.Bitwise
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMap
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarCanonicalPartition
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarFaceTotals
-import OAI.LinearAlgebra.SpectralBooks.PlanarCertSize.PlanarLabelFields
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarCanonicalPartition
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarFaceTotals
+public import OAI.LinearAlgebra.SpectralBooks.PlanarCertSize.PlanarLabelFields
+
+@[expose] public section
 
 /-! # Canonical records for rooted, numbered maps
 

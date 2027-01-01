@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeBoundary
-import OAI.Computability.VPVNP.RAMTapeSuccessorDispatch
-import OAI.Computability.VPVNP.StructuredStackCount
-import OAI.Computability.VPVNP.StructuredStackTotal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeBoundary
+public import OAI.Computability.VPVNP.RAMTapeSuccessorDispatch
+public import OAI.Computability.VPVNP.StructuredStackCount
+public import OAI.Computability.VPVNP.StructuredStackTotal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Terminal predecessor check on the actual sorted site tapes

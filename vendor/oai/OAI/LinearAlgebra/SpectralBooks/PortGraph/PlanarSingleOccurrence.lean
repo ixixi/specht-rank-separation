@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyForest
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyForest
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
+
+@[expose] public section
 
 /-! # Sphericity of a single replacement disk
 

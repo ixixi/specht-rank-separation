@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldRoot
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldRoot
+
+@[expose] public section
 
 /-! # Recovering the chosen old terms from the smaller map
 

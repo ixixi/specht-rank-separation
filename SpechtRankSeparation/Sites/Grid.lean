@@ -1,8 +1,11 @@
-import SpechtRankSeparation.Sites.Translation
-import OAI.LinearAlgebra.SpectralBooks.DiagonalMonotonicity
-import OAI.LinearAlgebra.SpectralBooks.IntersectingSubmodularity
-import OAI.LinearAlgebra.SpectralBooks.GridTensorDoubling
-import OAI.LinearAlgebra.SpectralBooks.SpectralMetricLimit
+module
+public import SpechtRankSeparation.Sites.Translation
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalMonotonicity
+public import OAI.LinearAlgebra.SpectralBooks.IntersectingSubmodularity
+public import OAI.LinearAlgebra.SpectralBooks.GridTensorDoubling
+public import OAI.LinearAlgebra.SpectralBooks.SpectralMetricLimit
+
+@[expose] public section
 
 /-! Private-grid equality for arbitrary placed tensors, followed by the
 ultralimit on the two copies of the doubled square. -/

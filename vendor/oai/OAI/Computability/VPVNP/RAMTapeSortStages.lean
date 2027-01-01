@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeSortClock
-import OAI.Computability.VPVNP.RAMTapeSortOneStage
-import OAI.Computability.VPVNP.RAMTapeSortReplay
-import OAI.Computability.VPVNP.RAMTapeSortStream
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortClock
+public import OAI.Computability.VPVNP.RAMTapeSortOneStage
+public import OAI.Computability.VPVNP.RAMTapeSortReplay
+public import OAI.Computability.VPVNP.RAMTapeSortStream
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Executable local sorting of the transcript records

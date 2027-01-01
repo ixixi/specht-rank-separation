@@ -1,18 +1,28 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0687
-import OAI.Computability.BorderVNP.PlaneProof.S0415B
-import OAI.Computability.BorderVNP.PlaneProof.S0641
-import OAI.Computability.BorderVNP.PlaneProof.S0684
-import OAI.Computability.BorderVNP.PlaneProof.S0634B
-import OAI.Computability.BorderVNP.PlaneProof.S0655
-import OAI.Computability.BorderVNP.PlaneProof.S0622
-import OAI.Computability.BorderVNP.PlaneProof.S0622B
-import OAI.Computability.BorderVNP.PlaneProof.S0284
-import OAI.Computability.BorderVNP.PlaneProof.S0611B
-import OAI.Computability.BorderVNP.PlaneProof.S0602
-import OAI.Computability.BorderVNP.PlaneProof.S0588B
-import OAI.Computability.BorderVNP.PlaneProof.S0645B
-import OAI.Computability.BorderVNP.PlaneProof.S0584
+public import OAI.Computability.BorderVNP.PlaneProof.S0687
+public import OAI.Computability.BorderVNP.PlaneProof.S0415B
+public import OAI.Computability.BorderVNP.PlaneProof.S0641
+public import OAI.Computability.BorderVNP.PlaneProof.S0684
+public import OAI.Computability.BorderVNP.PlaneProof.S0634B
+public import OAI.Computability.BorderVNP.PlaneProof.S0655
+public import OAI.Computability.BorderVNP.PlaneProof.S0622
+public import OAI.Computability.BorderVNP.PlaneProof.S0622B
+public import OAI.Computability.BorderVNP.PlaneProof.S0284
+public import OAI.Computability.BorderVNP.PlaneProof.S0611B
+public import OAI.Computability.BorderVNP.PlaneProof.S0602
+public import OAI.Computability.BorderVNP.PlaneProof.S0588B
+public import OAI.Computability.BorderVNP.PlaneProof.S0645B
+public import OAI.Computability.BorderVNP.PlaneProof.S0584
+public meta import Lean
+
+set_option compiler.relaxedMetaCheck true
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

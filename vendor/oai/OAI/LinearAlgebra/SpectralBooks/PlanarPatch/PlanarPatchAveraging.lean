@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
-import OAI.LinearAlgebra.SpectralBooks.PortNetwork
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
+public import OAI.LinearAlgebra.SpectralBooks.PortNetwork
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-! # Boundary averaging after planar separator deletions
 

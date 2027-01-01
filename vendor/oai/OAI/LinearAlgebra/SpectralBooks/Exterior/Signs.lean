@@ -1,7 +1,11 @@
-import Mathlib.Algebra.Ring.Basic
-import Mathlib.Order.Fin.Basic
-import Mathlib.Data.Finset.Card
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Ring.Basic
+public import Mathlib.Order.Fin.Basic
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! # Signs of exterior creation and contraction on subset coordinates -/
 

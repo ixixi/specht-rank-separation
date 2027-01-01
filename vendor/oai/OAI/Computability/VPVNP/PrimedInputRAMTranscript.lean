@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMSharedFields
-import Mathlib.Tactic.FinCases
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSharedFields
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # Addressing internal transcript bits for the paired-group counter

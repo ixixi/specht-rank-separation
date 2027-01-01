@@ -1,9 +1,13 @@
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Projective
-import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Growth
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Projective
+public import OAI.LinearAlgebra.TensorSpectrum.Multiplicative.Growth
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # Positive weighted averages of a projective orbit

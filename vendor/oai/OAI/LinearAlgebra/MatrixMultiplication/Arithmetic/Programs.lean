@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Complexity
-import Lean.Elab.Tactic.Omega
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Complexity
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 namespace OAI
 

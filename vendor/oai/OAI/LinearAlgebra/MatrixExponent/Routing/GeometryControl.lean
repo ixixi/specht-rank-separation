@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryEfficient
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Shift
-import OAI.LinearAlgebra.MatrixExponent.Routing.Parameters
-import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Pad
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryEfficient
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Shift
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Parameters
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.VectorSort
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Pad
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The permutation group for finite detection

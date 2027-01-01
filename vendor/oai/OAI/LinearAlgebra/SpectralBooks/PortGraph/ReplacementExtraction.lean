@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordChecks
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordChecks
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The original map recovered from its extracted records
 

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.CouplingAmplification
-import OAI.Computability.VPVNP.RealizedTransport
-import OAI.Computability.VPVNP.TwoMarkedSplitBounds
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CouplingAmplification
+public import OAI.Computability.VPVNP.RealizedTransport
+public import OAI.Computability.VPVNP.TwoMarkedSplitBounds
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Coupling the endpoint choices of two spectral wire intervals

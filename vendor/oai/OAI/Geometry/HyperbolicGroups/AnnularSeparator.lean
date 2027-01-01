@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.BFSLevels
-import OAI.Geometry.HyperbolicGroups.ConnectedLevels
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.BFSLevels
+public import OAI.Geometry.HyperbolicGroups.ConnectedLevels
+
+@[expose] public section
 
 namespace OAI
 

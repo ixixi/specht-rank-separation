@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryTerms
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryTerms
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # First displacement in a decreasing filtration of isometric actions

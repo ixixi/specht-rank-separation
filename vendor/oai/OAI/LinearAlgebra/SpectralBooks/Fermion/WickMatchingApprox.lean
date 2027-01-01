@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickMatchingProduct
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContractionApprox
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickMatchingProduct
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickContractionApprox
+
+@[expose] public section
 
 /-!
 # Laurent approximations for individual Wick matchings

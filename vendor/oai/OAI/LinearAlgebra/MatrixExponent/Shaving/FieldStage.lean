@@ -1,7 +1,11 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Data.Nat.Log
-import Mathlib.FieldTheory.Finite.Extension
-import OAI.LinearAlgebra.MatrixExponent.Shaving.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Data.Nat.Log
+public import Mathlib.FieldTheory.Finite.Extension
+public import OAI.LinearAlgebra.MatrixExponent.Shaving.Defs
+
+@[expose] public section
 
 section
 /-! Logarithmic costs and subpolynomial batch sizes in the compression theorem. -/

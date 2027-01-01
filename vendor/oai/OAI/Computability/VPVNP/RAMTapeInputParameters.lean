@@ -1,10 +1,17 @@
-import OAI.Computability.VPVNP.RAMTapeInputParametersWidthCost
-import OAI.Computability.VPVNP.RAMTapeInput
-import OAI.Computability.VPVNP.RAMTapeInputParametersFromSize
-import OAI.Computability.VPVNP.RAMTapeInputPorts
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.RAMTapeCeilLog
-import OAI.Computability.VPVNP.TallyStacks
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeInputParametersWidthCost
+public import OAI.Computability.VPVNP.RAMTapeInput
+public import OAI.Computability.VPVNP.RAMTapeInputParametersFromSize
+public import OAI.Computability.VPVNP.RAMTapeInputPorts
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.RAMTapeCeilLog
+public import OAI.Computability.VPVNP.TallyStacks
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Preparing the physical reader's field lengths

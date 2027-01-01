@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.BookCAT0
-import OAI.LinearAlgebra.SpectralBooks.BookIndependence
-import OAI.LinearAlgebra.SpectralBooks.MinkowskiSupport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookCAT0
+public import OAI.LinearAlgebra.SpectralBooks.BookIndependence
+public import OAI.LinearAlgebra.SpectralBooks.MinkowskiSupport
+
+@[expose] public section
 
 /-!
 # Diagonal independence for the finite sites of two doubled cubes

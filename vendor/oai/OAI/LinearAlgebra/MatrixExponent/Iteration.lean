@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.ListBounds
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.ListBounds
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Iterating compression at one list width -/
 

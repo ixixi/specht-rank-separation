@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
+
+@[expose] public section
 
 /-! # Completion counts and conditional entropies on the uniform support -/
 

@@ -1,9 +1,13 @@
-import OAI.Computability.VPVNP.SpanningStar
-import OAI.Computability.VPVNP.SpectrumCompactness
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.Lattice
-import Mathlib.Topology.Order.LiminfLimsup
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpanningStar
+public import OAI.Computability.VPVNP.SpectrumCompactness
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.Lattice
+public import Mathlib.Topology.Order.LiminfLimsup
+
+@[expose] public section
 
 /-! # Limits of scaled finite spectral configurations
 

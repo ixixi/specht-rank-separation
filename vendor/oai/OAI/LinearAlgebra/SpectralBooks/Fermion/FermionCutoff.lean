@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionFactor
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickModes
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Pascal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionFactor
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickModes
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Pascal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite truncations of the fermionic coefficient identity

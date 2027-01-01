@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTape
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTape
+
+@[expose] public section
 
 /-!
 # Deterministic routines inside a branching tape program

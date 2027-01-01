@@ -1,6 +1,13 @@
-import Mathlib.Algebra.Algebra.Rat
-import Mathlib.Algebra.Order.Module.Rat
-import Mathlib.Analysis.Convex.Cone.Extension
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Algebra.Rat
+public import Mathlib.Algebra.Order.Module.Rat
+public import Mathlib.Analysis.Convex.Cone.Extension
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Separation by a rational-linear state

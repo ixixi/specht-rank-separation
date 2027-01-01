@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.Asymptotic
-import OAI.LinearAlgebra.SpectralBooks.Circuit
-import OAI.LinearAlgebra.SpectralBooks.Flattening
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Asymptotic
+public import OAI.LinearAlgebra.SpectralBooks.Circuit
+public import OAI.LinearAlgebra.SpectralBooks.Flattening
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Rectangular arithmetic exponents over a field
 

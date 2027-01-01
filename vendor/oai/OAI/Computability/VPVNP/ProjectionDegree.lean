@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.Circuits
-import Mathlib.Algebra.MvPolynomial.Degrees
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Circuits
+public import Mathlib.Algebra.MvPolynomial.Degrees
+
+@[expose] public section
 
 /-! # Total degree under variable-or-scalar projections -/
 

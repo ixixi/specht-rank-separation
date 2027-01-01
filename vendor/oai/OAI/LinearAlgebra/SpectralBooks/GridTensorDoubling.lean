@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.DoubledGridPrices
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
-import OAI.LinearAlgebra.SpectralBooks.SpectralDiagonal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DoubledGridPrices
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+public import OAI.LinearAlgebra.SpectralBooks.SpectralDiagonal
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # From the tensor evaluations in the doubling theorem to the finite grids
 

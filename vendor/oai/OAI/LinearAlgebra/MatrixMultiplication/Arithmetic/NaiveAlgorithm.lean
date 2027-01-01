@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ExpressionFamily
-import Mathlib.Tactic.NormNum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Polynomial.ExpressionFamily
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 namespace OAI
 

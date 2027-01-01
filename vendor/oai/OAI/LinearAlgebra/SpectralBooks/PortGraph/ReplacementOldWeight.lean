@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementOrder
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementOrder
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Factoring the old contraction into its canonical record tensors -/
 

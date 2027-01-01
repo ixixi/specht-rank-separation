@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.CertificateReduction
-import OAI.Computability.VPVNP.MacaulayRelations
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CertificateReduction
+public import OAI.Computability.VPVNP.MacaulayRelations
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Prime-characteristic descent of the label equations

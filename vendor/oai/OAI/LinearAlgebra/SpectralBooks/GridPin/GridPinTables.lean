@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinGeometry
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPin.GridPinGeometry
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
+
+@[expose] public section
 
 /-! # Local entries of the independent-set grid -/
 

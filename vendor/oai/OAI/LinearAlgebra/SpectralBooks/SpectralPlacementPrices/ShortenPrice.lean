@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlacementPullback
-import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlacementPullback
+public import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+
+@[expose] public section
 
 /-! # Placement prices used in the two-cut comparison -/
 

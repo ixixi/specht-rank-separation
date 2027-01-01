@@ -1,6 +1,13 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Adapted to Lean 4.35.0 and the corresponding mathlib API. -/
-import OAI.Lean435OpenPrivate
-import OAI.Computability.VPVNP.UniversalMachine
+public import OAI.Lean435OpenPrivate
+public import OAI.Computability.VPVNP.UniversalMachine
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Recognizing the program prefix

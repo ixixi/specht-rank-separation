@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.TwoMarkedTransport
-import OAI.Computability.VPVNP.ExteriorLevels
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TwoMarkedTransport
+public import OAI.Computability.VPVNP.ExteriorLevels
+
+@[expose] public section
 
 /-!
 # Tensor nodes in the endpoint-coupling split

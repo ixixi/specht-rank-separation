@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.SpectralSectorDistance
-import OAI.Computability.VPVNP.SpectralOppositeRays
-import OAI.Computability.VPVNP.TangentRatio
-import OAI.Computability.VPVNP.SpectralMidpointToCAT
-import OAI.Computability.VPVNP.RealizedTransport
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralSectorDistance
+public import OAI.Computability.VPVNP.SpectralOppositeRays
+public import OAI.Computability.VPVNP.TangentRatio
+public import OAI.Computability.VPVNP.SpectralMidpointToCAT
+public import OAI.Computability.VPVNP.RealizedTransport
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The squared midpoint inequality for wire metric spaces

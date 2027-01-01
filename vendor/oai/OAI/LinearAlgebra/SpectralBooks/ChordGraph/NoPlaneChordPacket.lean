@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordWiring
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TreeFourPoint
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.ChordWiring
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.TreeFourPoint
+
+@[expose] public section
 
 /-! # Uncrossing graph tensors over a field with no spectral plane -/
 

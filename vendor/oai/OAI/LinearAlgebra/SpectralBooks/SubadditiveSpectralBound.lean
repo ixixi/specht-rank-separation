@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.PolynomialOverhead
-import OAI.LinearAlgebra.SpectralBooks.MultinomialExpansion
-import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
-import Mathlib.Analysis.SpecialFunctions.Log.Base
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PolynomialOverhead
+public import OAI.LinearAlgebra.SpectralBooks.MultinomialExpansion
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Ordinary sums at the diagonal exponent

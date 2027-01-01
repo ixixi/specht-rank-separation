@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.ParseOracleCircuit
-import OAI.Computability.VPVNP.UniversalCountQuery
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseOracleCircuit
+public import OAI.Computability.VPVNP.UniversalCountQuery
+
+@[expose] public section
 
 /-!
 # Deterministic stack execution of the grammar coefficient query

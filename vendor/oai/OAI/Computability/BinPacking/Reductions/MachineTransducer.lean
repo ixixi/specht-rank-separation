@@ -1,6 +1,13 @@
-import Mathlib.Data.Finset.Lattice.Fold
-import OAI.Computability.BinPacking.Computation.MachineFiniteAlphabet
-import OAI.Computability.BinPacking.Reductions.MachineReverse
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Lattice.Fold
+public import OAI.Computability.BinPacking.Computation.MachineFiniteAlphabet
+public import OAI.Computability.BinPacking.Reductions.MachineReverse
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

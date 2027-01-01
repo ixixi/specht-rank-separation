@@ -1,4 +1,8 @@
-import OAI.Geometry.HyperbolicGroups.TangentCone
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.TangentCone
+
+@[expose] public section
 
 /-!
 # Simultaneous realization of tangent-cone distances by rescaled configurations

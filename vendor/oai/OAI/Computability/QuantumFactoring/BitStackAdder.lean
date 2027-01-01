@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.BitStackBinaryBasics
-import OAI.Computability.QuantumFactoring.BitStackUnary
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.BitStackBinaryBasics
+public import OAI.Computability.QuantumFactoring.BitStackUnary
+
+@[expose] public section
 
 namespace OAI
 

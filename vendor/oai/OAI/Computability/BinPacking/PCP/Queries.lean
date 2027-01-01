@@ -1,14 +1,21 @@
-import Mathlib.Algebra.BigOperators.Expect
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Basic.Real.Basic
-import Mathlib.Logic.Equiv.Prod
-import OAI.Computability.BinPacking.Information.GameDecoder
-import OAI.Computability.BinPacking.PCP.AlphabetRetraction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Expect
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Logic.Equiv.Prod
+public import OAI.Computability.BinPacking.Information.GameDecoder
+public import OAI.Computability.BinPacking.PCP.AlphabetRetraction
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

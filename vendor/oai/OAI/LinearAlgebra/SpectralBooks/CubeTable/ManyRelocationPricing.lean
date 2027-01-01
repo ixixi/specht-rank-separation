@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.ManyRelocationDepth
-import OAI.LinearAlgebra.SpectralBooks.CubeTable.CubeCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ManyRelocationDepth
+public import OAI.LinearAlgebra.SpectralBooks.CubeTable.CubeCost
+
+@[expose] public section
 
 /-! # From finite exterior splits to a coupled relocation inequality
 

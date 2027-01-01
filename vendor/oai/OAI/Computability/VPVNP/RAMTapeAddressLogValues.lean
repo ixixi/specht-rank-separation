@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeAddressLogControl
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeAddressLogControl
+
+@[expose] public section
 
 /-!
 # Scanning a value during an addressed load

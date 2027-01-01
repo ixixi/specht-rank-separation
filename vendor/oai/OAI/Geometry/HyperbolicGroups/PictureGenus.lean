@@ -1,5 +1,9 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureEuler
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureEuler
+
+@[expose] public section
 
 namespace OAI
 

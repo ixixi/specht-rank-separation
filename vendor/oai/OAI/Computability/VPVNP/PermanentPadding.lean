@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.Circuits
-import Mathlib.GroupTheory.Perm.Fin
-import Mathlib.LinearAlgebra.Matrix.Permanent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Circuits
+public import Mathlib.GroupTheory.Perm.Fin
+public import Mathlib.LinearAlgebra.Matrix.Permanent
+
+@[expose] public section
 
 /-!
 # Diagonal padding for the permanent

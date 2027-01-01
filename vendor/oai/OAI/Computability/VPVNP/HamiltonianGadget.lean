@@ -1,5 +1,12 @@
-import Mathlib.GroupTheory.Perm.Fin
-import Mathlib.Tactic.DeriveFintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.GroupTheory.Perm.Fin
+public import Mathlib.Tactic.DeriveFintype
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Directed Hamiltonian-cycle graph for exact-one clauses

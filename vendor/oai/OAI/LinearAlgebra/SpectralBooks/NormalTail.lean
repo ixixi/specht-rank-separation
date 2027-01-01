@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Probability.Distributions.Gaussian.Real
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Probability.Distributions.Gaussian.Real
+
+@[expose] public section
 
 /-! # Standard normal upper tail -/
 

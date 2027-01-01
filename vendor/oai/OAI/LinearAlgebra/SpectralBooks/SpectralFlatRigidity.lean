@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PriceBlowup
-import OAI.LinearAlgebra.SpectralBooks.TangentFlat
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PriceBlowup
+public import OAI.LinearAlgebra.SpectralBooks.TangentFlat
+
+@[expose] public section
 
 /-!
 # Spectral axis rigidity in a CAT(0) extension

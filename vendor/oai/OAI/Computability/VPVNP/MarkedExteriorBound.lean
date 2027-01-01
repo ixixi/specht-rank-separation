@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.ExteriorLevels
-import OAI.Computability.VPVNP.MarkedSplitBound
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ExteriorLevels
+public import OAI.Computability.VPVNP.MarkedSplitBound
+
+@[expose] public section
 
 /-! # Finite exterior bound for a marked tensor
 

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Programs
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.EquivFin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Arithmetic.Programs
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 namespace OAI
 

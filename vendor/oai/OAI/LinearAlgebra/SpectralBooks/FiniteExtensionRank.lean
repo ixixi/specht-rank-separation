@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.RankLimit
-import Mathlib.LinearAlgebra.Dimension.Free
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.RankLimit
+public import Mathlib.LinearAlgebra.Dimension.Free
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+
+@[expose] public section
 
 /-! # Tensor rank under finite scalar extension
 

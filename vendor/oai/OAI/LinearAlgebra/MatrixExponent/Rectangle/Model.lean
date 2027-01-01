@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.MatrixExponent.RationalCircuits
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.RationalCircuits
+
+@[expose] public section
 
 /-!
 # The arithmetic exponent for rectangular products

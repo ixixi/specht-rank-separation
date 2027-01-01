@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import Mathlib.Data.Nat.Bitwise
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import Mathlib.Data.Nat.Bitwise
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Comparing a queried exponent against a count register

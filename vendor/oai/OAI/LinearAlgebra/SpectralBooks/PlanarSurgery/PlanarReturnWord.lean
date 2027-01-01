@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarFirstReturn
-import OAI.Geometry.HyperbolicGroups.BoundaryRotation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarFirstReturn
+public import OAI.Geometry.HyperbolicGroups.BoundaryRotation
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The boundary word of a first-return permutation
 

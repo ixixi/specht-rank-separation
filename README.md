@@ -4,7 +4,7 @@
 
 Two invariant trilinear forms on the **same complex Specht module** can have tensor ranks differing by an exponential factor. Every one-leg flattening of either form has exactly the same rank, the dimension $d$ of the module. Which feature of the form detects the gap?
 
-**Lean 4 formalization.** Every theorem, lemma, proposition and corollary in this paper has a Lean proof under its stated hypotheses. The proofs assume no unproved external theorems. The [axiom checks](checks/Verify.lean) report no transitive axiom dependencies beyond `propext`, `Classical.choice` and `Quot.sound`.
+**Lean 4 formalization.** Every theorem, lemma, proposition and corollary in this paper has a Lean proof under its stated hypotheses. The proofs assume no unproved external theorems. The [axiom checks](checks/Verify.lean) for the [paper revision](https://github.com/ixixi/specht-rank-separation/tree/0d1f055ef0d0764b893aecee5316ed0bb5c37e0a) report no transitive axiom dependencies beyond `propext`, `Classical.choice` and `Quot.sound`.
 
 For $1\le t\le N/3$, realize $[N-t,t]$ as harmonic functions on the $t$-subsets of $\lbrace 1,\ldots,N\rbrace$. The basis form $F_j$ sums $x_A y_B z_C$ over triples in which $t-2j$ points belong to all three sets and $j$ points belong to each specified pair alone. Every nonzero invariant has a unique expansion $T=\sum_{j=0}^J c_j F_j$ with $c_J\ne0$. Given $N$ and $t$, only **the last nonzero index** is needed to decide whether rank divided by $d$ stays bounded along a sequence.
 
@@ -23,6 +23,46 @@ For the exponential gap, take $N=6J$ and $t=2J$. The first form $F_0$ has $\log_
 For the pure forms, [Paper.exponential_gap](SpechtRankSeparation/EndpointResults.lean)
 gives the positive limit $1-h(1/3)$ for the logarithm of the rank
 ratio divided by $N$. The two ranks may be chosen independently.
+
+## Statements for comparison
+
+The [Challenge](PalomarA2/Challenge.lean) states eight results using
+only mathlib imports. The [Solution](PalomarA2/Solution.lean) gives
+proofs with the same definitions and statements. The [configuration](comparator.json)
+lists the declarations to compare and permits only the three axioms above.
+
+| Declaration in `PalomarA2` | Paper | Content |
+| --- | --- | --- |
+| `dimension` | §2, after Lemma 2.1 | For $2t\le N$ the harmonic dimension is $\binom Nt-\binom N{t-1}$, with dimension one at $t=0$. |
+| `flattenings_and_ranks` | Proposition 2.3 and Lemma 2.4 | For each expansion the three flattenings are injective and the three ranks lie in order between $d$ and $2d(N/t)^J$. |
+| `separation` | Theorems 1.1 and A.1, §3 | A spectral point with the required matrix value exists. One constant gives the full chain above at every eligible point, and $L/17-1000$ gives an explicit second lower bound. |
+| `invariant_forms` | Theorem 1.1, Proposition 2.3 | Start with any nonzero invariant trilinear form. Obtain its expansion, the three flattening ranks, one common point, and both estimates for all eligible points. |
+| `rank_growth` | Corollary 8.2 | Along any sequence each of the three rank ratios and the scale $L$ agree on boundedness and on divergence to infinity. |
+| `first_layer` | Theorem 9.1 | The finite bounds for the first layer use natural logarithms. They allow any nonzero scalar and even or odd $t$ at $N=3t$. |
+| `last_layer` | Theorem 9.1, Appendix B | At $N=6J$, the binary logarithmic bound holds for every mixture with nonzero last coefficient. |
+| `exponential_gap` | Equation (21) | The positive limit for $J=n+1$ holds for every choice of rank on each of the two pure forms. |
+
+Here an expansion has $1\le t$, $3t\le N$, $2J\le t$ and $c_J\ne0$.
+The harmonic functions are extended by zero off the layer. The point
+in the existence conclusion is additive on direct sums. For the universal
+estimates, ordinary subadditivity together with the other laws of
+`Point` suffices. The matrix point and the balanced partition point are
+constructed separately. Neither existence claim is an extra hypothesis.
+The Specht identification, products, slow divergence, polynomial
+operators and the extended density range remain in the library outside
+these eight statements.
+
+To build the two modules separately, run
+
+~~~sh
+lake build PalomarA2.Challenge
+lake build PalomarA2.Solution
+~~~
+
+The intentional proof holes occur only in the Challenge. The two
+modules share declaration names and should be loaded in separate
+Lean sessions. The [metadata](formalization.yaml) describes the sources,
+earlier work and role of AI in producing and checking the formalization.
 
 ## Proof guide
 
@@ -145,8 +185,8 @@ lake exe cache get
 lake env python3 checks/replay.py ../specht-replay --jobs 3
 ~~~
 
-The verification for this edition used the same compiler and options
-in stages. The included OAI, FixedPointTheorems and Lemmata sources were checked with
+The check of the [paper revision](https://github.com/ixixi/specht-rank-separation/tree/0d1f055ef0d0764b893aecee5316ed0bb5c37e0a) preceded the module changes in this distribution.
+That check used the same compiler and options in stages. The included OAI, FixedPointTheorems and Lemmata sources were checked with
 `lean -j2 -DautoImplicit=false` or `lean -j1 -DautoImplicit=false`.
 The distribution adds attribution comments to the locally adapted
 files for spectral geometry. We checked each source against the one
@@ -179,8 +219,8 @@ sha256sum ../checked-libraries/.vendor-cache.json > ../checked-libraries.sha256
 ~~~
 
 Use a separate directory for the paper. Pass the saved digest to each
-replay. Paper A in the companion project can use the same read-only
-directory and digest.
+replay. A companion project may reuse the read-only directory and
+digest if its source and compiler checks match this module version.
 
 ~~~sh
 cache_sha=$(cut -d' ' -f1 ../checked-libraries.sha256)
@@ -234,3 +274,12 @@ it with pdfLaTeX, run the following in the directory containing main.tex.
 ~~~sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ~~~
+
+## Sources and licenses
+
+The [preprint](https://hexagonmath.org/abs/2612.11439v2) and its
+[archived PDF and LaTeX source](https://doi.org/10.5281/zenodo.25847478)
+are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The project's own code is licensed under the [Apache License 2.0](LICENSE).
+The [included dependencies](vendor/README.md) retain their original
+notices and terms, including Apache 2.0, MIT and CC BY 4.0.

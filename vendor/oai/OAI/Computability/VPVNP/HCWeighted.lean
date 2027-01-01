@@ -1,8 +1,12 @@
-import OAI.Computability.VPVNP.HCForwardSpanning
-import OAI.Computability.VPVNP.HCReadback
-import OAI.Computability.VPVNP.HamiltonianRelabel
-import OAI.Computability.VPVNP.ExactOneOccurrences
-import OAI.Computability.VPVNP.ExactOneWeights
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.HCForwardSpanning
+public import OAI.Computability.VPVNP.HCReadback
+public import OAI.Computability.VPVNP.HamiltonianRelabel
+public import OAI.Computability.VPVNP.ExactOneOccurrences
+public import OAI.Computability.VPVNP.ExactOneWeights
+
+@[expose] public section
 
 /-!
 # Exact-one generating polynomials as Hamiltonian-cycle projections

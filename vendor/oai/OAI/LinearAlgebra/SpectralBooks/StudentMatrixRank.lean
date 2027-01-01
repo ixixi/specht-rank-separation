@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.BookRank
-import OAI.LinearAlgebra.SpectralBooks.StudentBook
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookRank
+public import OAI.LinearAlgebra.SpectralBooks.StudentBook
+
+@[expose] public section
 
 /-! # Matrix rank and the higher-dimensional book
 

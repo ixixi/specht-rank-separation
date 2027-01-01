@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.BadBases
-import OAI.LinearAlgebra.MatrixExponent.Packing.Reservations
-import OAI.LinearAlgebra.MatrixExponent.Packing.Delivery
-import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.BadBases
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Reservations
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Delivery
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selecting bases and a common mixer

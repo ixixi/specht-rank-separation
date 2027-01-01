@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.ContractionValue
-import OAI.Computability.VPVNP.StarEmbedding
-import OAI.Computability.VPVNP.TensorRestrictionSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ContractionValue
+public import OAI.Computability.VPVNP.StarEmbedding
+public import OAI.Computability.VPVNP.TensorRestrictionSpectrum
+
+@[expose] public section
 
 /-!
 # Center contractions on restriction classes

@@ -1,9 +1,16 @@
-import OAI.Computability.VPVNP.RAMTapeStacks
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Tactic.DeriveFintype
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeStacks
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Computing a unary bucket size from the rounded binary exponent

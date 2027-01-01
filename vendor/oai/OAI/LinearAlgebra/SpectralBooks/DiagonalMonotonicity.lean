@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PlacementDiagonal
-import OAI.LinearAlgebra.SpectralBooks.MaskDiagonalPrice
-import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
-import OAI.LinearAlgebra.SpectralBooks.SpectralDiagonal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlacementDiagonal
+public import OAI.LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+public import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+public import OAI.LinearAlgebra.SpectralBooks.SpectralDiagonal
+
+@[expose] public section
 
 /-! # Monotonicity under adjoining sites
 

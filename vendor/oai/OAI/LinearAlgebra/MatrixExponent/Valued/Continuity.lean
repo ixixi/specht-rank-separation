@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Valued.Extension
-import OAI.LinearAlgebra.MatrixExponent.Valued.Extra
-import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
-import OAI.LinearAlgebra.MatrixExponent.Valued.Uniform
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
-import Mathlib.Analysis.MeanInequalities
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Extension
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Extra
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Uniform
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+public import Mathlib.Analysis.MeanInequalities
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Assignments of added sites at fixed scale

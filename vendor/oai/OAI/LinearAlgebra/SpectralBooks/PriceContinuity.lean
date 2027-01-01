@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.Width
-import OAI.LinearAlgebra.SpectralBooks.PlacementConvexity
-import Mathlib.Analysis.Normed.Affine.Convex
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Analysis.InnerProductSpace.Dual
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Width
+public import OAI.LinearAlgebra.SpectralBooks.PlacementConvexity
+public import Mathlib.Analysis.Normed.Affine.Convex
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Analysis.InnerProductSpace.Dual
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Uniform support bounds control polytope prices
 

@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Parameters
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Decor
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
-import OAI.LinearAlgebra.MatrixExponent.Transport.System
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Wired
-import OAI.LinearAlgebra.MatrixExponent.Coloring.Formula
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Focus
-import OAI.LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Parameters
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Decor
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Keys
+public import OAI.LinearAlgebra.MatrixExponent.Transport.System
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Wired
+public import OAI.LinearAlgebra.MatrixExponent.Coloring.Formula
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Focus
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed slots for core transports

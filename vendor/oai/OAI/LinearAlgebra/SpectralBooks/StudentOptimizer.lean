@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Choice of heights in the Student bound -/
 

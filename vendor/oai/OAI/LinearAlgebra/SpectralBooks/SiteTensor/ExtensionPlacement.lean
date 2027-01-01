@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.OldSiteEmbedding
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
-import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.OldSiteEmbedding
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupCompose
+public import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Old placements after adjoining a site
 

@@ -1,4 +1,8 @@
-import Mathlib.RingTheory.Localization.FractionRing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.RingTheory.Localization.FractionRing
+
+@[expose] public section
 
 /-!
 # Rational scalars in the localization of a spectral semiring

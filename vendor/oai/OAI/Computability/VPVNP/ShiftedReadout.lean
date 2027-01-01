@@ -1,6 +1,13 @@
-import Mathlib.Algebra.Polynomial.Laurent
-import Mathlib.Data.Matrix.Mul
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Polynomial.Laurent
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! Coefficient extraction for opposite-order products of energy-graded matrices.
 The grades can be doubled fermionic energies, which are integers for all states. -/

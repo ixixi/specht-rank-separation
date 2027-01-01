@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.MaskDiagonal
-import OAI.LinearAlgebra.SpectralBooks.NatSpectralExponent
-import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MaskDiagonal
+public import OAI.LinearAlgebra.SpectralBooks.NatSpectralExponent
+public import OAI.LinearAlgebra.SpectralBooks.RawLogPrice
+
+@[expose] public section
 
 /-! # Prices of partial diagonals on a fixed set of sites
 

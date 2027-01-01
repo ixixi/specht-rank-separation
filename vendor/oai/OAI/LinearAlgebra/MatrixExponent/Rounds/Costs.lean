@@ -1,14 +1,21 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Bins
-import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
-import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
-import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
-import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Pad
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Scale
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Downstream
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Present
-import OAI.LinearAlgebra.MatrixExponent.Shaving.Design
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Bins
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
+public import OAI.LinearAlgebra.MatrixExponent.Packing.FieldLift
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Suffix
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Frame
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Pad
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Scale
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Downstream
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Present
+public import OAI.LinearAlgebra.MatrixExponent.Shaving.Design
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Packing the occurrences into sphere cells

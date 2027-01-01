@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenContraction
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchSubstitution
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenShape
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentOpenContraction
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortPatchSubstitution
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneCost
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The open tensor network of a trivalent tree
 

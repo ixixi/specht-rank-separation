@@ -1,7 +1,11 @@
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Finset.Sort
-import Mathlib.Data.Finset.Union
-import Mathlib.Data.List.Lex
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Data.Finset.Union
+public import Mathlib.Data.List.Lex
+
+@[expose] public section
 
 /-!
 # Simultaneous rounds of planar patch removal

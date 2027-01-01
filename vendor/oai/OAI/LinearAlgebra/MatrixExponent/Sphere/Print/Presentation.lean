@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Pins
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Pins
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Order.History
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # A directed, unit-width presentation of the full ordered diagram -/
 

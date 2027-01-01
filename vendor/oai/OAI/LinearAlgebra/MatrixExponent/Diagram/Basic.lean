@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Wide
+
+@[expose] public section
 
 /-!
 # Bit networks as finite directed multigraphs

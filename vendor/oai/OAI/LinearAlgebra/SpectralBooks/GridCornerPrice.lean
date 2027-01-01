@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.DoubledCubes
-import OAI.LinearAlgebra.SpectralBooks.BookIndependence
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DoubledCubes
+public import OAI.LinearAlgebra.SpectralBooks.BookIndependence
+
+@[expose] public section
 
 /-! # The mixed diagonal price on finite grids
 

@@ -1,5 +1,9 @@
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import Mathlib.Basic.Real.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
 
 namespace OAI
 

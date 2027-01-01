@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.ParseIncidenceDefs
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Sum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseIncidenceDefs
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Sum
+
+@[expose] public section
 
 /-! # Finite Boolean coordinates for ordered parse occurrences
 

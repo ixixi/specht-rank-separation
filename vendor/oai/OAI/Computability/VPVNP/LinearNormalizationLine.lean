@@ -1,5 +1,12 @@
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import Mathlib.Algebra.Polynomial.BigOperators
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.Algebra.Polynomial.BigOperators
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Highest coefficient on an affine line

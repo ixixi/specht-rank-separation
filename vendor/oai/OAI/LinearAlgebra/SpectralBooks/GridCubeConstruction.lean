@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPriceRealization
-import OAI.LinearAlgebra.SpectralBooks.GridSpectralLimit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPriceRealization
+public import OAI.LinearAlgebra.SpectralBooks.GridSpectralLimit
+
+@[expose] public section
 
 /-! # Construction of the two doubled spectral cubes
 

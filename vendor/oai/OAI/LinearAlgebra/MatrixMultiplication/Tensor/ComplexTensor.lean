@@ -1,9 +1,13 @@
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Topology.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FunProp
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Topology.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 namespace OAI
 

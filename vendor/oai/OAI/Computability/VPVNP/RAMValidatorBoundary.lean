@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMBoundary
-import OAI.Computability.VPVNP.RAMValidatorBoundaryWord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMBoundary
+public import OAI.Computability.VPVNP.RAMValidatorBoundaryWord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A single pass over the local sorted RAM block

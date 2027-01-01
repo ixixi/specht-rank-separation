@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRightRoundTrip
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementReverse
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRightRoundTrip
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementReverse
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The concrete catalogue's right inverse on role-decorated map classes -/
 

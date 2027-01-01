@@ -1,17 +1,24 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0047
-import OAI.Computability.BorderVNP.PlaneProof.S0020
-import OAI.Computability.BorderVNP.PlaneProof.S0007
-import OAI.Computability.BorderVNP.PlaneProof.S0049
-import Mathlib.Algebra.MvPolynomial.Funext
-import OAI.Computability.BorderVNP.PlaneProof.S0051
-import OAI.Computability.BorderVNP.PlaneProof.S0041
-import OAI.Computability.BorderVNP.PlaneProof.S0018
-import OAI.Computability.BorderVNP.PlaneProof.S0031
-import OAI.Computability.BorderVNP.PlaneProof.S0008
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import OAI.Computability.BorderVNP.PlaneProof.S0029
-import OAI.Computability.BorderVNP.PlaneProof.S0021
+public import OAI.Computability.BorderVNP.PlaneProof.S0047
+public import OAI.Computability.BorderVNP.PlaneProof.S0020
+public import OAI.Computability.BorderVNP.PlaneProof.S0007
+public import OAI.Computability.BorderVNP.PlaneProof.S0049
+public import Mathlib.Algebra.MvPolynomial.Funext
+public import OAI.Computability.BorderVNP.PlaneProof.S0051
+public import OAI.Computability.BorderVNP.PlaneProof.S0041
+public import OAI.Computability.BorderVNP.PlaneProof.S0018
+public import OAI.Computability.BorderVNP.PlaneProof.S0031
+public import OAI.Computability.BorderVNP.PlaneProof.S0008
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import OAI.Computability.BorderVNP.PlaneProof.S0029
+public import OAI.Computability.BorderVNP.PlaneProof.S0021
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

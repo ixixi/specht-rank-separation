@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.SpectralBooks.MinkowskiSupport
-import OAI.LinearAlgebra.SpectralBooks.TriangleMeasure
-import OAI.LinearAlgebra.SpectralBooks.RieszSplit
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-import Mathlib.Topology.ContinuousMap.Compact
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MinkowskiSupport
+public import OAI.LinearAlgebra.SpectralBooks.TriangleMeasure
+public import OAI.LinearAlgebra.SpectralBooks.RieszSplit
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+public import Mathlib.Topology.ContinuousMap.Compact
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Uniform density from separation of finite Borel measures -/
 

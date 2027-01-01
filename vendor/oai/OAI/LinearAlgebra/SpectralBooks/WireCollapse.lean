@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.SpectralBooks.BookCollapseLeft
-import OAI.LinearAlgebra.SpectralBooks.BookCollapseRight
-import OAI.LinearAlgebra.SpectralBooks.BookGroupSupport
-import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.GroupedPriceLaws
-import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
-import OAI.LinearAlgebra.SpectralBooks.StretchClassPrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookCollapseLeft
+public import OAI.LinearAlgebra.SpectralBooks.BookCollapseRight
+public import OAI.LinearAlgebra.SpectralBooks.BookGroupSupport
+public import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.GroupedPriceLaws
+public import OAI.LinearAlgebra.SpectralBooks.RawPriceTransport
+public import OAI.LinearAlgebra.SpectralBooks.StretchClassPrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Zero wire distances imply the two collapsed placement laws

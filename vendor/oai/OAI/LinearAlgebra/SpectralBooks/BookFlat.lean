@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.BookCAT0
-import OAI.LinearAlgebra.SpectralBooks.SquaredDistance
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookCAT0
+public import OAI.LinearAlgebra.SpectralBooks.SquaredDistance
+
+@[expose] public section
 
 /-!
 # Distances to the base of the Euclidean tangent hull

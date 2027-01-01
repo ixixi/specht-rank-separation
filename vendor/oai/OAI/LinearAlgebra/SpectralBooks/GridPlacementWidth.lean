@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.GridPlacement
-import OAI.LinearAlgebra.SpectralBooks.BookCubePrices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GridPlacement
+public import OAI.LinearAlgebra.SpectralBooks.BookCubePrices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Mean widths of the finite doubled-grid placements
 

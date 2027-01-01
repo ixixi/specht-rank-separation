@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.HamiltonianGadget
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.HamiltonianGadget
+
+@[expose] public section
 
 /-!
 # Connectivity of the directed Hamiltonian-cycle gadget

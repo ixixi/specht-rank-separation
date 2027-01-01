@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.Width
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Width
+
+@[expose] public section
 
 /-! # Continuity of Gaussian mean width for finite configurations -/
 

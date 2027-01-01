@@ -1,6 +1,13 @@
-import OAI.Geometry.HyperbolicGroups.MetricProduct
-import OAI.LinearAlgebra.SpectralBooks.CubeGrid
-import OAI.LinearAlgebra.SpectralBooks.BookComparison
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.MetricProduct
+public import OAI.LinearAlgebra.SpectralBooks.CubeGrid
+public import OAI.LinearAlgebra.SpectralBooks.BookComparison
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The two doubled cubes in the pointed metric ultralimit
 

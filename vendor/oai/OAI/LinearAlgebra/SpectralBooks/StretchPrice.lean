@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PermutationStretch
-import Mathlib.Analysis.SpecialFunctions.Log.Base
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PermutationStretch
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+
+@[expose] public section
 
 /-! # Log prices on tensor coefficients at the sites of the stretch
 

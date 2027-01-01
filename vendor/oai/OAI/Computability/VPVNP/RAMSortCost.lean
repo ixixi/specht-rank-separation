@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.RAMSortCostLayout
-import OAI.Computability.VPVNP.RAMSortCompareCost
-import OAI.Computability.VPVNP.RAMSortDecodeCost
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortCostLayout
+public import OAI.Computability.VPVNP.RAMSortCompareCost
+public import OAI.Computability.VPVNP.RAMSortDecodeCost
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Word work of the local bitonic validator

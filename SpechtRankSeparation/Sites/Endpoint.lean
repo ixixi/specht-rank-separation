@@ -1,5 +1,8 @@
-import SpechtRankSeparation.Sites.TrianglePrices.Strip
-import SpechtRankSeparation.Sites.Transport
+module
+public import SpechtRankSeparation.Sites.TrianglePrices.Strip
+public import SpechtRankSeparation.Sites.Transport
+
+@[expose] public section
 
 /-! Recover the three-site value from the excitation and take a single
 point for all three-way partitions. -/

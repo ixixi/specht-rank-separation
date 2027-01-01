@@ -1,14 +1,21 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0069
-import OAI.Computability.BorderVNP.PlaneProof.S0076
-import OAI.Computability.VPVNP.PolynomialBounds
-import OAI.Computability.BorderVNP.PlaneProof.S0033
-import OAI.Computability.BorderVNP.PlaneProof.S0060
-import OAI.Computability.BorderVNP.PlaneProof.S0073
-import OAI.Computability.BorderVNP.PlaneProof.S0075
-import OAI.Computability.BorderVNP.PlaneProof.S0019
-import OAI.Computability.BorderVNP.PlaneProof.S0074
-import OAI.Computability.BorderVNP.PlaneProof.S0043
+public import OAI.Computability.BorderVNP.PlaneProof.S0069
+public import OAI.Computability.BorderVNP.PlaneProof.S0076
+public import OAI.Computability.VPVNP.PolynomialBounds
+public import OAI.Computability.BorderVNP.PlaneProof.S0033
+public import OAI.Computability.BorderVNP.PlaneProof.S0060
+public import OAI.Computability.BorderVNP.PlaneProof.S0073
+public import OAI.Computability.BorderVNP.PlaneProof.S0075
+public import OAI.Computability.BorderVNP.PlaneProof.S0019
+public import OAI.Computability.BorderVNP.PlaneProof.S0074
+public import OAI.Computability.BorderVNP.PlaneProof.S0043
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

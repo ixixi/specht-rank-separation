@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.TensorSpectrum.Additive.States
-import Mathlib.Data.Finset.Union
-import Mathlib.Tactic.Positivity
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.Additive.States
+public import Mathlib.Data.Finset.Union
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-! The compactness obstruction can be restricted to finitely many coordinates,
 including the unit. Outside those coordinates, zero is a valid box coordinate.

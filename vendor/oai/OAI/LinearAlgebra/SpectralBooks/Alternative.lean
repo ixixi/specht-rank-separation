@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Selector
-import Mathlib.Topology.Compactness.Compact
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Data.Finset.Max
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Selector
+public import Mathlib.Topology.Compactness.Compact
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Data.Finset.Max
+
+@[expose] public section
 
 /-!
 # Rational wire widths for a missing flat

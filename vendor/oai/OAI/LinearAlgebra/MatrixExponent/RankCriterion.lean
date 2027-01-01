@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Bilinearize
-import OAI.LinearAlgebra.MatrixExponent.Flattening
-import OAI.LinearAlgebra.MatrixExponent.Growth
-import OAI.LinearAlgebra.MatrixExponent.Specialization
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Bilinearize
+public import OAI.LinearAlgebra.MatrixExponent.Flattening
+public import OAI.LinearAlgebra.MatrixExponent.Growth
+public import OAI.LinearAlgebra.MatrixExponent.Specialization
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Strict savings and finite specialization

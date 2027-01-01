@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Bins
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.Floor.Semiring
-import Mathlib.Data.Nat.Log
-import OAI.LinearAlgebra.MatrixExponent.Packing.RestoreCost
-import OAI.LinearAlgebra.MatrixExponent.Packing.TetherHost
-import OAI.LinearAlgebra.MatrixExponent.Shaving.Design
-import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
-import Mathlib.Analysis.Real.Sqrt
-import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Bins
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import Mathlib.Data.Nat.Log
+public import OAI.LinearAlgebra.MatrixExponent.Packing.RestoreCost
+public import OAI.LinearAlgebra.MatrixExponent.Packing.TetherHost
+public import OAI.LinearAlgebra.MatrixExponent.Shaving.Design
+public import OAI.LinearAlgebra.MatrixExponent.Rounds.Local
+public import Mathlib.Analysis.Real.Sqrt
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Projection
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Weighted expansions with independent exterior positions -/
 

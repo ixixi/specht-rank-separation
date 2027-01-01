@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.TensorGroupRaw
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Push
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TensorGroupRaw
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Push
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Grouping a direct sum over occupied sites -/
 

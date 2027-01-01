@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementReconstruction
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssemblyIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementReconstruction
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssemblyIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Recovering the smaller decorated map up to rooted isomorphism
 

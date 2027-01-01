@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.MatrixExponent.Processor.PinIndexRead
-import OAI.LinearAlgebra.MatrixExponent.Processor.Slots
-import OAI.LinearAlgebra.MatrixExponent.Processor.Vector.Cases
-import OAI.LinearAlgebra.MatrixExponent.Processor.LocalBank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Processor.PinIndexRead
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Slots
+public import OAI.LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+public import OAI.LinearAlgebra.MatrixExponent.Processor.LocalBank
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Reading old physical bits at either endpoint -/
 

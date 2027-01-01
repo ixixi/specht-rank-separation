@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.WireGeodesic
-import Mathlib.Topology.MetricSpace.Cauchy
-import Mathlib.Topology.MetricSpace.Isometry
-import Mathlib.Topology.Sequences
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.WireGeodesic
+public import Mathlib.Topology.MetricSpace.Cauchy
+public import Mathlib.Topology.MetricSpace.Isometry
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 /-! # Midpoints in the completion of spectral wire geometry
 

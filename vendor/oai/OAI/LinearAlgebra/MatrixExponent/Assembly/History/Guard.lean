@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.State
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Radius
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Prefix
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.State
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Compute
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Select
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Radius
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Prefix
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # One selector per selected thin row

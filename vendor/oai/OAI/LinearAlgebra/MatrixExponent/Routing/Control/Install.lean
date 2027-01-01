@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Rig
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Focus
-import OAI.LinearAlgebra.MatrixExponent.Transport.Table
-import OAI.LinearAlgebra.MatrixExponent.Protocol.Wired
-import OAI.LinearAlgebra.MatrixExponent.Routing.Packets
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Control.Rig
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Focus
+public import OAI.LinearAlgebra.MatrixExponent.Transport.Table
+public import OAI.LinearAlgebra.MatrixExponent.Protocol.Wired
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Packets
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Local profiles of a branch

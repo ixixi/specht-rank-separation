@@ -1,6 +1,13 @@
-import Lemmata.FockCircuits.BasisAction
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Fin.Embedding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Lemmata.FockCircuits.BasisAction
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Fin.Embedding
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite exterior levels for wire relocation

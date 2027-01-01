@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.FunctionNetwork
-import Mathlib.Data.Prod.Lex
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.FunctionNetwork
+public import Mathlib.Data.Prod.Lex
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A linear-size compare-and-exchange network on words

@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Card
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-! # The table entries of a trivalent patch
 

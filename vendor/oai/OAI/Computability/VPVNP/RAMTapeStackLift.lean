@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMTapeStacks
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeStacks
+
+@[expose] public section
 
 /-!
 # Installing a stack routine in a larger machine

@@ -1,22 +1,29 @@
-import OAI.LinearAlgebra.TensorSpectrum.GrowthRow
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Model
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
-import Mathlib.Algebra.BigOperators.Fin
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Bounds
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
-import OAI.LinearAlgebra.MatrixExponent.Spectrum.Extension
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Model
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import OAI.LinearAlgebra.MatrixExponent.FieldExtension
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
-import Mathlib.Algebra.Field.Shrink
-import Mathlib.Algebra.Ring.Shrink
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.SetTheory.Cardinal.Subfield
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.TensorSpectrum.GrowthRow
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Model
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
+public import Mathlib.Algebra.BigOperators.Fin
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Bounds
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+public import OAI.LinearAlgebra.MatrixExponent.Spectrum.Extension
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Model
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import OAI.LinearAlgebra.MatrixExponent.FieldExtension
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
+public import Mathlib.Algebra.Field.Shrink
+public import Mathlib.Algebra.Ring.Shrink
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.SetTheory.Cardinal.Subfield
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

@@ -1,4 +1,8 @@
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+
+@[expose] public section
 
 /-!
 # Number of variables in an integral polynomial normalization

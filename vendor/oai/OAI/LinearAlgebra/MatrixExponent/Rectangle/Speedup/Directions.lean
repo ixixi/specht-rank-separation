@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Calculus.Deriv.Basic
-import Mathlib.Data.Fin.VecNotation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Data.Fin.VecNotation
+
+@[expose] public section
 
 /-! # The one-sided coordinate derivatives of an exponent -/
 

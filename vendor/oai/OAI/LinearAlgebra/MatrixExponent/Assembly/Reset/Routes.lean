@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.MatrixExponent.Packing.Delivery
-import OAI.LinearAlgebra.MatrixExponent.Packing.ResetLocation
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
-import OAI.LinearAlgebra.MatrixExponent.Packing.HostReset
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Packing.Delivery
+public import OAI.LinearAlgebra.MatrixExponent.Packing.ResetLocation
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
+public import OAI.LinearAlgebra.MatrixExponent.Packing.HostReset
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A reset route determined by the names at one base

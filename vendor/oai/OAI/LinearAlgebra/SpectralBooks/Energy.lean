@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.EnergyAsymptotic
-import OAI.LinearAlgebra.SpectralBooks.EnergyPartition
-import OAI.LinearAlgebra.SpectralBooks.EnergyTails
-import OAI.LinearAlgebra.SpectralBooks.EnergyWindow
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.EnergyAsymptotic
+public import OAI.LinearAlgebra.SpectralBooks.EnergyPartition
+public import OAI.LinearAlgebra.SpectralBooks.EnergyTails
+public import OAI.LinearAlgebra.SpectralBooks.EnergyWindow
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Asymptotic count of fermionic states
 

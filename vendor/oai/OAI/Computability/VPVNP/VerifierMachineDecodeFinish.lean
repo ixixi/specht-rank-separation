@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineDecodeLanguage
-import OAI.Computability.VPVNP.VerifierMachineDecodeCanonical
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineDecodeLanguage
+public import OAI.Computability.VPVNP.VerifierMachineDecodeCanonical
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Correctness of the completed row scan

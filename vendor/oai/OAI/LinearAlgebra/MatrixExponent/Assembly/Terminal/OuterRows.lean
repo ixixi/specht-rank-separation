@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Emitting a script whose contacts are part of the input -/
 

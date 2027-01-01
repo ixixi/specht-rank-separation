@@ -1,7 +1,10 @@
-import SpechtRankSeparation.Gap
-import SpechtRankSeparation.MatrixResults
-import SpechtRankSeparation.Sites.Square
-import OAI.LinearAlgebra.SpectralBooks.EveryField
+module
+public import SpechtRankSeparation.Gap
+public import SpechtRankSeparation.MatrixResults
+public import SpechtRankSeparation.Sites.Square
+public import OAI.LinearAlgebra.SpectralBooks.EveryField
+
+@[expose] public section
 
 /-! A common point for the balanced partition arrays and the rank theorems
 at the last layer and throughout the extended density range. -/

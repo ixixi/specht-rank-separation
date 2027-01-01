@@ -1,9 +1,16 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Algebra.Field.Basic
-import Mathlib.Logic.Equiv.Prod
-import Mathlib.Logic.Equiv.Sum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Algebra.Field.Basic
+public import Mathlib.Logic.Equiv.Prod
+public import Mathlib.Logic.Equiv.Sum
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Coefficient tensors on a finite set of named sites

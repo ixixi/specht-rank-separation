@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.BookCornerIncrement
-import OAI.LinearAlgebra.SpectralBooks.Book.BookFacetPrice
-import OAI.LinearAlgebra.SpectralBooks.Book.BookTangentMarginal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookCornerIncrement
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookFacetPrice
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookTangentMarginal
+
+@[expose] public section
 
 /-! # The outward sphere comparison from the doubled cubes
 

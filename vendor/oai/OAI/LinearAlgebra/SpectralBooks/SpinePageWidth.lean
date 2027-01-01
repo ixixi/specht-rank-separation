@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
-import OAI.LinearAlgebra.SpectralBooks.SpineBall
-import OAI.LinearAlgebra.SpectralBooks.SpineGaussian
-import OAI.LinearAlgebra.SpectralBooks.Width
-import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookNormal
+public import OAI.LinearAlgebra.SpectralBooks.SpineBall
+public import OAI.LinearAlgebra.SpectralBooks.SpineGaussian
+public import OAI.LinearAlgebra.SpectralBooks.Width
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite spine and page widths

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMClock
-import OAI.Computability.VPVNP.RAMSiteInput
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMClock
+public import OAI.Computability.VPVNP.RAMSiteInput
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Processor strings and counters at large lengths

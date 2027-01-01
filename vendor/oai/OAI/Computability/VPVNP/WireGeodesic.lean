@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.SpectralRealizable
-import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralRealizable
+public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+
+@[expose] public section
 
 /-!
 # Fractional points in the spectral wire geometry

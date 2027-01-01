@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.FiniteIntervalPoint
-import OAI.LinearAlgebra.SpectralBooks.FinitePriceSpace
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.FiniteIntervalPoint
+public import OAI.LinearAlgebra.SpectralBooks.FinitePriceSpace
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+
+@[expose] public section
 
 /-! # A metric midpoint extension preserving all finite tensor prices
 

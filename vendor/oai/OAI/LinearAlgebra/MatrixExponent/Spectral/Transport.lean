@@ -1,11 +1,18 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Ring
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
-import OAI.LinearAlgebra.TensorSpectrum.CharacterPower
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Ring
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
+public import OAI.LinearAlgebra.TensorSpectrum.CharacterPower
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

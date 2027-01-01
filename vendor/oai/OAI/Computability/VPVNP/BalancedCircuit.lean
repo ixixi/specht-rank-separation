@@ -1,7 +1,11 @@
-import OAI.Computability.VPVNP.BalancedGrammar
-import OAI.Computability.VPVNP.BalancedCoefficients
-import OAI.Computability.VPVNP.CircuitGrammar
-import Mathlib.LinearAlgebra.Matrix.Rank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.BalancedGrammar
+public import OAI.Computability.VPVNP.BalancedCoefficients
+public import OAI.Computability.VPVNP.CircuitGrammar
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+@[expose] public section
 
 /-!
 # Balanced rank decompositions of exact circuits

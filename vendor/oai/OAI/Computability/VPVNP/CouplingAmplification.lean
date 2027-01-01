@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.ExteriorLevelRates
-import OAI.Computability.VPVNP.SpectralGeometry
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ExteriorLevelRates
+public import OAI.Computability.VPVNP.SpectralGeometry
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Amplification of the endpoint-coupling estimate

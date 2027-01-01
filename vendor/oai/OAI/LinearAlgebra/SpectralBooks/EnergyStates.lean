@@ -1,7 +1,14 @@
-import Mathlib.Analysis.SpecialFunctions.Log.Summable
-import Mathlib.Analysis.SpecialFunctions.Exp
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Fermion
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.SpecialFunctions.Log.Summable
+public import Mathlib.Analysis.SpecialFunctions.Exp
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Fermion
+public import Mathlib.Tactic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Finite fermionic energy states and their partition function
 

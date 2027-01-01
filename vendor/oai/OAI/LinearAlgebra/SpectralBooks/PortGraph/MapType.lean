@@ -1,6 +1,10 @@
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Tactic.DeriveFintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Tactic.DeriveFintype
+
+@[expose] public section
 
 /-! # Local types for the sum over rooted numbered maps -/
 

@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Valued.Extension
-import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
-import Mathlib.LinearAlgebra.Lagrange
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
-import Mathlib.Algebra.Algebra.Tower
-import Mathlib.RingTheory.Valuation.Basic
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Extension
+public import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+public import Mathlib.LinearAlgebra.Lagrange
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Placements
+public import Mathlib.Algebra.Algebra.Tower
+public import Mathlib.RingTheory.Valuation.Basic
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Evaluating tensor prices on coordinate arrays -/
 

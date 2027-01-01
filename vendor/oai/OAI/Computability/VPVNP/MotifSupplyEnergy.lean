@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.MotifGrid
-import OAI.Computability.VPVNP.MotifSelector
-import OAI.Computability.VPVNP.WireSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MotifGrid
+public import OAI.Computability.VPVNP.MotifSelector
+public import OAI.Computability.VPVNP.WireSpectrum
+
+@[expose] public section
 
 /-!
 # Positive spectral energy of a connected supply motif

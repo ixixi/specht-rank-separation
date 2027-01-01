@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PrimedStackRAMCode
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedStackRAMCode
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Structured finite jump tables for the auxiliary burst RAM

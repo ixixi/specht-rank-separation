@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.MarkedExteriorBound
-import OAI.Computability.VPVNP.MarkedPowers
-import OAI.Computability.VPVNP.MarkedMove
-import OAI.Computability.VPVNP.WireGeodesic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MarkedExteriorBound
+public import OAI.Computability.VPVNP.MarkedPowers
+public import OAI.Computability.VPVNP.MarkedMove
+public import OAI.Computability.VPVNP.WireGeodesic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Relocation of one marked tensor index

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.MachinePadding
-import OAI.LinearAlgebra.SpectralBooks.MachineLookup
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.MachinePadding
+public import OAI.LinearAlgebra.SpectralBooks.MachineLookup
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The signed universal witness polynomial
 

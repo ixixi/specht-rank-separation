@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.QueryMachine
-import OAI.Computability.VPVNP.QueryClock
-import OAI.Computability.VPVNP.ProgramLength
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.QueryMachine
+public import OAI.Computability.VPVNP.QueryClock
+public import OAI.Computability.VPVNP.ProgramLength
+
+@[expose] public section
 
 /-!
 # Query predicates as coefficients of the explicit family

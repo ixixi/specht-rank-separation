@@ -1,4 +1,8 @@
-import OAI.Computability.RationalHitting.StackSimulation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.RationalHitting.StackSimulation
+
+@[expose] public section
 
 namespace OAI
 

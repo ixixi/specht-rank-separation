@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0214
-import OAI.Computability.BorderVNP.PlaneProof.S0115
-import OAI.Computability.BorderVNP.PlaneProof.S0097
-import OAI.Computability.BorderVNP.PlaneProof.S0238
-import OAI.Computability.BorderVNP.PlaneProof.S0242
-import OAI.Computability.BorderVNP.PlaneProof.S0236
-import OAI.Computability.BorderVNP.PlaneProof.S0237
-import OAI.Computability.BorderVNP.PlaneProof.S0241
-import OAI.Computability.BorderVNP.PlaneProof.S0197
-import OAI.Computability.BorderVNP.PlaneProof.S0163
-import OAI.Computability.BorderVNP.PlaneProof.S0151
-import OAI.Computability.BorderVNP.PlaneProof.S0243
-import OAI.Computability.BorderVNP.PlaneProof.S0177
-import OAI.Computability.BorderVNP.PlaneProof.S0232
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0214
+public import OAI.Computability.BorderVNP.PlaneProof.S0115
+public import OAI.Computability.BorderVNP.PlaneProof.S0097
+public import OAI.Computability.BorderVNP.PlaneProof.S0238
+public import OAI.Computability.BorderVNP.PlaneProof.S0242
+public import OAI.Computability.BorderVNP.PlaneProof.S0236
+public import OAI.Computability.BorderVNP.PlaneProof.S0237
+public import OAI.Computability.BorderVNP.PlaneProof.S0241
+public import OAI.Computability.BorderVNP.PlaneProof.S0197
+public import OAI.Computability.BorderVNP.PlaneProof.S0163
+public import OAI.Computability.BorderVNP.PlaneProof.S0151
+public import OAI.Computability.BorderVNP.PlaneProof.S0243
+public import OAI.Computability.BorderVNP.PlaneProof.S0177
+public import OAI.Computability.BorderVNP.PlaneProof.S0232
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

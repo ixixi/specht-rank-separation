@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Path
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Place
+
+@[expose] public section
 
 /-!
 # Ordinary linear combinations and bipartite decompositions

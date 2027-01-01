@@ -1,9 +1,13 @@
-import OAI.Computability.VPVNP.UniversalMachine
-import Mathlib.Tactic.DeriveFintype
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.UniversalMachine
+public import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # The output wires of the coefficient machine's table decoder

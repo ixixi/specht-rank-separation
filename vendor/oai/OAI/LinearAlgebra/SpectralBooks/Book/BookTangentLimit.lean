@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.Book.BookBlowup
-import OAI.LinearAlgebra.SpectralBooks.BookComparison
-import OAI.LinearAlgebra.SpectralBooks.BookFlatHull
-import OAI.LinearAlgebra.SpectralBooks.Book.BookTangent
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookBlowup
+public import OAI.LinearAlgebra.SpectralBooks.BookComparison
+public import OAI.LinearAlgebra.SpectralBooks.BookFlatHull
+public import OAI.LinearAlgebra.SpectralBooks.Book.BookTangent
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The tangent flat and the point on the other page in the metric ultralimit

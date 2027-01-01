@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Comparison
-import OAI.LinearAlgebra.SpectralBooks.Sector
-import OAI.LinearAlgebra.SpectralBooks.SectorSeminorm
-import OAI.LinearAlgebra.SpectralBooks.SectorQuadratic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Comparison
+public import OAI.LinearAlgebra.SpectralBooks.Sector
+public import OAI.LinearAlgebra.SpectralBooks.SectorSeminorm
+public import OAI.LinearAlgebra.SpectralBooks.SectorQuadratic
+
+@[expose] public section
 
 /-! # Euclidean sectors spanned by rays of linear separation -/
 

@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.HCForward
-import OAI.Computability.VPVNP.HCGadgetSpanning
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.HCForward
+public import OAI.Computability.VPVNP.HCGadgetSpanning
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! The assignment traversal connects all track and clause vertices in one directed cycle. -/
 

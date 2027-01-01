@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeBoundaryBits
-import OAI.Computability.VPVNP.RAMValidatorBoundary
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeBoundaryBits
+public import OAI.Computability.VPVNP.RAMValidatorBoundary
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Decision of the RAM boundary tape pass

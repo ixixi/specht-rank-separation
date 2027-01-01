@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PermutationCover
-import Mathlib.Tactic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PermutationCover
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Passing to the limit in the permutation stretch
 

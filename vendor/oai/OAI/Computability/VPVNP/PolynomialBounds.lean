@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.Classes
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.Classes
+
+@[expose] public section
 
 /-!
 # Closure properties of nonuniform polynomial bounds

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.ZariskiCurve
-import Mathlib.LinearAlgebra.Dual.Lemmas
-import Mathlib.LinearAlgebra.Pi
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ZariskiCurve
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+public import Mathlib.LinearAlgebra.Pi
+
+@[expose] public section
 
 /-! # Powers of tensors in an affine Zariski closure
 

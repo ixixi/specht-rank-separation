@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
-import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarForestEuler
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarForestEuler
+
+@[expose] public section
 
 /-! # Euler counts for an assembly of patch forests
 

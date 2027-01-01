@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Tensor
-import Mathlib.Analysis.Subadditive
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Tensor
+public import Mathlib.Analysis.Subadditive
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The limit defining asymptotic tensor rank
 

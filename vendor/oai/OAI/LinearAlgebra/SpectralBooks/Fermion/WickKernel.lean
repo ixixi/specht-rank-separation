@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickModes
-import Mathlib.RingTheory.PowerSeries.WellKnown
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickModes
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Integral expansions of the fermionic contraction kernel
 

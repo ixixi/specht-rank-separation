@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeWord
-import Mathlib.Data.Nat.ModEq
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeWord
+public import Mathlib.Data.Nat.ModEq
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Multiplication on fixed-width bit tapes

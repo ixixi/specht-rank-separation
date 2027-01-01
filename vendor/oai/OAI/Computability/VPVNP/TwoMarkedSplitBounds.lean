@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.MarkedEndpointOperation
-import OAI.Computability.VPVNP.MarkedSplitBound
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MarkedEndpointOperation
+public import OAI.Computability.VPVNP.MarkedSplitBound
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Endpoint estimates for the children of an exterior split

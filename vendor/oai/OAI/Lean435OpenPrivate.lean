@@ -1,7 +1,15 @@
-import Lean.Elab.Command
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Lean.Elab.Command
+public meta import Lean.Elab.Command
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- A compatibility command for importing selected private names from a
-specific non-module file, after regrouping the original source files.
+specific source file, after regrouping the original source files.
 Only the current section's open declarations change. -/
 
 open Lean Elab Command in

@@ -1,5 +1,12 @@
-import Mathlib.Analysis.Convex.KreinMilman
-import Mathlib.Geometry.Convex.Cone.Pointed
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.KreinMilman
+public import Mathlib.Geometry.Convex.Cone.Pointed
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Extreme positive states in spectral comparison
 

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
-import Mathlib.GroupTheory.Perm.Fin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPortRotation
+public import Mathlib.GroupTheory.Perm.Fin
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The rotation obtained by reading port numbers cyclically -/
 

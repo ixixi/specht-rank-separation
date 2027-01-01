@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.CompanionPaidFromProfile
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.CompanionPaidFromProfile
+
+@[expose] public section
 
 /-! Transport the certified one-copy decomposition to the field where the companion
 measures its image closure. Every table entry is mapped by the supplied ring homomorphism. -/

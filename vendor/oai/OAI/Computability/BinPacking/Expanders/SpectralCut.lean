@@ -1,12 +1,16 @@
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
-import OAI.Computability.BinPacking.Information.GameDecoder
-import OAI.Computability.BinPacking.PCP.CloudRounding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+public import OAI.Computability.BinPacking.Information.GameDecoder
+public import OAI.Computability.BinPacking.PCP.CloudRounding
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PrimedInputRAMFlowRun
-import OAI.Computability.VPVNP.PrimedInputRAMHeaders
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedInputRAMFlowRun
+public import OAI.Computability.VPVNP.PrimedInputRAMHeaders
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Fixed word code for the two input passes

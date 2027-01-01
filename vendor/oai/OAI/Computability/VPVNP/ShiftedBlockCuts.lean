@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.ShiftedModeIdentity
-import OAI.Computability.VPVNP.ShiftedFactorization
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ShiftedModeIdentity
+public import OAI.Computability.VPVNP.ShiftedFactorization
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # From shifted Fock modes to the two crossing factorizations

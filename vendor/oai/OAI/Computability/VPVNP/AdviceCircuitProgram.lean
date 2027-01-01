@@ -1,4 +1,8 @@
-import Mathlib.Data.List.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.List.Defs
+
+@[expose] public section
 
 /-!
 # Boolean circuit instructions for the coefficient-query interpreter

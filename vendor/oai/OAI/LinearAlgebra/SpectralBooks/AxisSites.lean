@@ -1,5 +1,9 @@
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Data.Sym.Card
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Data.Sym.Card
+
+@[expose] public section
 
 /-! # The center, signed unit vectors, and unordered pairs of sites in the crossing -/
 

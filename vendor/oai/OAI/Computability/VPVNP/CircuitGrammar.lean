@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.CircuitGrammarSpan
-import OAI.Computability.VPVNP.ParseGrammar
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.CircuitGrammarSpan
+public import OAI.Computability.VPVNP.ParseGrammar
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Graded parse labels for exact circuits

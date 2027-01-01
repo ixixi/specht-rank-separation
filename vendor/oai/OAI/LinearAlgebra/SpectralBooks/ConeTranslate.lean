@@ -1,4 +1,8 @@
-import OAI.Geometry.HyperbolicGroups.CATZero
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Geometry.HyperbolicGroups.CATZero
+
+@[expose] public section
 
 /-! Signed translations along an axis in a CAT(0) cone. -/
 

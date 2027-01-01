@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetHardness
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetHardness
+
+@[expose] public section
 
 /-! # Hard families obtained by projections of directed Hamiltonian cycles -/
 

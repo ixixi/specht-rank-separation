@@ -1,5 +1,9 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Adapted to Lean 4.35.0 and the corresponding mathlib API. -/
-import Mathlib
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Homeomorphisms of compact convex sets

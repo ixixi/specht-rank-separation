@@ -1,13 +1,20 @@
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
-import OAI.LinearAlgebra.MatrixExponent.Valued.Restriction
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Basic.Real.Basic
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Rank
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Semiring
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Restriction
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Transport
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Basic.Real.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Rank
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Wire
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Grouping local coordinates by a map of sites

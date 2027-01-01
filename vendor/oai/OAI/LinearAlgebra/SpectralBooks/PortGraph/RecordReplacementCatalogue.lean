@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementList
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCoefficient
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementList
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCoefficient
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+
+@[expose] public section
 
 /-! # Shared template catalogue, root flags and table entries of one round -/
 

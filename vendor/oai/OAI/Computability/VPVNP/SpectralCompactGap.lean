@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.SpectralLocalizationCone
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.Compact
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralLocalizationCone
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 
 /-!
 # Compactness margins for spectral comparison and exact extension

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalCone
-import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.FiniteConeClosed
-import Mathlib.Analysis.Convex.Cone.Dual
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.RationalCone
+public import OAI.LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.FiniteConeClosed
+public import Mathlib.Analysis.Convex.Cone.Dual
+
+@[expose] public section
 
 namespace OAI
 

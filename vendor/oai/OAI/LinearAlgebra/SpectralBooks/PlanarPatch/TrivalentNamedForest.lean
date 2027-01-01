@@ -1,9 +1,16 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Import just the geometry lemmas used here. -/
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentVertexCycles
-import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnWord
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
-import OAI.Geometry.HyperbolicGroups.PictureLeaf
-import OAI.Geometry.HyperbolicGroups.SpectralPictureEquiv
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentVertexCycles
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnWord
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+public import OAI.Geometry.HyperbolicGroups.PictureLeaf
+public import OAI.Geometry.HyperbolicGroups.SpectralPictureEquiv
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # First return of the actual tree forest in named dart coordinates
 

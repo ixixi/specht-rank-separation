@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nodes
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.OneIndexRelocation
-import OAI.LinearAlgebra.SpectralBooks.IndependentRelocation
-import OAI.LinearAlgebra.SpectralBooks.Coupling
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nodes
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.OneIndexRelocation
+public import OAI.LinearAlgebra.SpectralBooks.IndependentRelocation
+public import OAI.LinearAlgebra.SpectralBooks.Coupling
+
+@[expose] public section
 
 /-! # Independent relocation at a wire split node
 

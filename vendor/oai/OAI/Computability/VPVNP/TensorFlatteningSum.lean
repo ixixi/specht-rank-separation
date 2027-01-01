@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.TensorFlattening
-import OAI.Computability.VPVNP.TensorDistributivity
-import OAI.Computability.VPVNP.FlatteningBlockRank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.TensorFlattening
+public import OAI.Computability.VPVNP.TensorDistributivity
+public import OAI.Computability.VPVNP.FlatteningBlockRank
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Direct sums in one-party flattenings

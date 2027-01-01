@@ -1,16 +1,23 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Bounds
-import OAI.LinearAlgebra.MatrixExponent.FieldExtension
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
-import OAI.LinearAlgebra.MatrixExponent.UpperBound
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Threshold
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Support
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
-import Mathlib.Analysis.Subadditive
-import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Bounds
+public import OAI.LinearAlgebra.MatrixExponent.FieldExtension
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
+public import OAI.LinearAlgebra.MatrixExponent.UpperBound
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Threshold
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Support
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+public import Mathlib.Analysis.Subadditive
+public import OAI.LinearAlgebra.TensorSpectrum.TagGrowth
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

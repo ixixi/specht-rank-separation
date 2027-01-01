@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionTower
-import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionSegments
-import OAI.LinearAlgebra.SpectralBooks.MetricLimitComplete
-import OAI.LinearAlgebra.SpectralBooks.SpectralMetricLimit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+public import OAI.LinearAlgebra.SpectralBooks.GeodesicExtensionSegments
+public import OAI.LinearAlgebra.SpectralBooks.MetricLimitComplete
+public import OAI.LinearAlgebra.SpectralBooks.SpectralMetricLimit
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # A complete geodesic extension of a spectral space with exact midpoints
 

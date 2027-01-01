@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortWiringClass
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PortWiringClass
+
+@[expose] public section
 
 /-! # The coordinate representative of a width-weighted chord graph -/
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.TensorFiniteDescent
-import OAI.LinearAlgebra.SpectralBooks.TensorRestrictionSpecialize
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TensorFiniteDescent
+public import OAI.LinearAlgebra.SpectralBooks.TensorRestrictionSpecialize
+
+@[expose] public section
 
 /-! # Spectral comparisons of ground tensors after any scalar extension -/
 

@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContour
-import OAI.Geometry.HyperbolicGroups.BoundaryList
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContour
+public import OAI.Geometry.HyperbolicGroups.BoundaryList
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Boundary words of numbered patch records
 

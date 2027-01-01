@@ -1,5 +1,8 @@
-import SpechtRankSeparation.Sites.Translation
-import OAI.LinearAlgebra.SpectralBooks.FacetCube
+module
+public import SpechtRankSeparation.Sites.Translation
+public import OAI.LinearAlgebra.SpectralBooks.FacetCube
+
+@[expose] public section
 
 /-! A short segment connecting the two outer slabs interchanges a pair
 of vertices. The price is constant on its initial part by translation.

@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.GroundFieldComparison
-import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
-import OAI.LinearAlgebra.SpectralBooks.ConcreteSpectrum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroundFieldComparison
+public import OAI.LinearAlgebra.SpectralBooks.CutSpectrum
+public import OAI.LinearAlgebra.SpectralBooks.ConcreteSpectrum
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Selecting a normalized spectral point in a one-party extension

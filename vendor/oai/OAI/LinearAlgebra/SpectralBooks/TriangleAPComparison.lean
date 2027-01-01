@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.TriangleAPDiagonal
-import OAI.LinearAlgebra.SpectralBooks.TriangleAPDegeneration
-import OAI.LinearAlgebra.SpectralBooks.RestrictionClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.TriangleAPDiagonal
+public import OAI.LinearAlgebra.SpectralBooks.TriangleAPDegeneration
+public import OAI.LinearAlgebra.SpectralBooks.RestrictionClosure
+
+@[expose] public section
 
 /-! # The comparison between the triangle of wires and the common pair of labels -/
 

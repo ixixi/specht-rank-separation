@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Processor.LocalReceive
-import OAI.LinearAlgebra.MatrixExponent.Processor.PinIndexRead
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Processor.LocalReceive
+public import OAI.LinearAlgebra.MatrixExponent.Processor.PinIndexRead
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Local slot numbers at a fixed cut

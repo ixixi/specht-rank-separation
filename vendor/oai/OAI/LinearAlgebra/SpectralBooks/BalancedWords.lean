@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.FactorialEstimate
-import OAI.LinearAlgebra.SpectralBooks.WordPermutations
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FactorialEstimate
+public import OAI.LinearAlgebra.SpectralBooks.WordPermutations
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Counting balanced words
 

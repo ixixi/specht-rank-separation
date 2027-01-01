@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsModel
-import OAI.Computability.VPVNP.RAMTapeSortLayerRowsPost
-import OAI.Computability.VPVNP.RAMTapeSortRowProgram
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsModel
+public import OAI.Computability.VPVNP.RAMTapeSortLayerRowsPost
+public import OAI.Computability.VPVNP.RAMTapeSortRowProgram
+
+@[expose] public section
 
 /-!
 # Composing the address, record and counter controls for one sorting layer

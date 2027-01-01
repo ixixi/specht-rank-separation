@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Tag
-import Mathlib.Analysis.MeanInequalities
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Model
-import OAI.LinearAlgebra.MatrixExponent.Upper.Character.PermutationPowers
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.CharacterRank
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.Tag
+public import Mathlib.Analysis.MeanInequalities
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Model
+public import OAI.LinearAlgebra.MatrixExponent.Upper.Character.PermutationPowers
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.CharacterRank
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Weights
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Mask
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Rows
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # A mean bound for a shared label, including zero branches -/

@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.SplitWires
-import OAI.Computability.VPVNP.TensorExtensionMatching
-import OAI.Computability.VPVNP.TensorFlatteningPoint
-import OAI.Computability.VPVNP.WireGeodesic
-import Mathlib.Analysis.SpecialFunctions.Log.Base
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SplitWires
+public import OAI.Computability.VPVNP.TensorExtensionMatching
+public import OAI.Computability.VPVNP.TensorFlatteningPoint
+public import OAI.Computability.VPVNP.WireGeodesic
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Prescribing both distances to a new party

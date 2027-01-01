@@ -1,5 +1,9 @@
-import OAI.Computability.BinPacking.CookLevin.OutputOrder
-import OAI.Computability.VPVNP.VerifierMachineCook
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.BinPacking.CookLevin.OutputOrder
+public import OAI.Computability.VPVNP.VerifierMachineCook
+
+@[expose] public section
 
 /-!
 # Compiling finite arrays of local Boolean formulas

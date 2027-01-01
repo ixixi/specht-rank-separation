@@ -1,12 +1,19 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Issue
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Length
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Network
-import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Issue
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Length
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.TraceNet
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Trail.One
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Template.Network
+public import OAI.LinearAlgebra.MatrixExponent.BatchDescent.Transform
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # A common description for all branches of one wire-saving step -/
 

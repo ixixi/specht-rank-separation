@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarFirstReturn
-import OAI.Geometry.HyperbolicGroups.BoundaryList
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarFirstReturn
+public import OAI.Geometry.HyperbolicGroups.BoundaryList
+
+@[expose] public section
 
 /-! # The return permutation inside each glued occurrence -/
 

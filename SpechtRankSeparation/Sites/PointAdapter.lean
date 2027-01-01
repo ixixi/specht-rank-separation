@@ -1,9 +1,12 @@
-import SpechtRankSeparation.Sites.Balance
-import SpechtRankSeparation.DirectSum
-import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+module
+public import SpechtRankSeparation.Sites.Balance
+public import SpechtRankSeparation.DirectSum
+public import OAI.LinearAlgebra.SpectralBooks.SpectralSpace
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+
+@[expose] public section
 
 /-! Three-party arrays as placed tensors. -/
 noncomputable section

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.StretchPriceModel
-import OAI.LinearAlgebra.SpectralBooks.SubsetPriceOrdinary
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.StretchPriceModel
+public import OAI.LinearAlgebra.SpectralBooks.SubsetPriceOrdinary
+
+@[expose] public section
 
 /-!
 # Prices in the presence of auxiliary sites

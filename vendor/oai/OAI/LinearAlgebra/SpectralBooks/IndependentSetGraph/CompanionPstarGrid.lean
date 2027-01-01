@@ -1,6 +1,10 @@
-import OAI.Computability.BorderVNP.TransferInteger
-import OAI.Computability.VPVNP.PolynomialBounds
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.HamiltonianProjectionHardness
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.BorderVNP.TransferInteger
+public import OAI.Computability.VPVNP.PolynomialBounds
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.HamiltonianProjectionHardness
+
+@[expose] public section
 
 /-! # Subcubic independent-set projections onto the companion's signed polynomial -/
 

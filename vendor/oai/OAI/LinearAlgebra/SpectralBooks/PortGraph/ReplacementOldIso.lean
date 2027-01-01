@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssemblyIso
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairRecovery
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssemblyIso
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementPairRecovery
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Reindexing an assembly of old records
 

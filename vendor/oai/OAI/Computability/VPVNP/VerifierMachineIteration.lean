@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineRegisters
-import OAI.Computability.VPVNP.VerifierMachineNetwork
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineRegisters
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Iterating the universal verifier on its bounded tape window

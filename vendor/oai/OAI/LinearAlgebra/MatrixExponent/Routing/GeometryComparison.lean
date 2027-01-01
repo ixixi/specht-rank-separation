@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Round
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometrySector
-import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Crossing.Form
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
-import OAI.LinearAlgebra.MatrixExponent.Sphere.FusedTerms
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Round
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometrySector
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Crossing.Form
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.FusedTerms
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # A fixed schedule of local interventions

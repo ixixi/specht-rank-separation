@@ -1,7 +1,14 @@
-import Mathlib.Algebra.Ring.Basic
-import Mathlib.Basic.Countable.Basic
-import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
-import Mathlib.Tactic.Abel
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Ring.Basic
+public import Mathlib.Basic.Countable.Basic
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import Mathlib.Tactic.Abel
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Additive group completion for the spectral localization

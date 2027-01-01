@@ -1,4 +1,8 @@
-import Mathlib.RingTheory.Nullstellensatz
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.RingTheory.Nullstellensatz
+
+@[expose] public section
 
 /-!
 # Descent of exact polynomial computations

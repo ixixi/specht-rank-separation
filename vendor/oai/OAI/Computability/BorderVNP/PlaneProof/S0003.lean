@@ -1,24 +1,31 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import Mathlib.FieldTheory.Finite.GaloisField
-import Mathlib.FieldTheory.IsAlgClosed.Basic
-import Mathlib.Data.Nat.Log
-import Mathlib.Data.Nat.Size
-import Mathlib.Tactic
-import OAI.Computability.VPVNP.CircuitComposition
-import OAI.Computability.VPVNP.ParseHistogram
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Finset.Sort
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.NumberTheory.NumberField.Ideal.Basic
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.FieldTheory.Finite.GaloisField
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Data.Nat.Size
+public import Mathlib.Tactic
+public import OAI.Computability.VPVNP.CircuitComposition
+public import OAI.Computability.VPVNP.ParseHistogram
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.NumberTheory.NumberField.Ideal.Basic
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.RingTheory.Localization.Away.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

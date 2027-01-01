@@ -1,8 +1,12 @@
-import Mathlib
-import OAI.Geometry.HyperbolicGroups.PictureMapFurther
-import OAI.Geometry.HyperbolicGroups.PermErasePair
-import OAI.Geometry.HyperbolicGroups.GeneralSwitch
-import OAI.Geometry.HyperbolicGroups.FaceWalk
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Geometry.HyperbolicGroups.PictureMapFurther
+public import OAI.Geometry.HyperbolicGroups.PermErasePair
+public import OAI.Geometry.HyperbolicGroups.GeneralSwitch
+public import OAI.Geometry.HyperbolicGroups.FaceWalk
+
+@[expose] public section
 
 namespace OAI
 

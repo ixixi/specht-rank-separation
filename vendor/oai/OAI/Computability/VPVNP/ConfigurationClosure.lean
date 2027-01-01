@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.SpectralRelabel
-import OAI.Computability.VPVNP.SubpartyNormalization
-import OAI.Computability.VPVNP.SpectralRealizable
-import OAI.Computability.VPVNP.ConfigurationLimits
-import Mathlib.Logic.Equiv.Set
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SpectralRelabel
+public import OAI.Computability.VPVNP.SubpartyNormalization
+public import OAI.Computability.VPVNP.SpectralRealizable
+public import OAI.Computability.VPVNP.ConfigurationLimits
+public import Mathlib.Logic.Equiv.Set
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Closure of finite wire configurations under coordinatewise limits
 

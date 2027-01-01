@@ -1,10 +1,13 @@
-import SpechtRankSeparation.Sites.Reflection
-import SpechtRankSeparation.Sites.Grid
-import OAI.LinearAlgebra.SpectralBooks.BinaryJointConvexity
-import OAI.LinearAlgebra.SpectralBooks.FiniteIntervalExtension
-import OAI.LinearAlgebra.SpectralBooks.GridCubeExtension
-import OAI.LinearAlgebra.SpectralBooks.CrossDistance
-import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+module
+public import SpechtRankSeparation.Sites.Reflection
+public import SpechtRankSeparation.Sites.Grid
+public import OAI.LinearAlgebra.SpectralBooks.BinaryJointConvexity
+public import OAI.LinearAlgebra.SpectralBooks.FiniteIntervalExtension
+public import OAI.LinearAlgebra.SpectralBooks.GridCubeExtension
+public import OAI.LinearAlgebra.SpectralBooks.CrossDistance
+public import OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+
+@[expose] public section
 
 /-! Reflection symmetry in the spectral plane. The two private copies
 of a doubled square have exactly the old prices at half scale, doubled.

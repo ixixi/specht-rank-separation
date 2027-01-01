@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.LinearNormalizationLine
-import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.LinearNormalizationLine
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
+
+@[expose] public section
 
 /-!
 # Integrality from a polynomial restricted to a line

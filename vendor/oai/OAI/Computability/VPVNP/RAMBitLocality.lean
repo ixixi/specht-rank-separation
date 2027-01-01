@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMBitTranscript
-import OAI.Computability.VPVNP.RAMValidatorLocality
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMBitTranscript
+public import OAI.Computability.VPVNP.RAMValidatorLocality
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The incident-bit input of a single RAM validator

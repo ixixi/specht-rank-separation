@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeAddressLogRestore
-import OAI.Computability.VPVNP.RAMTapeAddressLogValues
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeAddressLogRestore
+public import OAI.Computability.VPVNP.RAMTapeAddressLogValues
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Private log lookup on a fixed finite bit-stack machine

@@ -1,9 +1,16 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0011
-import OAI.Computability.QuantumFactoring.WordBlocks
-import OAI.Computability.QuantumFactoring.ModularMultiply
-import OAI.Computability.BinPacking.CookLevin.MachineCircuit
-import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import OAI.Computability.BorderVNP.PlaneProof.S0011
+public import OAI.Computability.QuantumFactoring.WordBlocks
+public import OAI.Computability.QuantumFactoring.ModularMultiply
+public import OAI.Computability.BinPacking.CookLevin.MachineCircuit
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

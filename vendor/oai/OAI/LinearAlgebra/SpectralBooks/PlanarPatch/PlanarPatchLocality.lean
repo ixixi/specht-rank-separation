@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
-import Mathlib.Combinatorics.SimpleGraph.Metric
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Locality of planar patch selection
 

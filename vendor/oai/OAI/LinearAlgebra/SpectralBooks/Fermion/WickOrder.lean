@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFields
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFields
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Partial matchings in the product of two normal-ordered fermion words
 

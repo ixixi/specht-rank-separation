@@ -1,10 +1,17 @@
-import OAI.LinearAlgebra.MatrixExponent.Install.Weight
-import OAI.LinearAlgebra.MatrixExponent.Network
-import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Defs
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
-import OAI.LinearAlgebra.MatrixExponent.Network.Dense
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortBack
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Install.Weight
+public import OAI.LinearAlgebra.MatrixExponent.Network
+public import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Defs
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+public import OAI.LinearAlgebra.MatrixExponent.Network.Dense
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortBack
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Products of local weights on named bit indices -/

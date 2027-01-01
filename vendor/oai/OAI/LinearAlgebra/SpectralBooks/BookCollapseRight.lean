@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.GroupedProduct
-import OAI.LinearAlgebra.SpectralBooks.BookFiber
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroupedProduct
+public import OAI.LinearAlgebra.SpectralBooks.BookFiber
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The placement grouping the right-hand family at the common site -/
 

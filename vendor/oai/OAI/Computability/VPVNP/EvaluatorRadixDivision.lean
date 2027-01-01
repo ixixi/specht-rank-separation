@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.PrimedCounterBits
-import OAI.Computability.VPVNP.RAMTapeDivision
-import OAI.Computability.VPVNP.RAMTapeRoutinePorts
-import OAI.Computability.VPVNP.StructuredStackLoop
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedCounterBits
+public import OAI.Computability.VPVNP.RAMTapeDivision
+public import OAI.Computability.VPVNP.RAMTapeRoutinePorts
+public import OAI.Computability.VPVNP.StructuredStackLoop
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Binary-to-radix conversion for the streamed evaluator

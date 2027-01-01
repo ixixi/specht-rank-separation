@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.GeometricRestriction
-import OAI.LinearAlgebra.SpectralBooks.TriangleAPFormat
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GeometricRestriction
+public import OAI.LinearAlgebra.SpectralBooks.TriangleAPFormat
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Specializing the wire triangle to arithmetic-progression support
 

@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import OAI.Computability.VPVNP.RAMTapeSuccessorCap
-import OAI.Computability.VPVNP.RAMTapePublicExprArithmetic
-import Mathlib.Tactic.FinCases
-import OAI.Computability.VPVNP.RAMTapeInputFields
-import OAI.Computability.VPVNP.CircuitGrammar
-import OAI.Computability.VPVNP.GrammarSize
-import OAI.Computability.VPVNP.ParseHistogram
-import OAI.Computability.BorderVNP.PlaneProof.S0001
-import OAI.Computability.VPVNP.PairedFamily
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Data.Fintype.BigOperators
-import OAI.Computability.BorderVNP.PlaneProof.S0000
-import OAI.Computability.VPVNP.CompressionBudget
-import Mathlib.FieldTheory.Finite.Basic
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import OAI.Computability.VPVNP.RAMTapeSuccessorCap
+public import OAI.Computability.VPVNP.RAMTapePublicExprArithmetic
+public import Mathlib.Tactic.FinCases
+public import OAI.Computability.VPVNP.RAMTapeInputFields
+public import OAI.Computability.VPVNP.CircuitGrammar
+public import OAI.Computability.VPVNP.GrammarSize
+public import OAI.Computability.VPVNP.ParseHistogram
+public import OAI.Computability.BorderVNP.PlaneProof.S0001
+public import OAI.Computability.VPVNP.PairedFamily
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Data.Fintype.BigOperators
+public import OAI.Computability.BorderVNP.PlaneProof.S0000
+public import OAI.Computability.VPVNP.CompressionBudget
+public import Mathlib.FieldTheory.Finite.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

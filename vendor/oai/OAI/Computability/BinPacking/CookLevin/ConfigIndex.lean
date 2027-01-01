@@ -1,12 +1,19 @@
-import Mathlib.Data.Fintype.Option
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.List.Basic
-import Mathlib.Data.List.FinRange
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Logic.Function.Basic
-import OAI.Computability.BinPacking.CookLevin.BoundedExecution
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fintype.Option
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.List.Basic
+public import Mathlib.Data.List.FinRange
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Logic.Function.Basic
+public import OAI.Computability.BinPacking.CookLevin.BoundedExecution
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

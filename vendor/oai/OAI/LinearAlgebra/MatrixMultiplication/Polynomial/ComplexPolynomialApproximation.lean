@@ -1,8 +1,12 @@
-import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
-import Mathlib.LinearAlgebra.Lagrange
-import Mathlib.Algebra.Polynomial.Div
-import Mathlib.Algebra.Polynomial.BigOperators
-import Mathlib.Topology.Algebra.Polynomial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
+public import Mathlib.LinearAlgebra.Lagrange
+public import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.Algebra.Polynomial.BigOperators
+public import Mathlib.Topology.Algebra.Polynomial
+
+@[expose] public section
 
 namespace OAI
 

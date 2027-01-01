@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
-import Mathlib.Data.Nat.Sqrt
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
+public import Mathlib.Data.Nat.Sqrt
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Square output of side s and inner width proportional to its square root -/
 

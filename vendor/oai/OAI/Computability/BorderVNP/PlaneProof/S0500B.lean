@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Lean435GroupedPrivate
-import OAI.Computability.BorderVNP.PlaneProof.S0480
-import OAI.Computability.BorderVNP.PlaneProof.S0495
-import OAI.Computability.BorderVNP.PlaneProof.S0473
-import OAI.Computability.BorderVNP.PlaneProof.S0422B
-import OAI.Computability.BorderVNP.PlaneProof.S0495B
-import OAI.Computability.BorderVNP.PlaneProof.S0315
-import OAI.Computability.BorderVNP.PlaneProof.S0451B
-import OAI.Computability.BorderVNP.PlaneProof.S0427B
-import OAI.Computability.BorderVNP.PlaneProof.S0440B
-import OAI.Computability.BorderVNP.PlaneProof.S0486B
-import OAI.Computability.BorderVNP.PlaneProof.S0480B
-import OAI.Computability.BorderVNP.PlaneProof.S0428
-import OAI.Computability.BorderVNP.PlaneProof.S0467B
+public import OAI.Lean435GroupedPrivate
+public import OAI.Computability.BorderVNP.PlaneProof.S0480
+public import OAI.Computability.BorderVNP.PlaneProof.S0495
+public import OAI.Computability.BorderVNP.PlaneProof.S0473
+public import OAI.Computability.BorderVNP.PlaneProof.S0422B
+public import OAI.Computability.BorderVNP.PlaneProof.S0495B
+public import OAI.Computability.BorderVNP.PlaneProof.S0315
+public import OAI.Computability.BorderVNP.PlaneProof.S0451B
+public import OAI.Computability.BorderVNP.PlaneProof.S0427B
+public import OAI.Computability.BorderVNP.PlaneProof.S0440B
+public import OAI.Computability.BorderVNP.PlaneProof.S0486B
+public import OAI.Computability.BorderVNP.PlaneProof.S0480B
+public import OAI.Computability.BorderVNP.PlaneProof.S0428
+public import OAI.Computability.BorderVNP.PlaneProof.S0467B
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

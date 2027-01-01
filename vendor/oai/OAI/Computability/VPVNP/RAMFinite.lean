@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.RAMChain
-import OAI.Computability.VPVNP.RAMRecords
-import Mathlib.Data.Set.Finite.List
-import Mathlib.SetTheory.Cardinal.Finite
-import Mathlib.Tactic.DeriveFintype
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMChain
+public import OAI.Computability.VPVNP.RAMRecords
+public import Mathlib.Data.Set.Finite.List
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Tactic.DeriveFintype
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Finite path counts for burst RAMs

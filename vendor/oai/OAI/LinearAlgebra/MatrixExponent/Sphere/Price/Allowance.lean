@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Weight
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Proof.Accept
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
-import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Scales
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
-import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Weight
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Proof.Accept
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.General.Scales
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Per-cell credit certificates for every term of the expansion -/
 

@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundSpherical
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundSpherical
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
+
+@[expose] public section
 
 /-! # The certified map produced by a round of replacement -/
 

@@ -1,16 +1,23 @@
-import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
-import Mathlib.Analysis.SpecificLimits.Basic
-import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
-import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
-import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
-import OAI.LinearAlgebra.MatrixExponent.Routing.PartitionsPlane
-import Mathlib.Algebra.BigOperators.Field
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryPrices
-import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
-import OAI.LinearAlgebra.MatrixExponent.Prices.MovingForms
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Seating
-import OAI.LinearAlgebra.MatrixExponent.Valued.Shared
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Routing.Partitions
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Finite
+public import OAI.LinearAlgebra.MatrixExponent.Prices.WireRecovery
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Chord
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+public import OAI.LinearAlgebra.MatrixExponent.Routing.PartitionsPlane
+public import Mathlib.Algebra.BigOperators.Field
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryPrices
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Fields
+public import OAI.LinearAlgebra.MatrixExponent.Prices.MovingForms
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Print.Seating
+public import OAI.LinearAlgebra.MatrixExponent.Valued.Shared
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

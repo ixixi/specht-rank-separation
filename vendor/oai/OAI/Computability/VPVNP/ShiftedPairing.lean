@@ -1,16 +1,23 @@
-import Mathlib.Algebra.Group.Pi.Units
-import Mathlib.Data.Finset.Fin
-import Mathlib.Data.Matrix.Mul
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Data.Nat.Choose.Vandermonde
-import Mathlib.LinearAlgebra.ExteriorPower.Basis
-import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Matrix.Reindex
-import Mathlib.LinearAlgebra.Matrix.ToLin
-import Mathlib.Order.Hom.PowersetCard
-import Mathlib.Order.Interval.Finset.Fin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Group.Pi.Units
+public import Mathlib.Data.Finset.Fin
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Data.Nat.Choose.Vandermonde
+public import Mathlib.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Matrix.Reindex
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.Order.Hom.PowersetCard
+public import Mathlib.Order.Interval.Finset.Fin
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The integral pairing for shifted crossing

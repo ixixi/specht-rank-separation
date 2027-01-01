@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PermanentCoefficient
-import Mathlib.Algebra.Group.Fin.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentCoefficient
+public import Mathlib.Algebra.Group.Fin.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Variable rings in the permanent reduction

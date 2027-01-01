@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionLaurent
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionProduct
-import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionBalanced
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickMultiplier
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionLaurent
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionProduct
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.FermionBalanced
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickMultiplier
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Extracting the two shifted integer matrix products -/
 

@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.RAMTapePhysicalInput
-import OAI.Computability.VPVNP.RAMTapeSiteSizes
-import OAI.Computability.VPVNP.RAMTapeMapWord
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapePhysicalInput
+public import OAI.Computability.VPVNP.RAMTapeSiteSizes
+public import OAI.Computability.VPVNP.RAMTapeMapWord
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Starting the local validator on its physical tape
 

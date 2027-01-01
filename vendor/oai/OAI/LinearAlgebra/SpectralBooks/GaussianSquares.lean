@@ -1,7 +1,11 @@
-import Mathlib.MeasureTheory.Integral.Indicator
-import Mathlib.Probability.Distributions.Gaussian.Real
-import Mathlib.Probability.Independence.InfinitePi
-import Mathlib.Probability.StrongLaw
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.MeasureTheory.Integral.Indicator
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.Independence.InfinitePi
+public import Mathlib.Probability.StrongLaw
+
+@[expose] public section
 
 /-! # Mean square of independent standard Gaussian coordinates -/
 

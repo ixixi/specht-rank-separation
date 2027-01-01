@@ -1,11 +1,18 @@
-import OAI.LinearAlgebra.MatrixExponent.Radix.Defs
-import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
-import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
-import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
-import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
-import OAI.LinearAlgebra.MatrixExponent.Radix.Protocol
-import OAI.LinearAlgebra.MatrixExponent.Network.Dense
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Radix.Defs
+public import OAI.LinearAlgebra.MatrixExponent.Lookup.Scan
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+public import OAI.LinearAlgebra.MatrixExponent.Diagram.Permute
+public import OAI.LinearAlgebra.MatrixExponent.Radix.WideTag
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.SortOne
+public import OAI.LinearAlgebra.MatrixExponent.Radix.Protocol
+public import OAI.LinearAlgebra.MatrixExponent.Network.Dense
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

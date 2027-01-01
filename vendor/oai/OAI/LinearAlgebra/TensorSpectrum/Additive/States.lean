@@ -1,10 +1,14 @@
-import Mathlib.Analysis.Convex.Basic
-import Mathlib.Topology.Algebra.Ring.Real
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.Compactness.Compact
-import Mathlib.Topology.Algebra.Ring.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Analysis.Convex.Basic
+public import Mathlib.Topology.Algebra.Ring.Real
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.Compactness.Compact
+public import Mathlib.Topology.Algebra.Ring.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # The compact additive-state space in Appendix A.1

@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.PermanentInterior
-import OAI.Computability.VPVNP.PermanentExterior
-import OAI.Computability.VPVNP.PermanentLabels
-import OAI.Computability.VPVNP.ExactOneWeights
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PermanentInterior
+public import OAI.Computability.VPVNP.PermanentExterior
+public import OAI.Computability.VPVNP.PermanentLabels
+public import OAI.Computability.VPVNP.ExactOneWeights
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Weighted exact-one assignments as a projection of the permanent

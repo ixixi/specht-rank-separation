@@ -1,4 +1,8 @@
-import OAI.Computability.RationalHitting.Certificates
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.RationalHitting.Certificates
+
+@[expose] public section
 
 namespace OAI
 

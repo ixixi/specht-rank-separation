@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.DecoratedMaps.DecoratedMapClass
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DecoratedMaps.DecoratedMapClass
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Compiling the replacement tests into the uniform table

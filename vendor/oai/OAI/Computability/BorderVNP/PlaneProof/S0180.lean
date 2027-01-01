@@ -1,19 +1,26 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports and adapted proofs for Lean 4.35.0. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0171
-import OAI.Computability.BorderVNP.PlaneProof.S0172
-import OAI.Computability.BorderVNP.PlaneProof.S0102
-import OAI.Computability.BorderVNP.PlaneProof.S0173
-import OAI.Computability.QuantumFactoring.BitStackListCode
-import OAI.Computability.BorderVNP.PlaneProof.S0164
-import OAI.Computability.BorderVNP.PlaneProof.S0170
-import OAI.Computability.QuantumFactoring.BitStackBooleans
-import OAI.Computability.QuantumFactoring.BitStackConstants
-import OAI.Computability.QuantumFactoring.BitStackListOps
-import OAI.Computability.QuantumFactoring.BitStackListIndex
-import OAI.Computability.QuantumFactoring.BitStackListLength
-import OAI.Computability.QuantumFactoring.BitStackBoundedUnary
-import OAI.Computability.QuantumFactoring.BitStackOptions
-import OAI.Computability.QuantumFactoring.NativeAIGAddWrapper
+public import OAI.Computability.BorderVNP.PlaneProof.S0171
+public import OAI.Computability.BorderVNP.PlaneProof.S0172
+public import OAI.Computability.BorderVNP.PlaneProof.S0102
+public import OAI.Computability.BorderVNP.PlaneProof.S0173
+public import OAI.Computability.QuantumFactoring.BitStackListCode
+public import OAI.Computability.BorderVNP.PlaneProof.S0164
+public import OAI.Computability.BorderVNP.PlaneProof.S0170
+public import OAI.Computability.QuantumFactoring.BitStackBooleans
+public import OAI.Computability.QuantumFactoring.BitStackConstants
+public import OAI.Computability.QuantumFactoring.BitStackListOps
+public import OAI.Computability.QuantumFactoring.BitStackListIndex
+public import OAI.Computability.QuantumFactoring.BitStackListLength
+public import OAI.Computability.QuantumFactoring.BitStackBoundedUnary
+public import OAI.Computability.QuantumFactoring.BitStackOptions
+public import OAI.Computability.QuantumFactoring.NativeAIGAddWrapper
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

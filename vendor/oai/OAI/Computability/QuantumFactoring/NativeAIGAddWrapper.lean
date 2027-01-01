@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.NativeAIGAddProcedure
-import OAI.Computability.QuantumFactoring.NativeAIGKnownProcedure
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.NativeAIGAddProcedure
+public import OAI.Computability.QuantumFactoring.NativeAIGKnownProcedure
+
+@[expose] public section
 
 namespace OAI
 

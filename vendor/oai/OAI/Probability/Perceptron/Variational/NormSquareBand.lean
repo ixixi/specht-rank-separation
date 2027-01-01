@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Probability.Perceptron.Sphere.SphereIsometryMap
-import OAI.Probability.Perceptron.Pressure.FiniteTerminal
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Probability.Perceptron.Sphere.SphereIsometryMap
+public import OAI.Probability.Perceptron.Pressure.FiniteTerminal
+
+@[expose] public section
 
 namespace OAI
 

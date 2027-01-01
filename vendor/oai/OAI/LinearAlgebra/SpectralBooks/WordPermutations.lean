@@ -1,7 +1,11 @@
-import Mathlib.Algebra.Group.Action.Pretransitive
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Pi
-import Mathlib.GroupTheory.Perm.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Group.Action.Pretransitive
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.GroupTheory.Perm.Basic
+
+@[expose] public section
 
 /-! # Coordinate permutations of words of fixed content
 

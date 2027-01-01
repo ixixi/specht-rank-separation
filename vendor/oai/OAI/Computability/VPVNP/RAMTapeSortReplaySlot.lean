@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.RAMTapeSortDecision
-import OAI.Computability.VPVNP.RAMTapeSortRowAddress
-import OAI.Computability.VPVNP.RAMSortCost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortDecision
+public import OAI.Computability.VPVNP.RAMTapeSortRowAddress
+public import OAI.Computability.VPVNP.RAMSortCost
+
+@[expose] public section
 
 /-! # The decoded value and validity of an addressed sorting record
 

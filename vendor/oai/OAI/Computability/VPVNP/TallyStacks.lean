@@ -1,6 +1,13 @@
-import OAI.Computability.VPVNP.StructuredStackRuns
-import OAI.Computability.VPVNP.StructuredStackLoop
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.StructuredStackRuns
+public import OAI.Computability.VPVNP.StructuredStackLoop
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Unary registers in a fixed bit-stack program
 

@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.GreedyBasis
-import OAI.Computability.VPVNP.RankMinors
-import OAI.Computability.VPVNP.SmallPrime
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.LinearAlgebra.Matrix.AbsoluteValue
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.GreedyBasis
+public import OAI.Computability.VPVNP.RankMinors
+public import OAI.Computability.VPVNP.SmallPrime
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.LinearAlgebra.Matrix.AbsoluteValue
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Reduction of the bounded certificate matrix to prime characteristic

@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMBitLocality
-import OAI.Computability.VPVNP.UniversalMachine
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMBitLocality
+public import OAI.Computability.VPVNP.UniversalMachine
+
+@[expose] public section
 
 /-!
 # Input string of a live or primed site

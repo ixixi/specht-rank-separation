@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.Fermion
-import Mathlib.Data.Finset.Sort
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.Fermion
+public import Mathlib.Data.Finset.Sort
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Integer matrix elements of the normal-ordered fermion fields
 

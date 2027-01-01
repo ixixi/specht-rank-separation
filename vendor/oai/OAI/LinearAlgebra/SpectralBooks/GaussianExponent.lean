@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.DualExponent
-import OAI.LinearAlgebra.SpectralBooks.Flattening
-import OAI.LinearAlgebra.SpectralBooks.GaussianTest
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.DualExponent
+public import OAI.LinearAlgebra.SpectralBooks.Flattening
+public import OAI.LinearAlgebra.SpectralBooks.GaussianTest
+
+@[expose] public section
 
 /-! # The Gaussian rectangular bound on arithmetic exponents -/
 

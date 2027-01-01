@@ -1,8 +1,15 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.StretchClassSum
-import OAI.LinearAlgebra.SpectralBooks.StretchEstimate
-import OAI.LinearAlgebra.SpectralBooks.StretchClassPrice
-import OAI.LinearAlgebra.SpectralBooks.PermutationStretch.StretchTargetClass
-import OAI.LinearAlgebra.SpectralBooks.DoublingSelection
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.StretchClassSum
+public import OAI.LinearAlgebra.SpectralBooks.StretchEstimate
+public import OAI.LinearAlgebra.SpectralBooks.StretchClassPrice
+public import OAI.LinearAlgebra.SpectralBooks.PermutationStretch.StretchTargetClass
+public import OAI.LinearAlgebra.SpectralBooks.DoublingSelection
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The permutation-stretch estimate for spectral prices over a field
 

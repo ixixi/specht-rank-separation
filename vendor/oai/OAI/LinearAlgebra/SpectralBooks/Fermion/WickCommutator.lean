@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFiniteExpansion
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversalTerms
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickFiniteExpansion
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickReversalTerms
+
+@[expose] public section
 
 /-! # The finite supercommutator as a single sum over matchings
 

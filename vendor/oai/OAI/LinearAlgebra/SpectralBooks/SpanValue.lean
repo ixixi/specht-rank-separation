@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.GroupedPower
-import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
-import OAI.LinearAlgebra.SpectralBooks.ScalarRestriction
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.GroupedPower
+public import OAI.LinearAlgebra.SpectralBooks.PriceOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.ScalarRestriction
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Spectral evaluation on finite linear spans and tensor powers
 

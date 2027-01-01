@@ -1,12 +1,19 @@
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Algebra.Polynomial.Taylor
-import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.RingTheory.Polynomial.Basic
-import Mathlib.RingTheory.LaurentSeries
-import Mathlib.RingTheory.PowerSeries.Expand
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
-import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Taylor
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.RingTheory.Polynomial.Basic
+public import Mathlib.RingTheory.LaurentSeries
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Block
+public import OAI.LinearAlgebra.MatrixExponent.Routing.GeometryJets
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Laurent reconstruction for moving insertions

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nodes
-import OAI.LinearAlgebra.SpectralBooks.MarkedRelocation
-import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nodes
+public import OAI.LinearAlgebra.SpectralBooks.MarkedRelocation
+public import OAI.LinearAlgebra.SpectralBooks.DiagonalProduct
+
+@[expose] public section
 
 /-! # The identity wire at the root of the relocation tree
 

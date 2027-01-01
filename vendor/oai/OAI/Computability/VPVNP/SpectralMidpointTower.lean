@@ -1,8 +1,15 @@
-import OAI.Computability.VPVNP.SplitWireExtension
-import OAI.Computability.VPVNP.WireGeodesic
-import OAI.Computability.VPVNP.MidpointUnion
-import Mathlib.Data.Nat.Pairing
-import Mathlib.Logic.Equiv.List
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.SplitWireExtension
+public import OAI.Computability.VPVNP.WireGeodesic
+public import OAI.Computability.VPVNP.MidpointUnion
+public import Mathlib.Data.Nat.Pairing
+public import Mathlib.Logic.Equiv.List
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # The countable union of finite spectral midpoint extensions

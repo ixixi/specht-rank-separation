@@ -1,4 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.TourMarkerCancellation
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.IndependentSetGraph.TourMarkerCancellation
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # A finite table of local options as an independent-set projection
 

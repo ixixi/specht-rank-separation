@@ -1,7 +1,14 @@
-import Mathlib.Algebra.Order.Floor.Div
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.Floor.Div
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Rounded compression and bucket exponents

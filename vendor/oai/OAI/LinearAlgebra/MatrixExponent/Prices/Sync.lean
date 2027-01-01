@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.MatrixExponent.Prices.Tensor
-import Mathlib.Algebra.Polynomial.Eval.Defs
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Prices.Tensor
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+
+@[expose] public section
 
 /-! # Synchronizing one polynomial parameter at a single new site -/
 

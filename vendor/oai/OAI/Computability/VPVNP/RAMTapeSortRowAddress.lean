@@ -1,7 +1,14 @@
-import OAI.Computability.VPVNP.RAMTapeSortRowAddressScan
-import OAI.Computability.VPVNP.RAMTapeSortRowAddressUnary
-import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
-import OAI.Computability.VPVNP.RAMSortFieldIndex
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortRowAddressScan
+public import OAI.Computability.VPVNP.RAMTapeSortRowAddressUnary
+public import OAI.Computability.VPVNP.RAMTapeSuccessorRecord
+public import OAI.Computability.VPVNP.RAMSortFieldIndex
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # The bitonic sorter’s finite row-address machine
 

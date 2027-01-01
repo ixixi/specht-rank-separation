@@ -1,5 +1,9 @@
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Sigma
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Sigma
+
+@[expose] public section
 
 /-!
 # Finite ordered parses

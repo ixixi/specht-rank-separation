@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMSortNetwork
-import OAI.Computability.VPVNP.RAMSortRouting
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMSortNetwork
+public import OAI.Computability.VPVNP.RAMSortRouting
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Addressed layers of the bitonic sorting network

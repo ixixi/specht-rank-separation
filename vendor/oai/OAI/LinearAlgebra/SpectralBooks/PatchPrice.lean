@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.PlacementConvexity
-import OAI.LinearAlgebra.SpectralBooks.TangentPrice
-import Mathlib.Analysis.Normed.Module.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PlacementConvexity
+public import OAI.LinearAlgebra.SpectralBooks.TangentPrice
+public import Mathlib.Analysis.Normed.Module.Basic
+
+@[expose] public section
 
 /-! # Prices on a Euclidean patch and their infinitesimal limits
 

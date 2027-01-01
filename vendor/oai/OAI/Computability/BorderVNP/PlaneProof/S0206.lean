@@ -1,18 +1,25 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0193
-import OAI.Computability.BorderVNP.PlaneProof.S0043
-import OAI.Computability.BorderVNP.PlaneProof.S0154
-import OAI.Computability.BorderVNP.PlaneProof.S0197
-import OAI.Computability.BorderVNP.PlaneProof.S0198
-import OAI.Computability.BorderVNP.PlaneProof.S0172
-import OAI.Computability.BorderVNP.PlaneProof.S0196
-import OAI.Computability.BorderVNP.PlaneProof.S0103
-import OAI.Computability.QuantumFactoring.BitStackOptions
-import OAI.Computability.QuantumFactoring.BitStackNaturals
-import OAI.Computability.BorderVNP.PlaneProof.S0119
-import OAI.Computability.QuantumFactoring.BitStackListIndex
-import OAI.Computability.QuantumFactoring.BitStackMultiplier
-import Mathlib.Data.List.DropRight
+public import OAI.Computability.BorderVNP.PlaneProof.S0193
+public import OAI.Computability.BorderVNP.PlaneProof.S0043
+public import OAI.Computability.BorderVNP.PlaneProof.S0154
+public import OAI.Computability.BorderVNP.PlaneProof.S0197
+public import OAI.Computability.BorderVNP.PlaneProof.S0198
+public import OAI.Computability.BorderVNP.PlaneProof.S0172
+public import OAI.Computability.BorderVNP.PlaneProof.S0196
+public import OAI.Computability.BorderVNP.PlaneProof.S0103
+public import OAI.Computability.QuantumFactoring.BitStackOptions
+public import OAI.Computability.QuantumFactoring.BitStackNaturals
+public import OAI.Computability.BorderVNP.PlaneProof.S0119
+public import OAI.Computability.QuantumFactoring.BitStackListIndex
+public import OAI.Computability.QuantumFactoring.BitStackMultiplier
+public import Mathlib.Data.List.DropRight
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

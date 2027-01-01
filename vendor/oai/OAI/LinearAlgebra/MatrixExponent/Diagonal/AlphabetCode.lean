@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Diagonal.Cuts
-import OAI.LinearAlgebra.MatrixExponent.Spectral.Packets
-import Mathlib.Data.Sigma.Order
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Diagonal.Cuts
+public import OAI.LinearAlgebra.MatrixExponent.Spectral.Packets
+public import Mathlib.Data.Sigma.Order
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Uniformity of the two group names of a packet -/

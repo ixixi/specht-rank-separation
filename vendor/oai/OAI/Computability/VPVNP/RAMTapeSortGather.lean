@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.RAMTapeSortGatherScan
-import OAI.Computability.VPVNP.RAMSortBlockSlices
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortGatherScan
+public import OAI.Computability.VPVNP.RAMSortBlockSlices
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Fetching one record from an arbitrary physical sort block
 

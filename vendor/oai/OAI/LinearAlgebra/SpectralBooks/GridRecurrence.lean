@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalBlockFamily
-import OAI.LinearAlgebra.SpectralBooks.PlaneGridContradiction
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalBlockFamily
+public import OAI.LinearAlgebra.SpectralBooks.PlaneGridContradiction
+
+@[expose] public section
 
 /-! # Composing planar map table circuits
 

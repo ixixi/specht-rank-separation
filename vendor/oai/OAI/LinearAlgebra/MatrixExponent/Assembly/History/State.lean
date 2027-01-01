@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Reads
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Radius
-import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Reads
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Radius
+public import OAI.LinearAlgebra.MatrixExponent.Assembly.History.Checks
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Recognizing exterior spans by their local pattern -/
 

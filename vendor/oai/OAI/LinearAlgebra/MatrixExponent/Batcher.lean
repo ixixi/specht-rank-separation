@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.BitonicSort
-import OAI.LinearAlgebra.MatrixExponent.FunctionNetwork
-import Mathlib.Tactic.Ring
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.BitonicSort
+public import OAI.LinearAlgebra.MatrixExponent.FunctionNetwork
+public import Mathlib.Tactic.Ring
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Trivalent realization of Batcher's sorting network

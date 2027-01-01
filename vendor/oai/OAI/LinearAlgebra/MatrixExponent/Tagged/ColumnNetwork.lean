@@ -1,7 +1,14 @@
-import Mathlib.Data.Fin.Tuple.Sort
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Data.Fintype.Prod
-import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fin.Tuple.Sort
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Data.Fintype.Prod
+public import OAI.LinearAlgebra.MatrixExponent.Tagged.Array
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-!

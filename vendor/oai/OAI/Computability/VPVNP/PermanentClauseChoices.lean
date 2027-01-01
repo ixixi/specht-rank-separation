@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.ExactOneOccurrences
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ExactOneOccurrences
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Clause choices in the cycle-cover reduction

@@ -1,20 +1,27 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import Mathlib.Data.Finset.Sort
-import Mathlib.Data.Finset.Sum
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import Mathlib.Data.Finsupp.Weight
-import Mathlib.Algebra.BigOperators.Fin
-import OAI.Computability.BorderVNP.PlaneProof.S0004
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Tactic
-import Mathlib.Data.List.MinMax
-import Mathlib.Tactic.Ring
-import Mathlib.MeasureTheory.Group.FundamentalDomain
-import Mathlib.MeasureTheory.Group.Measure
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Data.Finset.Sum
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Algebra.BigOperators.Fin
+public import OAI.Computability.BorderVNP.PlaneProof.S0004
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Tactic
+public import Mathlib.Data.List.MinMax
+public import Mathlib.Tactic.Ring
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
+public import Mathlib.MeasureTheory.Group.Measure
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

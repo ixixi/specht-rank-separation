@@ -1,6 +1,10 @@
-import Mathlib
-import OAI.Computability.QuantumFactoring.CircuitSemantics
-import OAI.Computability.QuantumFactoring.BooleanCircuit
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib
+public import OAI.Computability.QuantumFactoring.CircuitSemantics
+public import OAI.Computability.QuantumFactoring.BooleanCircuit
+
+@[expose] public section
 
 namespace OAI
 

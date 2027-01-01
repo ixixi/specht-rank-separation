@@ -1,13 +1,23 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import Mathlib.Logic.Function.Basic
-import Lean
-import Mathlib.Lean.Expr.Basic
-import OAI.Computability.VPVNP.CNFNormalization
-import OAI.Computability.VPVNP.ExactOnePadding
-import OAI.Computability.VPVNP.HCWeighted
-import OAI.Computability.VPVNP.PermanentWeighted
-import OAI.Computability.VPVNP.CompleteFieldDescent
-import Mathlib.RingTheory.Localization.Away.Basic
+public import Mathlib.Logic.Function.Basic
+public import Lean
+public import Mathlib.Lean.Expr.Basic
+public import OAI.Computability.VPVNP.CNFNormalization
+public import OAI.Computability.VPVNP.ExactOnePadding
+public import OAI.Computability.VPVNP.HCWeighted
+public import OAI.Computability.VPVNP.PermanentWeighted
+public import OAI.Computability.VPVNP.CompleteFieldDescent
+public import Mathlib.RingTheory.Localization.Away.Basic
+public meta import Lean
+
+set_option compiler.relaxedMetaCheck true
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

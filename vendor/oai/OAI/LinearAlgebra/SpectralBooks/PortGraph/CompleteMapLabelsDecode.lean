@@ -1,4 +1,8 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsFace
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsFace
+
+@[expose] public section
 
 /-! # Decoding the minimum on each face from the one-edge equations -/
 

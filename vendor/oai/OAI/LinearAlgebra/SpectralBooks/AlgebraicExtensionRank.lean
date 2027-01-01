@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.FiniteExtensionRank
-import OAI.LinearAlgebra.SpectralBooks.RankCoefficients
-import OAI.LinearAlgebra.SpectralBooks.PowerRank
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FiniteExtensionRank
+public import OAI.LinearAlgebra.SpectralBooks.RankCoefficients
+public import OAI.LinearAlgebra.SpectralBooks.PowerRank
+
+@[expose] public section
 
 /-! # Asymptotic rank is invariant under algebraic scalar extension
 

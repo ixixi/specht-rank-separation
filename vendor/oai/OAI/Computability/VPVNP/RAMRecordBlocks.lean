@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.RAMRecords
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMRecords
+
+@[expose] public section
 
 /-!
 # Padded record blocks for the RAM transcript

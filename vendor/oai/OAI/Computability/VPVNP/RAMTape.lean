@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.UniversalMachine
-import Mathlib.Data.Fintype.EquivFin
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.UniversalMachine
+public import Mathlib.Data.Fintype.EquivFin
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Writable nondeterministic controls for the coefficient machine

@@ -1,6 +1,10 @@
-import OAI.LinearAlgebra.SpectralBooks.FormalRecursion
-import OAI.LinearAlgebra.SpectralBooks.AbsoluteTensorRank
-import OAI.LinearAlgebra.SpectralBooks.MatrixPower
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.FormalRecursion
+public import OAI.LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+public import OAI.LinearAlgebra.SpectralBooks.MatrixPower
+
+@[expose] public section
 
 /-! # Tensor powers and the square arithmetic exponent -/
 

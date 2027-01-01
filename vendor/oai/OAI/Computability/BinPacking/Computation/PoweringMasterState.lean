@@ -1,7 +1,14 @@
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Data.List.Range
-import OAI.Computability.BinPacking.Computation.MachineUnaryEqualityBit
-import OAI.Computability.BinPacking.Information.SourceFieldArray
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Data.List.Range
+public import OAI.Computability.BinPacking.Computation.MachineUnaryEqualityBit
+public import OAI.Computability.BinPacking.Information.SourceFieldArray
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

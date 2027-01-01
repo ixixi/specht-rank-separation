@@ -1,5 +1,12 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTreeDistance
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTreeChildren
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTreeDistance
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTreeChildren
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Local verification of subtree sums and preorder names
 

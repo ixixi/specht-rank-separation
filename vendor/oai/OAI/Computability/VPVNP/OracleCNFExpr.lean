@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.VerifierMachineNetwork
-import OAI.Computability.VPVNP.HardnessCNF
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.VerifierMachineNetwork
+public import OAI.Computability.VPVNP.HardnessCNF
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Boolean expressions for the coefficient oracle's CNF
 

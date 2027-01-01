@@ -1,15 +1,22 @@
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
 /- Modified for Lean 4.35.0. Grouped independent proofs and updated imports. -/
-import OAI.Computability.BorderVNP.PlaneProof.S0003
-import Mathlib.Data.Nat.Log
-import OAI.Computability.BorderVNP.PlaneProof.S0001
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Algebra.Field.Defs
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import OAI.Computability.BorderVNP.PlaneProof.S0002
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Sym.Card
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import OAI.Computability.BorderVNP.PlaneProof.S0003
+public import Mathlib.Data.Nat.Log
+public import OAI.Computability.BorderVNP.PlaneProof.S0001
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import OAI.Computability.BorderVNP.PlaneProof.S0002
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Sym.Card
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /- From OpenAI math 0364b3e06d1c3b91010358658966a9ae79491f15. See LICENSE.
    Independent files share the import list. Each file has its own section. -/

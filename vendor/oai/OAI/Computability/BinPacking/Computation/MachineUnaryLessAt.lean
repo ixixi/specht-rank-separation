@@ -1,6 +1,13 @@
-import Mathlib.Computability.TuringMachine.StackTuringMachine
-import OAI.Computability.BinPacking.Reductions.MachineSubstitution
-import OAI.Computability.BinPacking.Reductions.MachineTransfer
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Computability.TuringMachine.StackTuringMachine
+public import OAI.Computability.BinPacking.Reductions.MachineSubstitution
+public import OAI.Computability.BinPacking.Reductions.MachineTransfer
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 namespace OAI
 

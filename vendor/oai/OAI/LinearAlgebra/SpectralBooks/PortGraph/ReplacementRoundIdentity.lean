@@ -1,9 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundRespects
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementLeft
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementRight
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementWeight
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceWeights
-import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundRespects
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementLeft
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementRight
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementWeight
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceWeights
+public import OAI.LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
+
+@[expose] public section
 
 /-! # The replacement identity for the universal spherical-map polynomial
 

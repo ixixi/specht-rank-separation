@@ -1,10 +1,14 @@
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Sum
-import OAI.Computability.BinPacking.PCP.BinaryFormula
-import OAI.Computability.BinPacking.PCP.CloudRounding
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Sum
+public import OAI.Computability.BinPacking.PCP.BinaryFormula
+public import OAI.Computability.BinPacking.PCP.CloudRounding
+
+@[expose] public section
 
 namespace OAI
 

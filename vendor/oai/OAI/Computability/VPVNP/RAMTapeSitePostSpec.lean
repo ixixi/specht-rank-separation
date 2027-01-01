@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSitePostBank
-import OAI.Computability.VPVNP.RAMValidatorPost
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSitePostBank
+public import OAI.Computability.VPVNP.RAMValidatorPost
+
+@[expose] public section
 
 /-!
 # Correctness of the physical sort and boundary decisions

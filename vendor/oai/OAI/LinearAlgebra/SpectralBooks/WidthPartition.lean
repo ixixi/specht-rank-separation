@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Width
-import OAI.LinearAlgebra.SpectralBooks.GaussianTies
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Width
+public import OAI.LinearAlgebra.SpectralBooks.GaussianTies
+
+@[expose] public section
 
 /-! # Splitting mean width over the maximizing sites
 

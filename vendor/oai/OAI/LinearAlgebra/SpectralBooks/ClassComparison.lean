@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
-import OAI.LinearAlgebra.SpectralBooks.PriceSelection
-import OAI.LinearAlgebra.SpectralBooks.ComparisonExpansion
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
+public import OAI.LinearAlgebra.SpectralBooks.PriceSelection
+public import OAI.LinearAlgebra.SpectralBooks.ComparisonExpansion
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Strict comparison on the nonzero tensor classes

@@ -1,5 +1,12 @@
-import Lemmata.FockCircuits.Duality
-import OAI.Computability.VPVNP.ShiftedPairing
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Lemmata.FockCircuits.Duality
+public import OAI.Computability.VPVNP.ShiftedPairing
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Vacuum pairing in the shifted crossing

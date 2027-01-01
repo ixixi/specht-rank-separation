@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.StarContraction
-import OAI.Computability.VPVNP.WireSpectrum
-import Mathlib.Order.ConditionallyCompleteLattice.Group
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.StarContraction
+public import OAI.Computability.VPVNP.WireSpectrum
+public import Mathlib.Order.ConditionallyCompleteLattice.Group
+
+@[expose] public section
 
 /-!
 # Supremum of spectral values of center contractions

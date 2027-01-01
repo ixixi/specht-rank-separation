@@ -1,7 +1,14 @@
-import OAI.LinearAlgebra.SpectralBooks.StretchOrdinary
-import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.StretchWordPrice
-import OAI.LinearAlgebra.SpectralBooks.StretchCollapse
-import OAI.LinearAlgebra.SpectralBooks.PermutationStretch.StretchDiagonals
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.StretchOrdinary
+public import OAI.LinearAlgebra.SpectralBooks.SitePriceEval.StretchWordPrice
+public import OAI.LinearAlgebra.SpectralBooks.StretchCollapse
+public import OAI.LinearAlgebra.SpectralBooks.PermutationStretch.StretchDiagonals
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Permutation stretch at two collapsed placements
 

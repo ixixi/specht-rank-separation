@@ -1,4 +1,8 @@
-import OAI.Computability.RationalHitting.SmallExpansion
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.RationalHitting.SmallExpansion
+
+@[expose] public section
 
 namespace OAI
 

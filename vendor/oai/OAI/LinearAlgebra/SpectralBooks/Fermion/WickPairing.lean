@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Fermion.WickDeterminant
-import Mathlib.Data.List.InsertIdx
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Fermion.WickDeterminant
+public import Mathlib.Data.List.InsertIdx
+
+@[expose] public section
 
 /-! # Full contractions of the two tagged field blocks -/
 

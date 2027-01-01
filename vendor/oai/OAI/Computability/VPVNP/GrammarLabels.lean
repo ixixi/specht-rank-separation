@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.ParseGrammar
-import OAI.Computability.VPVNP.PairedFamily
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ParseGrammar
+public import OAI.Computability.VPVNP.PairedFamily
+
+@[expose] public section
 
 /-!
 # Integer polynomials in the grammar labels

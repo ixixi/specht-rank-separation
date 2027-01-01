@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchObservation
-import Mathlib.Data.Finset.Preimage
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsPatchObservation
+public import Mathlib.Data.Finset.Preimage
+
+@[expose] public section
 
 /-! # Reconstructing the candidate tests on the named vertices of a port view -/
 

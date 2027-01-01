@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
-import OAI.LinearAlgebra.SpectralBooks.ReplacementConnected
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsViews
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
+public import OAI.LinearAlgebra.SpectralBooks.ReplacementConnected
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsViews
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Expanding local patch records to a certified old map
 

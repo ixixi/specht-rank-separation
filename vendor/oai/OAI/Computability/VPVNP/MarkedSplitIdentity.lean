@@ -1,4 +1,8 @@
-import OAI.Computability.VPVNP.MarkedTensor
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.MarkedTensor
+
+@[expose] public section
 
 /-!
 # Splitting a marked tensor times an identity wire

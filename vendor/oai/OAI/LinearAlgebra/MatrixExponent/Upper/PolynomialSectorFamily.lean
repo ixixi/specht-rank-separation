@@ -1,6 +1,13 @@
-import OAI.LinearAlgebra.MatrixExponent.Coefficients
-import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialSectors
-import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialWeightFamily
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.MatrixExponent.Coefficients
+public import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialSectors
+public import OAI.LinearAlgebra.MatrixExponent.Upper.PolynomialWeightFamily
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum
 

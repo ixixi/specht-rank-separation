@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.Spectrum
-import OAI.LinearAlgebra.SpectralBooks.PolynomialOverhead
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.Spectrum
+public import OAI.LinearAlgebra.SpectralBooks.PolynomialOverhead
+
+@[expose] public section
 
 /-! # Restricting strict spectral comparisons along a semiring homomorphism -/
 

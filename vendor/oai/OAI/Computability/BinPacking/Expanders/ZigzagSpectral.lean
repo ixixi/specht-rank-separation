@@ -1,5 +1,9 @@
-import Mathlib.Tactic.NormNum
-import OAI.Computability.BinPacking.Expanders.SpectralCut
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Tactic.NormNum
+public import OAI.Computability.BinPacking.Expanders.SpectralCut
+
+@[expose] public section
 
 namespace OAI
 

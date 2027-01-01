@@ -1,9 +1,16 @@
-import OAI.LinearAlgebra.SpectralBooks.SpineConditioning
-import OAI.LinearAlgebra.SpectralBooks.PatchIncrement
-import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
-import Mathlib.Topology.MetricSpace.Pseudo.Constructions
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Algebra.Monoid
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.SpineConditioning
+public import OAI.LinearAlgebra.SpectralBooks.PatchIncrement
+public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
+public import Mathlib.Topology.MetricSpace.Pseudo.Constructions
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Algebra.Monoid
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-! # Continuity of the price of moving sites
 

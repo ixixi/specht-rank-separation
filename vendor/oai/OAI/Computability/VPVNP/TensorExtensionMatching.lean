@@ -1,6 +1,10 @@
-import OAI.Computability.VPVNP.ContractionClass
-import OAI.Computability.VPVNP.GeneratorProducts
-import OAI.Computability.VPVNP.SpectralMatching
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.ContractionClass
+public import OAI.Computability.VPVNP.GeneratorProducts
+public import OAI.Computability.VPVNP.SpectralMatching
+
+@[expose] public section
 
 /-!
 # Prescribing added tensor values while extending the entire old spectrum

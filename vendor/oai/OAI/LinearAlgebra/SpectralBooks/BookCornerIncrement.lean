@@ -1,5 +1,9 @@
-import OAI.LinearAlgebra.SpectralBooks.BookCubePrices
-import OAI.Geometry.HyperbolicGroups.CATZero
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.BookCubePrices
+public import OAI.Geometry.HyperbolicGroups.CATZero
+
+@[expose] public section
 
 /-! # Diagonal price increments in the doubled cubes
 

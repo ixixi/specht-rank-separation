@@ -1,5 +1,12 @@
-import OAI.Computability.VPVNP.PrimedInputRAMTranscript
-import OAI.Computability.VPVNP.RAMSortCostLayout
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.PrimedInputRAMTranscript
+public import OAI.Computability.VPVNP.RAMSortCostLayout
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 /-!
 # Computing the scratch read from a raw incident bit position

@@ -1,10 +1,17 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Tactic.GCongr
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
-import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.FieldTheory.Finite.Basic
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Tactic.GCongr
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Private.Install
+public import OAI.LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.FieldTheory.Finite.Basic
+
+set_option backward.privateInPublic true
+set_option backward.privateInPublic.warn false
+
+@[expose] public section
 
 section
 /-! # Polynomial cardinality estimates for local data -/

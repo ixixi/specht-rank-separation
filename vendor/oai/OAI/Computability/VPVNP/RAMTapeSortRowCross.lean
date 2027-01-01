@@ -1,5 +1,9 @@
-import OAI.Computability.VPVNP.RAMTapeSortRowCrossPass
-import OAI.Computability.VPVNP.RAMTapeSortRowBranch
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.Computability.VPVNP.RAMTapeSortRowCrossPass
+public import OAI.Computability.VPVNP.RAMTapeSortRowBranch
+
+@[expose] public section
 
 /-! # The cross-site branch of the physical sorting row -/
 

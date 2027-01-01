@@ -1,7 +1,11 @@
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
-import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
+module
+/- Adapted to the Lean 4.35.0 module system. See the vendor source index. -/
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
+public import OAI.LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
+
+@[expose] public section
 
 /-! # The rooted numbered map of a forward replacement
 
